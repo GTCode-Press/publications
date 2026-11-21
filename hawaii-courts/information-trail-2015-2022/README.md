@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** October 3, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/information-trail-2015-2022/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -77,7 +77,7 @@ I reported the threat to Stanley and later told Retained Trial Counsel myself. N
 
 ### 3. Audrey Stanley: Threat Report and Departure Proposal
 
-Stanley interrupted and dismissed my report, then later relayed a tentative leave-Hawaiʻi concept she made clear came from the prosecution, not from her. The Hartmanns’ separate suggestion that I leave and the concept Stanley relayed both pressed me toward departure. I observed no coordination. [The Threat Report](https://gtcode.com/hawaii-courts/the-threat-report/) examines her handling and the specific originator, form, and any terms of the proposal.
+Stanley interrupted and dismissed my report, then later relayed a proposal that I leave Hawaiʻi, which she said came from the prosecution, not from her. The Hartmanns’ separate suggestion that I leave and the concept Stanley relayed both pressed me toward departure. I observed no coordination. [The Threat Report](https://gtcode.com/hawaii-courts/the-threat-report/) examines her handling and the specific originator, form, and any terms of the proposal.
 
 ### 4. Pretrial Warning: Stop Talking
 
@@ -201,8 +201,8 @@ The table below separates established knowledge, possible access routes, evidenc
 
 | Actor | Established role / context | Knowledge established by the present account or record | Possible access route | Evidence of actual transmission | Record that decides it |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Purported NJSP investigator** | Man whom I understood and identify as a New Jersey State Police investigator; status unconfirmed | Demonstrated prior knowledge of my North Jersey background during our conversation | Law-enforcement, task-force, private-client, or informal background source | Identity/status and onward transmission unconfirmed | Assignment, travel, task-force, interview, background-material, and liaison records |
-| **James Yuen** | Hawaiʻi tax investigator; present at the November 2015 encounter and later trial preparation with Kanemoto | Stood beside the purported NJSP investigator during the childhood-associate and “colonoscopy” statements; later observed working directly with Kanemoto | Direct investigator–prosecutor trial preparation | I observed contact at both points; whether the particular North Jersey background was transmitted remains unresolved | Yuen’s investigator file and notes; communications with Kanemoto; briefing and trial-preparation materials; testimony from participants |
+| **Man introduced as a New Jersey State Police investigator** | Man whom I understood and identify as a New Jersey State Police investigator; status unconfirmed | Demonstrated prior knowledge of my North Jersey background during our conversation | Law-enforcement, task-force, private-client, or informal background source | Identity/status and onward transmission unconfirmed | Assignment, travel, task-force, interview, background-material, and liaison records |
+| **James Yuen** | Hawaiʻi tax investigator; present at the November 2015 encounter and later trial preparation with Kanemoto | Stood beside the man introduced as a New Jersey State Police investigator during the childhood-associate and “colonoscopy” statements; later observed working directly with Kanemoto | Direct investigator–prosecutor trial preparation | I observed contact at both points; whether the particular North Jersey background was transmitted remains unresolved | Yuen’s investigator file and notes; communications with Kanemoto; briefing and trial-preparation materials; testimony from participants |
 | **Young Kwak** | Tax clerk and complaining witness | Made the charging accusation and later testified, in substance, that he merely told me which form to complete; both accounts were false | Tax-office reporting; Yuen interviews; trial preparation with Yuen and Kanemoto | Earliest accusation and first appearance of the form detail require a timestamped comparison of accounts | Earliest complaint; grand-jury recording/transcript; Yuen investigation/interview notes; prosecution witness-preparation material; complete trial testimony; prior statements containing or omitting the form detail |
 | **Audrey Stanley** | Deputy Public Defender during pretrial period | Received my threat report; later relayed the leave-Hawaiʻi concept she said came from the prosecution | Public Defender and prosecution channels | Specific originator within the prosecution, form, and any terms unresolved | Defense file, supervisor notes, plea communications |
 | **Vincent Kanemoto** | Trial prosecutor | Knew trial evidence; used the mock-pistol closing; later denied the gesture when confronted; I observed him preparing the case with Yuen | Prosecutor file, investigator briefings, witness preparation, and direct preparation with James Yuen | Whether Yuen conveyed the particular North Jersey background, and whether it influenced closing, remain unresolved | Yuen–Kanemoto communications, briefings and preparation materials; internal notes; emails; supervisory review |
@@ -281,7 +281,7 @@ The [mock-pistol closing](https://gtcode.com/hawaii-courts/the-hypothetical-gun/
 
 ### 2. Defense Counsel's Chambers and Remedy File
 
-**Question:** What remedies were discussed after the closing? How did counsel assess the instruction I recall and the need for further relief? What did he tell me about mistrial, preservation, leverage, and the plea? Did he evaluate his own reporting duty concerning the conduct he witnessed? What did he expect a retrial to require financially and professionally?
+**Question:** What remedies were discussed after the closing? Did the judge instruct the jury to disregard the mock-pistol episode? What did counsel advise about seeking further relief? What did he tell me about mistrial, preservation, leverage, and the plea? Did he evaluate his own reporting duty concerning the conduct he witnessed? What did he expect a retrial to require financially and professionally?
 
 **Records:** retainer; counsel notes; conflict check; client communications; strategy notes; billing; withdrawal analysis; any reporting or consultation records lawfully available.
 
@@ -401,7 +401,7 @@ The later investigation asks whether earlier information reached people handling
       year    = {2026},
       month   = oct,
       url     = {https://gtcode.com/hawaii-courts/information-trail-2015-2022/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/information-trail-2015-2022}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/information-trail-2015-2022}}
     }
 
 **APA:**

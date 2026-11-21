@@ -1,10 +1,10 @@
 # The Review Gap
 
-> Reports filed, review missing, and the practical effect of reduced accountability
+> A police report marked “MISC PUB,” a closed assault referral, and a commission that declined renewed review
 
 **Author:** Ekewaka Lono
 **Published:** August 26, 2025
-**Last Modified:** October 8, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/review-gap-police-judicial-oversight/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -13,7 +13,7 @@
 
 <span id="legal-notice"></span>
 
-HPD received my reports. The Commission on Judicial Conduct reported an insufficient-evidence disposition in 2023 and declined renewed review in 2025 under its former-judge jurisdiction rule. This article examines what those responses reveal, and which records are still needed to establish what each office reviewed.
+I identified the man who tried to run me down on PaaLaa Road when I reported the attack to HPD. The entry I saw, **22-353421**, was marked **“MISC PUB”** and omitted his name and the attack. A prosecutor closed my assault referral without contacting me. The Commission on Judicial Conduct says it closed my first complaint for “insufficient evidence” and identifies no primary evidence it reviewed. In March 2025 it declined renewed review, citing Judge Loo’s July 2024 departure from per diem service. The Judiciary still listed him as an active First Circuit per diem judge in May 2025.
 
 ## The Hearing
 
@@ -57,9 +57,13 @@ My reporting covered the Starbucks assault and repeated vehicle threats between 
 
 I identify Shatoo with the September 12, 2022 PaaLaa Road vehicle run-over attempt (report locator **22-353421**) and Brandt with the September 20, 2022 Breakers / North Shore Marketplace harassment and alleged service-status deception event (report locator **22-365099**). These are my officer identifications, to be checked against CAD/RMS and assignment records.
 
-Officer Shatoo told me that service had occurred. Officer Brandt later gave me contradictory information about that same service status during the subsequent harassment sequence. I allege that Brandt knowingly gave me contrary service-status information rather than merely relaying administrative confusion. That is my allegation about Brandt's state of mind, not an adjudicated finding. HPD service records, CAD/RMS entries, officer notes, body-camera footage, and related records can establish what each officer knew and what was represented. After 2022, Officer Brandt prevented another HPD officer from receiving my report about the Hartmann threat. This later intake event is distinct from the September 20, 2022 response; the [later reporting account](https://gtcode.com/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record) identifies the records to retrieve.
+Officer Shatoo told me the man had been served with my TRO. Officer Brandt acknowledged service but told me the man could still harass me because the return of service had not been processed. I called HPD again and confirmed service. What did Brandt know about the return, and what authority did he rely on when he told me that? HPD service records, CAD/RMS entries, officer notes, body-camera footage, and related records can establish what each officer knew and what was represented. After 2022, Officer Brandt prevented another HPD officer from receiving my report about the Hartmann threat. This later intake event is distinct from the September 20, 2022 response; the [later reporting account](https://gtcode.com/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record) identifies the records to retrieve.
 
-HPD investigated the Starbucks assault and referred it to prosecutors, as the [reporting chronology](https://gtcode.com/disclosures/prior-law-enforcement-contact/#additional-reported-events) records. None of my reports resulted in a prosecution of the defendant. For the other reports, the files could distinguish a decision against investigation from difficulties with corroboration, jurisdiction, resources, or other failures. I received no communicated merits disposition of the overall conduct I was reporting.
+**Report 22-353421 and the HPD Records office.** I identified the man who tried to run me down when I reported the September 12 attack. The entry I saw was labeled “MISC PUB.” It omitted his name and contained no narrative of the attack. Before the December 2 hearing, I brought the report numbers to the HPD Records office in downtown Honolulu. Staff initially told me, “There are no reports under these numbers.” After I showed them photos of the signed report cards, they returned about 20 minutes later with heavily redacted documents bearing different numbers. The officer’s name was also redacted. The CAD and RMS histories, report-number cross-references, and supervisory approvals could show whether “MISC PUB” was the dispatch or final classification and where HPD recorded the reported conduct. The [full account](https://gtcode.com/record/#v-police-reports-blocked-complaints-diverted-and-review-closed) records the questions about how HPD classified the report. The archived 2016 reporting requirements are set out in [HPD Policy 8.06, §§ V.A and V.B.3, 5](https://gtcode.com/sources/hpd-intake-and-record-framing/HPD_Policy_8_06_Police_Reports_20161101.pdf).
+
+**Starbucks assault referral and date correction.** HPD investigated the Starbucks assault and referred it to prosecutors, as the [reporting chronology](https://gtcode.com/disclosures/prior-law-enforcement-contact/#additional-reported-events) records. My original report gave November 2021. A contemporaneous photograph I found in 2026 established January 2022. The referral was still open at the December 2, 2022 hearing. The prosecutor closed it later that December without contacting me. In 2026 I sent her the photograph and corrected date and received no response. The [account of the referral](https://gtcode.com/record/#account-23) gives that sequence and identifies the outstanding questions.
+
+None of my reports resulted in a prosecution of the defendant. For the other reports, the files could distinguish a decision against investigation from difficulties with corroboration, jurisdiction, resources, or other failures. I received no communicated merits disposition of the overall conduct I was reporting.
 
 Hupe and Hill's account of frontline discretion places individual decisions within overlapping governance and accountability relationships.[^1] That framework makes the distinctions between intake, investigation, prosecutor referral, and charging consequential: a decision at one stage can determine what information reaches the next institution.
 
@@ -67,13 +71,15 @@ Other articles in this series examine SHOPO arbitration and officer reinstatemen
 
 ### The Commission on Judicial Conduct
 
-**Commission correspondence (on file with the author):** The Commission's March 13, 2025 letter reports an earlier "insufficient evidence" disposition dated March 22, 2023. It separately states that Loo was "no longer a per diem judge as of July 2024" and invokes **Rule 8.2(b)** and its **90-day former-judge jurisdictional window** to decline the renewed complaint. The letter does not disclose the evidence examined for the 2023 disposition.
+{{< evidence-callout tone="documented" label="Documented" >}}
+**Commission correspondence (in my files):** The Commission's March 13, 2025 letter reports an earlier "insufficient evidence" disposition dated March 22, 2023. It separately states that Loo was "no longer a per diem judge as of July 2024" and invokes **Rule 8.2(b)** and its **90-day former-judge jurisdictional window** to decline the renewed complaint. The letter does not disclose the evidence examined for the 2023 disposition.
 
 **Public record (Hawaiʻi State Judiciary website, May 2025):** The website listed **Wilson M.N. Loo** as an active First Circuit Per Diem Judge, after the Commission's March 2025 letter stated that he had left service in July 2024.
+{{< /evidence-callout >}}
 
 ### The Procedural Gap
 
-The [audio-only recording and interrupted record statement](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) left the visual allegation dependent on eyewitness evidence.
+The sealed audio can establish what I began to say and when Loo cut me off. The people in the courtroom can describe what they saw when Loo shook his head. [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives that sequence.
 
 The police handling concerned conduct attributed to the redacted defendant; the judicial-oversight handling concerned Loo. These separate matters produced comparable limits on review and accountability. That comparison does not identify a common actor or establish a shared cause. The available explanations include coordination, inertia, conflict avoidance, evidentiary difficulty, and independent failures; direct evidence is required to choose among them.
 
@@ -98,7 +104,7 @@ My complaints entered official channels. The Commission reported a 2023 insuffic
 - Full audio of the December 2, 2022 hearing, including Loo's interruption of my attempted statement for the record
 
 **Dependent on firsthand testimony:**
-- The non-verbal judicial signal to the defendant before the disputed sworn denial
+- The non-verbal judicial signal to the defendant before the sworn denial I say was false
 - The attempted vehicular assault
 - The broader 2021-2022 HPD report and TRO-service sequence involving the redacted witness; no prosecution resulted, and internal handling remains a records question
 - The Hartmann threat
@@ -135,7 +141,7 @@ These files do not establish coordination between police and judicial oversight.
       year    = {2025},
       month   = aug,
       url     = {https://gtcode.com/hawaii-courts/review-gap-police-judicial-oversight/},
-      note    = {Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/review-gap-police-judicial-oversight}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/review-gap-police-judicial-oversight}}
     }
 
 **APA:**

@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** October 1, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/the-hypothetical-gun/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -45,7 +45,7 @@ Agency and prosecution records could identify the investigator, his assignment, 
 
 I heard the accusation in the grand-jury recording. I was present for the tax-office interaction and know what I said. I was not present in the grand-jury room; the recording is how I learned what he told the grand jury. The recording and a transcript should be made available for comparison with the underlying encounter. They have not been independently authenticated or published with this letter.
 
-The present record does not establish what Kwak believed about the accuracy of his account. I suspect Yuen and the purported investigator influenced how the accusation was later adopted, reinforced, escalated, or framed. That is my inference about development, not a conversation or instruction I witnessed. If records show Kwak made the same accusation before the investigator encounter, that encounter cannot explain its origin. Interview notes, the earliest complaint record, communications, witness-preparation materials, and the testimony are the records that can test the chronology and the influence theory.
+The present record does not establish what Kwak believed about the accuracy of his account. I suspect Yuen and the man introduced as a New Jersey State Police investigator influenced how the accusation was later adopted, reinforced, escalated, or framed. That is my inference about development, not a conversation or instruction I witnessed. If records show Kwak made the same accusation before the investigator encounter, that encounter cannot explain its origin. Interview notes, the earliest complaint record, communications, witness-preparation materials, and the testimony are the records that can test the chronology and the influence theory.
 
 My criticism is that the accusation moved through the grand-jury process while my account of the underlying exchange and surrounding pressure remained outside the public frame. The testimony and exhibits should establish precisely what each witness said and what evidence the grand jury received.
 
@@ -81,7 +81,7 @@ The hung jury does not show that the argument was harmless. It tells us only tha
 
 The presiding judge appeared openly angry immediately after the episode, called a recess, and brought the matter into chambers.
 
-My recollection is that the judge also instructed the jury to disregard the mock-pistol episode. The transcript should establish the wording and timing.
+The judge also instructed the jury to disregard the mock-pistol episode; the transcript will establish the exact wording and timing.
 
 The transcript, minutes, any courtroom recording, counsel's notes, and other witnesses could independently confirm or contradict my account of the recess, the call to chambers, and what followed. They could also establish any objection, reference to the conference, jury instruction, and statements afterward. What happened in chambers? Did anyone describe the gesture, and was any remedy recorded?
 
@@ -123,7 +123,7 @@ Qualifying inconsistent grand-jury testimony could also have been used to challe
 
 ### The physical booth and the State's diagram
 
-The booth was tiny, enclosed, and claustrophobic. I arrived sleep-deprived and nervous about the tax problem. After the door closed, Kwak began verbally attacking and aggressively pressuring me.
+The booth was tiny, enclosed, and claustrophobic. I arrived sleep-deprived and nervous about the tax problem. As soon as the door closed, Kwak’s demeanor changed. He shouted accusations and demanded roughly seven times what I owed. The [English firsthand account](https://gtcode.com/record/#account-1) and the [Korean account and open questions](https://gtcode.com/record/#kwak-yuen-korean-record) give the sequence and identify the testimony, diagram, and measurements that could test it.
 
 Before trial, I asked Retained Trial Counsel to obtain a photograph of the actual booth and use it as an exhibit. He did not obtain or use that photograph. The prosecution used a diagram that made the space appear substantially larger and more comfortable than it was. It misrepresented how small and enclosed the booth was. The requested photograph would have supplied a direct comparison with the State's depiction.
 
@@ -181,12 +181,12 @@ These records could establish when events happened and what each participant did
 
 | Event | Evidence needed |
 | --- | --- |
-| November 2015 investigator encounter | Interview notes or recording; identity and agency-status records for the purported investigator; assignment records; interagency communications |
+| November 2015 investigator encounter | Interview notes or recording; identity and agency-status records for the man introduced as a New Jersey State Police investigator; assignment records; interagency communications |
 | Kwak's disputed charging allegation | Grand-jury testimony; earliest timestamped complaint or accusation; interview and witness-preparation records; underlying tax-office records |
 | Charging evidence omitted at trial | Grand-jury and trial transcripts; exhibit lists; distress recordings; discovery disclosures; preparation files and defense communications, if any, showing what the State knew and why it omitted the material |
 | Yuen’s work with Kanemoto in trial preparation, which I personally observed | Yuen’s investigator notes and file; communications with Kanemoto; prosecution preparation notes; oral-briefing accounts and materials supplied; records or testimony establishing whether the North Jersey background was conveyed |
 | Closing argument | Full closing transcript; minute entries; any courtroom recording; contemporaneous witness accounts; preparation material identifying who conceived or discussed the hypothetical-gun argument |
-| Judge's response | Recess and chambers references; exact wording and timing of the instruction I recall; recorded remedial discussion |
+| Judge's response | Recess and chambers references; whether the judge gave an instruction and, if so, its exact wording and timing; recorded remedial discussion |
 | Trial counsel's opening and advice concerning my testimony about the Hartmann threat | Opening transcript; counsel notes, advice, and client communications |
 | Trial counsel's response to the mock-pistol closing | Objections, minute entries, recorded chambers references, curative or mistrial filings, and counsel notes |
 | Plea pressure during deliberations | Plea communications and terms; counsel notes and client instructions; any recorded discussion |
@@ -227,7 +227,7 @@ The trial ended without a conviction. I still want answers about what the state 
 
 [^10]: *State v. Klinge*, 92 Hawaiʻi 577, 592, 595–96, 994 P.2d 509, 524, 527–28 (2000), sections III.B.2 and III.B.4–5, [opinion](https://app.midpage.ai/document/state-v-klinge-1255918). Presumption that jurors follow instructions; an improper remark found nonprejudicial after considering the prompt response and the evidence; denial of mistrial upheld.
 
-[^11]: *State v. Tuua*, 125 Hawaiʻi 10, 15–18, 250 P.3d 273, 278–81 (2011), section III.B, [official opinion](https://www.courts.state.hi.us/docs/opin_ord/sct/2011/apr/29125ada.pdf). Three-factor prejudice analysis and limits of general instructions in a close credibility case. The trial court did not give a specific curative instruction; the holding does not establish that the instruction I recall here was insufficient. ([archival copy](https://gtcode.com/sources/booth-trial-record/State_v_Tuua_2011.pdf))
+[^11]: *State v. Tuua*, 125 Hawaiʻi 10, 15–18, 250 P.3d 273, 278–81 (2011), section III.B, [official opinion](https://www.courts.state.hi.us/docs/opin_ord/sct/2011/apr/29125ada.pdf). Three-factor prejudice analysis and limits of general instructions in a close credibility case. The trial court in Tuua gave no specific curative instruction. The holding does not resolve whether any instruction in my trial was sufficient. ([archival copy](https://gtcode.com/sources/booth-trial-record/State_v_Tuua_2011.pdf))
 
 [^12]: *State v. Kupihea*, 80 Hawaiʻi 307, 316–18, 909 P.2d 1122, 1131–33 (1996), section II.C, [opinion](https://law.justia.com/cases/hawaii/supreme-court/1996/18087-2.html). The court considered hypotheticals used to explain legal principles, their context, and the jury instructions, and affirmed without finding prejudicial error. The decision does not establish that every hypothetical is proper or that violent imagery alone establishes misconduct.
 
@@ -248,7 +248,7 @@ The trial ended without a conviction. I still want answers about what the state 
       year    = {2026},
       month   = oct,
       url     = {https://gtcode.com/hawaii-courts/the-hypothetical-gun/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-hypothetical-gun}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-hypothetical-gun}}
     }
 
 **APA:**

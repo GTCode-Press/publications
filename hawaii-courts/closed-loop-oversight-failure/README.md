@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** February 15, 2026
-**Last Modified:** October 8, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -60,7 +60,7 @@ The Attorney General’s office opposed SB2107 in 2024 as unnecessary. [Judiciar
 
 ---
 
-*The Closed Loop is an ongoing series. Future installments will examine law enforcement oversight, the Ethics Commission, and campaign finance enforcement. If you have information relevant to these investigations, contact the author at [tips@GTCode.com](mailto:tips@gtcode.com).*
+*The Closed Loop is an ongoing series. Future installments will examine law enforcement oversight, the Ethics Commission, and campaign finance enforcement. If you have information relevant to these investigations, contact me at [tips@GTCode.com](mailto:tips@gtcode.com).*
 
 ## Records That Would Clarify the Loop
 
@@ -79,7 +79,7 @@ The series turns on reviewability. The most useful next records are ordinary: CJ
       year    = {2026},
       month   = feb,
       url     = {https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/},
-      note    = {Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/closed-loop-oversight-failure}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/closed-loop-oversight-failure}}
     }
 
 **APA:**

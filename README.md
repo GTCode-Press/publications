@@ -27,6 +27,7 @@ Current publications exposed by the Hugo publish configuration, with citation me
 - [Bing Indexing Diagnostics](diagnostics/bing-search-indexing-anomaly/)
 - [Before the Tax Office](disclosures/before-the-tax-office/)
 - [Cartography for Guppies](disclosures/cartography-for-guppies/)
+- [The Record: Threats, Attacks, and Official Misconduct in Hawaiʻi](record/)
 - [Accountability from Washington to Ward Avenue: What Federal Reform Means for Hawaii](articles/accountability-from-washington-to-ward-avenue/)
 - [The Cinema Debugger: Reinventing Code Review Through Semantic Graph Navigation and Multi-Resolution Intelligence](articles/cinema-debugger-semantic-code-review/)
 - [Epistemic Fragmentation in Multi-Model AI Systems: The Challenge of Synthesizing Divergent Knowledge Claims](articles/epistemic-fragmentation-multi-model-ai-systems/)

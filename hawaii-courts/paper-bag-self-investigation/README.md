@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** February 20, 2026
-**Last Modified:** October 8, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/paper-bag-self-investigation/
 **Section:** Investigations
 **Series:** The Closed Loop — Part II
@@ -271,7 +271,7 @@ The next procedural steps are concrete: publish SIPD's annual case, staffing, an
 
 ---
 
-*This is the second article in The Closed Loop series. [Part I: The Zero Commission](https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/) documented the judicial branch. If you have information about SIPD's operations, the SB2107 testimony, or the disposition of SIPD's required legislative reports, contact the author at [tips@GTCode.com](mailto:tips@gtcode.com).*
+*This is the second article in The Closed Loop series. [Part I: The Zero Commission](https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/) documented the judicial branch. If you have information about SIPD's operations, the SB2107 testimony, or the disposition of SIPD's required legislative reports, contact me at [tips@GTCode.com](mailto:tips@gtcode.com).*
 
 ---
 
@@ -309,7 +309,7 @@ The July case changes the earlier comparison: the list now includes a prosecutio
       year    = {2026},
       month   = feb,
       url     = {https://gtcode.com/hawaii-courts/paper-bag-self-investigation/},
-      note    = {The Closed Loop, Part II; Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/paper-bag-self-investigation}}
+      note    = {The Closed Loop, Part II; Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/paper-bag-self-investigation}}
     }
 
 **APA:**

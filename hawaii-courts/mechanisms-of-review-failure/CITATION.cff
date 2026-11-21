@@ -9,9 +9,8 @@ date-released: '2026-02-24'
 url: https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/
 repository-code: https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/mechanisms-of-review-failure
 license-url: https://gtcode.com/policies/content-use/
-abstract: A cautious mechanism library for evaluating review failures after primary
-  records are assembled, with attention to sealed records, complaint routing, written
-  dispositions, and oversight closure.
+abstract: A framework for examining how sealed records, complaint routing, and written
+  dispositions affect whether oversight bodies can review a complaint.
 keywords:
 - Review Failure
 - Sealed Records

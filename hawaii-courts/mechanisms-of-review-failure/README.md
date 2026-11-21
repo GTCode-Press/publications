@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** February 24, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -328,7 +328,7 @@ The framework should not be applied where ordinary records show substantive revi
       year    = {2026},
       month   = feb,
       url     = {https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/mechanisms-of-review-failure}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/mechanisms-of-review-failure}}
     }
 
 **APA:**

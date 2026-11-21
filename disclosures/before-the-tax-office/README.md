@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** October 1, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/disclosures/before-the-tax-office/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -102,7 +102,7 @@ Those conversations and the later Hartmann threat are separate reported events. 
 
 ## The Hartmann Threat and the Counsel Report
 
-After February 2016 and before the July 2017 trial, Gene and Rita Hartmann threatened me with death while I was under indictment and investigating for my defense. In context, I understood the warning as pressure to stop that investigation and disclosure. I reported it to Audrey L.E. Stanley[^1], who interrupted and dismissed my explanation. She later relayed a tentative departure concept and made clear that it came from the prosecution, not from her.
+After February 2016 and before the July 2017 trial, Gene and Rita Hartmann threatened me with death while I was under indictment and investigating for my defense. In context, I understood the warning as pressure to stop that investigation and disclosure. I reported it to Audrey L.E. Stanley[^1], who interrupted and dismissed my explanation. She later relayed a proposal that I leave Hawaiʻi and said it came from the prosecution.
 
 [The Threat Report](https://gtcode.com/hawaii-courts/the-threat-report/) preserves the words, Gene’s known information, Rita’s unresolved knowledge, the Hartmanns’ separate departure suggestion, and Stanley’s response. It examines what counsel documented and the legal questions. These events followed the inquiries described above; chronology alone does not establish who passed information to whom.
 
@@ -180,7 +180,7 @@ My move, housing records, private message, and café encounter preceded the tax-
       year    = {2026},
       month   = oct,
       url     = {https://gtcode.com/disclosures/before-the-tax-office/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/disclosures/before-the-tax-office}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/disclosures/before-the-tax-office}}
     }
 
 **APA:**

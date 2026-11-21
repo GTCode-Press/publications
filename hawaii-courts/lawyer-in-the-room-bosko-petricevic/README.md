@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** May 10, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -21,7 +21,7 @@ Bosko Petricevic represented the witness at the December 2, 2022 hearing before 
 
 Hawaiʻi Rule of Professional Conduct 8.3(b) requires a lawyer who knows of a judicial-conduct violation raising a substantial question as to the judge’s fitness for office to inform an appropriate authority. Rule 8.3(c) excludes information protected by Rule 1.6 from required disclosure.[^1] Whether Petricevic had actual knowledge, whether the conduct met the seriousness threshold, and whether disclosure was permitted determine whether he had a reporting duty. A violation also requires proof that the required report was not made.
 
-I am aware of no report. That does not establish that none was made, particularly through a confidential process. The interruption and sealing matter insofar as evidence connects them to the signal; neither independently establishes the reporting duty.
+I have seen no report by Petricevic to the Commission or another appropriate authority. Did he report what he saw? The recipient, date, and any confidential intake record could answer that question through authorized review.
 
 ## The Stress Test
 
@@ -35,7 +35,7 @@ Rule 8.3(b) is intentionally limited. Hawaiʻi’s own comment to Rule 8.3 expla
 
 That limitation matters. A lawyer need not report every sharp remark, every impatient ruling, every evidentiary mistake, or every instance of judicial discourtesy. Rule 8.3(b) should not become a weapon for relitigating adverse rulings through bar complaints.
 
-The alleged direction of a sworn answer and interruption of record preservation raise the fitness question. This article examines whether Petricevic knew of that conduct and what duties followed.
+The signal I saw Loo give the sworn witness and his interruption when I tried to put it on the record raise the fitness question. This article examines whether Petricevic knew of that conduct and what duties followed.
 
 ## The Knowledge Question
 
@@ -43,9 +43,9 @@ Rule 8.3(b) requires actual knowledge. That is a mental-state requirement, but i
 
 The inquiry is whether Mr. Petricevic perceived the gesture, understood it as communicating a desired answer to the witness, and had actual knowledge of conduct constituting a judicial violation serious enough to raise a substantial question as to fitness for office. A reporting-duty finding does not depend on his admitting that knowledge or reciting a particular rule number. If the alleged signal did not occur, it cannot supply the predicate; if counsel lacked actual knowledge, this reporting theory fails.
 
-The opportunity to perceive documented in [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) does not establish actual perception. What he heard, where he was looking, and his understanding of the conduct must be assessed together.
+I watched Loo turn toward the witness, look directly at him, and make a broad, side-to-side “no” signal before the witness answered. [I saw Petricevic facing the bench and looking toward Loo](https://gtcode.com/record/#account-14) at that moment. [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives the full courtroom sequence. What Petricevic saw, heard, and understood are questions for him and the people who were present.
 
-Hawaiʻi's Rule 1.0(f) defines knowledge as actual knowledge that may be inferred from circumstances. The relevant circumstances include the sequence, timing, participants' positions, the question and answer, and the immediate attempt to describe the gesture on the record. An ordinary sealing request does not itself establish that counsel perceived the signal or intended to conceal misconduct. [^1]
+Hawaiʻi's Rule 1.0(f) defines knowledge as actual knowledge that may be inferred from circumstances. The relevant circumstances include the sequence, timing, participants' positions, the question and answer, and the immediate attempt to describe the gesture on the record. Petricevic was looking toward Loo during the signal and later requested sealing. Ask him what he saw, what he understood, and why he requested the seal. [^1]
 
 The argument depends on actual perception and actual understanding shown by surrounding circumstances, not negligence-style “should have known” reasoning or sealing alone. If the surrounding circumstances show actual perception and actual understanding, the rule does not require him to admit that knowledge before the duty can be analyzed.
 
@@ -78,6 +78,8 @@ For Rule 8.3(b), this is material. A lawyer in the room cannot dismiss judicial 
 ## The Sealing Request Restricted Outside Review
 
 Petricevic requested sealing, and the court granted it. The resulting restriction limited outside access to the recorded proceedings. This section examines counsel’s request and its consequences for independent review; [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) holds the underlying courtroom account.
+
+Before the hearing, Petricevic urged a cross-injunction resolution that would have avoided live testimony. I declined. At the hearing, he cited the final Haleʻiwa Road encounter to portray me as stalking his client. I was cycling on the ocean-side public path when his client approached from behind in a vehicle, slowed beside me, and growled. I called 911. I did not get an opportunity to answer counsel’s portrayal at the hearing. The 911 and dispatch records can test the timing of my call. The hearing audio and file can test what counsel said and whether I was allowed to respond. The [complete account](https://gtcode.com/record/#account-14) separates that encounter from counsel’s later request to seal the record.
 
 The request and the court’s ruling raise separate questions: what did Petricevic ask to seal, and why? What did the judge authorize, and what authority and findings supported it? Was narrower protection considered for the question, answer, attempted statement for the record, and interruption? The written or recorded request, docket entries, order, and any findings could supply those answers.
 
@@ -147,7 +149,7 @@ The reporting-duty analysis depends on what counsel saw and understood and wheth
 
 Public records—including Mr. Petricevic's curriculum vitae on file with the Hawaiʻi Labor Relations Board—establish that Bosko Petricevic served as a Deputy Attorney General in the Employment Law Division of the Hawaiʻi Department of the Attorney General from June 2013 to March 2019.
 
-He had moved to private practice before the December 2, 2022 hearing before Judge Wilson Loo. These employment dates do not establish knowledge of the earlier prosecution or of the reported courtroom signal, and supply no independent element of this reporting-duty theory.
+He had moved to private practice before the December 2, 2022 hearing before Judge Wilson Loo. These employment dates do not establish knowledge of the earlier prosecution or of Loo’s courtroom signal, and supply no independent element of this reporting-duty theory.
 
 <span id="what-would-falsify-this"></span>
 
@@ -206,7 +208,7 @@ This article states the professional consequence if the knowledge, seriousness, 
       year    = {2026},
       month   = may,
       url     = {https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/lawyer-in-the-room-bosko-petricevic}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/lawyer-in-the-room-bosko-petricevic}}
     }
 
 **APA:**

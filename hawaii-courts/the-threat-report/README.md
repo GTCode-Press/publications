@@ -1,10 +1,10 @@
 # The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response
 
-> A death threat the author understood as pressure against his defense investigation and intended disclosure during a pending prosecution, counsel’s dismissal of his report, and a later tentative leave-Hawaiʻi proposal
+> The Hartmann death threat, Audrey Stanley’s response, and the proposal that I leave Hawaiʻi
 
 **Author:** Ekewaka Lono
 **Published:** October 1, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/the-threat-report/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -15,7 +15,7 @@
 
 > **Related reading:** [The Information Trail: Open Questions from 2015–2022]({{< relref "hawaii-courts/information-trail-2015-2022/index.md" >}}) lists participant-knowledge questions and records that could test possible connections.
 
-Audrey L.E. Stanley[^1] was my assigned public defender when I reported the Hartmann death threat. She dismissed my report and later relayed a tentative proposal involving my departure from Hawaiʻi.
+Gene Hartmann told me, “Stay away from [name withheld].” Rita Hartmann added, “Or you will get whacked.” My assigned public defender, Audrey L.E. Stanley[^1], called it a “conditional death threat” and dismissed it, in substance, as “no big deal.” She later relayed a proposal from the prosecution that I leave Hawaiʻi as a possible way to resolve the case.
 
 ## A Death Threat During My Defense Investigation {#a-death-threat-to-stop-my-defense-investigation}
 
@@ -42,6 +42,8 @@ Hawaiʻi law raises two questions about that account. HRS §710-1071 addresses t
 The witness-intimidation question requires evidence of what each speaker understood about my expected testimony and what the warning was intended to accomplish. My intention to testify and Gene’s knowledge of the case and investigation are part of my account. They do not, by themselves, establish either speaker’s understanding of my prospective testimony. *State v. Pudiquet* shows how circumstances can supply evidence of that belief and intent. *State v. Alston* distinguishes the intent elements of witness intimidation and terroristic threatening.[^4]
 
 The extortion question concerns whether the warning was used to make me abandon lawful investigation or disclosure I was pursuing in connection with my defense. It does not depend on prospective-witness status. The surrounding conversation, each speaker’s intent, my legal right to pursue the conduct, and whether the warning compelled or induced me to stop it still need examination.[^9] No criminal adjudication of the Hartmann conduct is reported here.
+
+The Record gives [my account of the Hartmann threat](https://gtcode.com/record/#entry-1) and [Stanley’s response](https://gtcode.com/record/#entry-8).
 
 ## What Stanley Heard From Me
 
@@ -154,7 +156,7 @@ I am asking Stanley to account for how she handled my report, what advice she ga
       year    = {2026},
       month   = oct,
       url     = {https://gtcode.com/hawaii-courts/the-threat-report/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-threat-report}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-threat-report}}
     }
 
 **APA:**

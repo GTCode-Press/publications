@@ -1,10 +1,10 @@
 # The Nod: A Firsthand Courtroom Account
 
-> A firsthand visual report and the record sequence that can test it
+> Judge Wilson Loo’s head signal and what the sealed audio can establish
 
 **Author:** Ekewaka Lono
 **Published:** February 12, 2026
-**Last Modified:** October 8, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/the-nod-visual-allegation/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -20,7 +20,7 @@ The December 2, 2022 hearing in the First Circuit Court in Honolulu was recorded
 
 The question before the sworn witness, (redacted), was whether he had furnished me LSD. I asked slowly and deliberately, using the full term lysergic acid diethylamide.
 
-The evidence was already in the file. I submitted a text message to the court in which I told (redacted), "I took the acid." Authorized review of the sealed court file could independently confirm the exhibit and establish what documentary evidence was available to Loo. The message and surrounding evidence supplied the context for my question about whether the witness had furnished that acid to me.
+The text-message exhibit was already in the court file. The witness submitted it. In the message, I told him, "I took the acid." I submitted emails. Authorized review of the sealed court file could independently confirm the exhibit and establish what documentary evidence was available to Loo. The message and surrounding evidence supplied the context for my question about whether the witness had furnished that acid to me.
 
 When the question was asked, I saw [Judge Loo](https://www.courts.state.hi.us/wp-content/uploads/2020/06/Loo-W-2019-FDS.pdf) turn from me toward the witness and signal with his head: *No*, with a nose-scrunching, lip-pursing expression. Petricevic was seated facing the bench. I saw both him and the witness looking toward Loo. What they perceived and understood remains unresolved.
 
@@ -34,7 +34,11 @@ My allegation is judicial interference with sworn testimony and interruption of 
 
 Motive is unresolved. My inference is that, in Hawaii's legal ecosystem, social position and credibility framing can affect who receives deference. 
 
+{{< evidence-callout tone="sealed" label="Sealed records" >}}
 The text-message exhibit and sworn denial remain in the sealed court record. Audio-only recording left the visual signal outside that recording, and the cutoff stopped my immediate description. Sealing restricted access to the aftermath. The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) holds the police responses, Commission dispositions, and Ethics Commission inquiry.
+{{< /evidence-callout >}}
+
+Read [my full account of Loo’s signal, interruption, and sealing](https://gtcode.com/record/#entry-14).
 
 ## The Separate Hearing Issue
 
@@ -42,7 +46,7 @@ Loo also cut off my explanation of the stalking, assault, and vehicle attacks; t
 
 ## Competing Factual Accounts and Limits {#ordinary-defenses-and-limits}
 
-The serious defenses are factual. A participant could deny that the gesture occurred. A witness could say the movement was ambiguous. A lawyer could say he did not see it or did not understand it as a signal. A judge could defend the cutoff as ordinary courtroom control. An investigator could conclude that the audio-only limitation makes the visual report hard to corroborate.
+The sealed audio can establish when I began describing the signal, Loo’s response, and what was happening at that moment. Ask Loo why he stopped me before I could describe what he had done. Ask the people in the room where they were looking, what they saw, and how they understood the movement.
 
 Those accounts must be tested against the evidence. Intent and the legal requirements for any violation remain separate from whether the gesture occurred.
 
@@ -73,7 +77,7 @@ The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signalin
       year    = {2026},
       month   = feb,
       url     = {https://gtcode.com/hawaii-courts/the-nod-visual-allegation/},
-      note    = {Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-nod-visual-allegation}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-nod-visual-allegation}}
     }
 
 **APA:**

@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** October 3, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -124,13 +124,15 @@ I assess that advice together with his handling of Kwak and the booth evidence. 
 
 Then Kanemoto gave his closing argument, and the judge called counsel into chambers.
 
+See [my account of retained counsel’s decisions and advice](https://gtcode.com/record/#entry-9) and [the mock-pistol closing](https://gtcode.com/record/#entry-7).
+
 ## IV. The Mock Pistol and the Chambers Turning Point
 
 After Kanemoto’s mock-pistol closing, the judge immediately called counsel into chambers. [The Hypothetical Gun](https://gtcode.com/hawaii-courts/the-hypothetical-gun/) describes Kanemoto’s words and gesture. Here I examine counsel’s response and the plea pressure that followed.
 
 No mistrial motion was made in my presence.
 
-I recall the judge instructing the jury to disregard the mock-pistol episode. [The Hypothetical Gun](https://gtcode.com/hawaii-courts/the-hypothetical-gun/#the-judge-called-chambers) examines that response and the prejudice standard. The transcript should establish the instruction's wording and timing.
+The judge also instructed the jury to disregard the mock-pistol episode. [The Hypothetical Gun](https://gtcode.com/hawaii-courts/the-hypothetical-gun/#the-judge-called-chambers) examines that response and the prejudice standard. The transcript will establish the instruction's exact wording and timing.
 
 That jury was still deciding whether to convict me of a felony. The argument raised a concrete question for counsel: was the instruction sufficient, or should he seek a mistrial or further relief? *State v. Lagat* places a mistrial ruling within the trial court's discretion.[^15] A request could have been denied; if granted, it could have led to another trial. I needed counsel to explain those options and the consequences of continuing before that jury. His file and the trial record could show how he assessed the instruction, what relief he considered or sought, and what he explained to me.
 
@@ -366,7 +368,7 @@ The transcript, retainer, and counsel’s file can show what he reviewed, invest
 | **Exclusion and alternative impeachment** | Discovery records; counsel file; admissibility motions and rulings; client communications | What counsel reviewed, why he kept charging material out, and what other means he investigated and pursued to challenge Kwak |
 | **Defense closing** | Closing transcript; preparation notes and client consultation, if recorded | Evidence used, choice of political theme, alternatives considered, and connection to the defense developed at trial; no assumed causal credit for the hung jury |
 | **Advice about my testimony** | Trial transcript; counsel notes; client communications; admissibility research | My trial testimony, counsel’s advice about the Hartmann episode, the risks and benefits he explained, his admissibility assessment, and my decision not to include it |
-| **Spoken closing and immediate interruption** | Closing transcript; minute entries; courtroom record | Exact language, objection, interruption or recess, chambers reference, exact wording and timing of the instruction I recall, mistrial request |
+| **Spoken closing and immediate interruption** | Closing transcript; minute entries; courtroom record | Exact language, objection, interruption or recess, chambers reference, whether the judge gave an instruction and its wording and timing if so, any mistrial request |
 | **Visual mock-pistol gesture** | Courtroom recording if any; contemporaneous notes; accounts from people present | Whether the hand gesture is independently corroborated |
 | **Chambers discussion** | Counsel/prosecutor notes; on-record reconstruction; judge's notes if preserved and accessible | Remedies discussed, plea discussion, and chronology |
 | **Counsel’s reporting-duty assessment** | Counsel notes and communications; any reporting or consultation records lawfully available | What counsel knew, whether he evaluated Rule 8.3(a), any Rule 1.6 limit, and whether he made a report |
@@ -466,7 +468,7 @@ Any participant with records that materially alter the chronology may respond th
       year    = {2026},
       month   = oct,
       url     = {https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-defense-table-went-quiet}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-defense-table-went-quiet}}
     }
 
 **APA:**

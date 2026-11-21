@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** February 5, 2026
-**Last Modified:** October 10, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/disclosures/cartography-for-guppies/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -49,7 +49,7 @@ The 2017 prosecution ended in a hung jury, no retrial, and later expungement. Pu
 
 Publication makes the account inspectable. Truth remains an evidence question, and public review does not necessarily produce a personal remedy.
 
-## What the Archive Is Supposed to Accomplish
+## What This Archive Exists to Do {#what-the-archive-is-supposed-to-accomplish}
 
 Publication has public and archival uses even when no institution acts immediately.
 
@@ -114,7 +114,7 @@ Welcome to Oʻahu Underground.
       year    = {2026},
       month   = feb,
       url     = {https://gtcode.com/disclosures/cartography-for-guppies/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/disclosures/cartography-for-guppies}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/disclosures/cartography-for-guppies}}
     }
 
 **APA:**
