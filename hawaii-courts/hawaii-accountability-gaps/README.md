@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** August 13, 2025
-**Last Modified:** October 9, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/
 **Section:** Investigations
 **Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
@@ -16,6 +16,8 @@
 This page is a guide to the case files. Each event has a primary article with its account, sources, and unanswered questions. The legal and theory articles use those accounts for specific questions; repeating an event elsewhere does not add corroboration.
 
 ## The Sequence and the Record Left Behind
+
+Read [The Record’s 25 firsthand entries and complaint outcomes](https://gtcode.com/record/) alongside this guide.
 
 | Subject | Primary article | Records that could answer the questions |
 | --- | --- | --- |
@@ -88,7 +90,7 @@ Corrections and responses can be sent under the [Corrections Policy](https://gtc
       year    = {2025},
       month   = aug,
       url     = {https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/},
-      note    = {Last modified 2026-10-09; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/hawaii-accountability-gaps}}
+      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/hawaii-accountability-gaps}}
     }
 
 **APA:**

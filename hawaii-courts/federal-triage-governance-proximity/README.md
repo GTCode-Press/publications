@@ -67,6 +67,7 @@ Confirmation of an investigation, transfer, or merits decision would change the 
 
 ## Read Next
 
+- [What happened to my complaints](https://gtcode.com/record/#case-outcomes)
 - [The Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/)
 - [The Two Questions](https://gtcode.com/hawaii-courts/two-questions-wilson-loo/)
 - [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/)

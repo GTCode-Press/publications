@@ -4,7 +4,7 @@
 
 **Author:** Ekewaka Lono
 **Published:** February 15, 2026
-**Last Modified:** October 8, 2026
+**Last Modified:** November 21, 2026
 **Canonical URL:** https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/
 **Section:** Investigations
 **Series:** The Closed Loop — Part I
@@ -122,6 +122,8 @@ The process runs behind confidentiality. This series intends to make the public-
 
 ## Records That Would Clarify the Commission
 
+In [my account of the Commission’s handling of my complaints](https://gtcode.com/record/#entry-24), I identify its stated reasons for closure and ask which evidence it reviewed.
+
 The Commission's public-reviewability problem would be narrowed by aggregate recusal statistics, anonymized disposition categories, confirmation of whether primary records were obtained before dismissal, complaint-processing timelines, conflict-screening procedures, advisory-opinion logs, and written explanations of how Rule 8.4 confidentiality interacts with a complainant's ability to obtain a date-stamped copy of their own filing.
 
 For an individual complaint, the original intake, evidence inventory, procedural notices, audio-access requests and responses, and stated disposition basis could identify where review became practically inaccessible. A dated comparison of those records should establish what primary evidence the Commission obtained and examined before closure, and what remained unavailable to the complainant.
@@ -174,7 +176,7 @@ The Commission also received 70 advisory opinion requests in FY 2018–2019 and 
       year    = {2026},
       month   = feb,
       url     = {https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/},
-      note    = {The Closed Loop, Part I; Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/zero-commission-judicial-conduct}}
+      note    = {The Closed Loop, Part I; Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/zero-commission-judicial-conduct}}
     }
 
 **APA:**
