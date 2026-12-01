@@ -1,15 +1,6 @@
 # The Chain of Custody
 
-> Edward Snowden, the unpublished archive, and the question of control
-
-**Author:** Ekewaka Lono
-**Published:** March 11, 2026
-**Last Modified:** October 8, 2026
-**Canonical URL:** https://gtcode.com/intelligence/snowden-archive-chain-of-custody/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Edward Snowden, the unpublished archive, and the question of control
 
 On June 23, 2013, a thirty-year-old former NSA contractor named Edward Joseph Snowden walked through Hong Kong International Airport carrying a passport that contemporary U.S. accounts said had been revoked the previous day. He boarded Aeroflot flight SU213 to Moscow. WikiLeaks legal adviser Sarah Harrison walked beside him. Today, he holds Russian citizenship.
 
@@ -572,22 +563,6 @@ The public record leaves decisive questions open while making Moscow's role hard
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026snowdenarchivechain,
-      author  = {Lono, Ekewaka},
-      title   = {The Chain of Custody},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = mar,
-      url     = {https://gtcode.com/intelligence/snowden-archive-chain-of-custody/},
-      note    = {Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/intelligence/snowden-archive-chain-of-custody}}
-    }
-
-**APA:**
-Lono, E. (2026, March 11). The Chain of Custody. *GTCode.com Investigations*. https://gtcode.com/intelligence/snowden-archive-chain-of-custody/ (Archived at https://github.com/GTCode-Press/publications/tree/main/intelligence/snowden-archive-chain-of-custody)
-
-**Chicago:**
-Ekewaka Lono. "The Chain of Custody." *GTCode.com Investigations*, March 11, 2026. https://gtcode.com/intelligence/snowden-archive-chain-of-custody/. Archived at https://github.com/GTCode-Press/publications/tree/main/intelligence/snowden-archive-chain-of-custody.

@@ -1,13 +1,5 @@
 # Part 1: Introduction to the Case Study
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/1-introduction/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## Introduction: A Tale of Two Theories
 
 To demonstrate the synthesis engine, we use a classic example from the history of science: the debate between **Geosyncline theory** and **Plate Tectonics**. This historical conflict is an ideal test case because it involves two well-defined, opposing theories that were eventually resolved into a more comprehensive model of Earth's geology.
@@ -30,22 +22,6 @@ By feeding the core concepts of these two theories into the system, we can see h
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20251introduction_486a,
-      author  = {{GTCode Editorial}},
-      title   = {Part 1: Introduction to the Case Study},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/1-introduction/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/1-introduction}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Part 1: Introduction to the Case Study. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/1-introduction/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/1-introduction)
-
-**Chicago:**
-GTCode Editorial. "Part 1: Introduction to the Case Study." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/1-introduction/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/1-introduction.

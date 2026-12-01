@@ -1,13 +1,5 @@
 # Chapter 2: SNO Foundations
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-2-sno-foundations/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## Why Structured Narrative Objects?
 
 At the heart of CNS 2.0 is the **Structured Narrative Object (SNO)**. To understand its importance, we must first recognize the limitations of simpler representations. Traditional vector embeddings, while powerful for capturing semantic similarity, are insufficient for dialectical reasoning because they discard three critical elements:
@@ -749,22 +741,6 @@ Before proceeding to Chapter 3, verify you can:
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter2sno,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 2: SNO Foundations},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-2-sno-foundations/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-2-sno-foundations}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 2: SNO Foundations. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-2-sno-foundations/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-2-sno-foundations)
-
-**Chicago:**
-GTCode Editorial. "Chapter 2: SNO Foundations." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-2-sno-foundations/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-2-sno-foundations.

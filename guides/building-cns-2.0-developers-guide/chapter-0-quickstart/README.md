@@ -1,13 +1,5 @@
 # Chapter 0: Quick Start - Your First SNO in 15 Minutes
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-0-quickstart/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## Welcome to CNS 2.0
 
 This guide will take you from zero to your first working Structured Narrative Object (SNO) in approximately 15 minutes. If you want to understand the "why" behind the code, start with [Chapter 1](https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-1-introduction/). If you want to prove this works right now, you're in the right place.
@@ -490,22 +482,6 @@ Now that you have a working CNS 2.0 environment and understand the basic concept
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter0quickstart,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 0: Quick Start - Your First SNO in 15 Minutes},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-0-quickstart/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-0-quickstart}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 0: Quick Start - Your First SNO in 15 Minutes. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-0-quickstart/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-0-quickstart)
-
-**Chicago:**
-GTCode Editorial. "Chapter 0: Quick Start - Your First SNO in 15 Minutes." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-0-quickstart/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-0-quickstart.

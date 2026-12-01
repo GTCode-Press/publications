@@ -1,13 +1,5 @@
 # Chapter 1: Introduction to CNS 2.0
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-1-introduction/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## The Challenge: Synthesizing Contradictory Knowledge
 The foundational research proposal, "CNS 2.0: A Practical Blueprint for Chiral Narrative Synthesis," opens by identifying a fundamental challenge in artificial intelligence:
 > "Complex domains—from scientific research to intelligence analysis—require synthesizing incomplete, uncertain, and contradictory information into coherent knowledge. Despite AI's success in pattern recognition, the cognitive challenge of reconciling conflicting hypotheses remains unsolved."
@@ -395,22 +387,6 @@ You are ready to proceed to Chapter 2: SNO Foundations
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter1introduction,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 1: Introduction to CNS 2.0},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-1-introduction/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-1-introduction}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 1: Introduction to CNS 2.0. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-1-introduction/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-1-introduction)
-
-**Chicago:**
-GTCode Editorial. "Chapter 1: Introduction to CNS 2.0." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-1-introduction/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-1-introduction.

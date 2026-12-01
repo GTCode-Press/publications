@@ -1,13 +1,5 @@
 # 04 — Mathematical Specification
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/mathematical-specification/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 04 — Mathematical Specification
 
 ## 1. Spaces and maps
@@ -218,22 +210,6 @@ E_R \leq \theta_R
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026mathematicalspecification,
-      author  = {{GTCode Editorial}},
-      title   = {04 — Mathematical Specification},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/mathematical-specification/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/mathematical-specification}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 04 — Mathematical Specification. *GTCode.com Guides*. https://gtcode.com/guides/cns/mathematical-specification/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/mathematical-specification)
-
-**Chicago:**
-GTCode Editorial. "04 — Mathematical Specification." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/mathematical-specification/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/mathematical-specification.

@@ -1,13 +1,5 @@
 # Adversarial Evidence And Access Modeling
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns-gcts/adversarial-evidence/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 GCTS is designed for environments where evidence is limited, contradictory,
 controlled, or strategically curated. The central discipline is simple:
 **absence has structure**.
@@ -99,22 +91,6 @@ Any report involving missing or controlled evidence should state:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026adversarialevidence_2f5c,
-      author  = {{GTCode Editorial}},
-      title   = {Adversarial Evidence And Access Modeling},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns-gcts/adversarial-evidence/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/adversarial-evidence}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). Adversarial Evidence And Access Modeling. *GTCode.com Guides*. https://gtcode.com/guides/cns-gcts/adversarial-evidence/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/adversarial-evidence)
-
-**Chicago:**
-GTCode Editorial. "Adversarial Evidence And Access Modeling." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns-gcts/adversarial-evidence/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/adversarial-evidence.

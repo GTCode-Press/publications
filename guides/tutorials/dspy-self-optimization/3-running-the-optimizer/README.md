@@ -1,13 +1,5 @@
 # 3. Running the DSPy Optimizer
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/dspy-self-optimization/3-running-the-optimizer/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 Now that we have defined our task with a `Signature`, a `Metric`, and a `trainset`, we can hand things over to the DSPy `BootstrapFewShot` optimizer. The optimizer's job is to explore different ways of prompting an LLM to find a prompt that reliably succeeds on our training examples, as judged by our `critic_pipeline_metric`.
 
 ### 1. Setting Up the DSPy Environment
@@ -79,22 +71,6 @@ In the final section, we will inspect the prompt that the optimizer generated an
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20253runningoptimizer,
-      author  = {{GTCode Editorial}},
-      title   = {3. Running the DSPy Optimizer},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/dspy-self-optimization/3-running-the-optimizer/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/3-running-the-optimizer}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). 3. Running the DSPy Optimizer. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/dspy-self-optimization/3-running-the-optimizer/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/3-running-the-optimizer)
-
-**Chicago:**
-GTCode Editorial. "3. Running the DSPy Optimizer." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/dspy-self-optimization/3-running-the-optimizer/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/3-running-the-optimizer.

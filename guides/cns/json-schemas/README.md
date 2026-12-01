@@ -1,13 +1,5 @@
 # JSON Schemas
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/json-schemas/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # JSON Schemas
 
 ## schemas/sno8.schema.json
@@ -342,22 +334,6 @@
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026jsonschemas,
-      author  = {{GTCode Editorial}},
-      title   = {JSON Schemas},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/json-schemas/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/json-schemas}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). JSON Schemas. *GTCode.com Guides*. https://gtcode.com/guides/cns/json-schemas/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/json-schemas)
-
-**Chicago:**
-GTCode Editorial. "JSON Schemas." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/json-schemas/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/json-schemas.

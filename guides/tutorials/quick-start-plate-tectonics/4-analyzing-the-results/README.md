@@ -1,13 +1,5 @@
 # Part 4: Analyzing the Results
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/4-analyzing-the-results/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 Once the synthesis engine generates a candidate SNO, the final step is to evaluate its quality. This is a two-part process: a quantitative evaluation performed by the system's "Critic" components, and a qualitative analysis where we compare the result to known scientific consensus.
 
 ### 1. Quantitative Evaluation: The Critic Pipeline
@@ -80,22 +72,6 @@ This walk-through demonstrates the end-to-end process of using the synthesis eng
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20254analyzingresults_67af,
-      author  = {{GTCode Editorial}},
-      title   = {Part 4: Analyzing the Results},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/4-analyzing-the-results/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/4-analyzing-the-results}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Part 4: Analyzing the Results. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/4-analyzing-the-results/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/4-analyzing-the-results)
-
-**Chicago:**
-GTCode Editorial. "Part 4: Analyzing the Results." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/4-analyzing-the-results/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/4-analyzing-the-results.

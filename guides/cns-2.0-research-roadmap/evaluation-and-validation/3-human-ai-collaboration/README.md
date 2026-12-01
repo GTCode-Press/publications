@@ -1,13 +1,5 @@
 # Project 3: Human-AI Collaboration
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/3-human-ai-collaboration/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ### The Challenge: Beyond Algorithmic Performance
 
 An AI system, no matter how algorithmically powerful, is only as effective as the human-computer interface through which it is used. The ultimate goal of CNS 2.0 is not to replace human analysts, but to **augment** their intelligence by offloading cognitive work and uncovering insights that would be difficult to find manually. This requires a deep understanding of how humans best interact with, interpret, and trust complex AI systems.
@@ -64,22 +56,6 @@ This research will be a cornerstone of the CNS 2.0 project, ensuring we build a 
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20253humanai,
-      author  = {{GTCode Editorial}},
-      title   = {Project 3: Human-AI Collaboration},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/3-human-ai-collaboration/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/3-human-ai-collaboration}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Project 3: Human-AI Collaboration. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/3-human-ai-collaboration/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/3-human-ai-collaboration)
-
-**Chicago:**
-GTCode Editorial. "Project 3: Human-AI Collaboration." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/3-human-ai-collaboration/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/3-human-ai-collaboration.

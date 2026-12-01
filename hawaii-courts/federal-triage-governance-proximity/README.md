@@ -1,15 +1,6 @@
 # Federal Triage: The Wilson Loo Referral
 
-> Referral chronology, federal legal requirements, sealed-record access, and unanswered agency review questions
-
-**Author:** Ekewaka Lono
-**Published:** February 28, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/federal-triage-governance-proximity/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Referral chronology, federal legal requirements, sealed-record access, and unanswered agency review questions
 
 I filed a referral with the DOJ Public Integrity Section on July 12, 2025. DOJ acknowledged receipt. Since that acknowledgment, DOJ has communicated no interview, investigation, transfer, or decision to me.[^receipt] Receipt does not establish whether the matter was assigned, investigated, transferred, or declined.
 
@@ -89,22 +80,6 @@ Confirmation of an investigation, transfer, or merits decision would change the 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026federaltriagegovernance,
-      author  = {Lono, Ekewaka},
-      title   = {Federal Triage: The Wilson Loo Referral},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/hawaii-courts/federal-triage-governance-proximity/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/federal-triage-governance-proximity}}
-    }
-
-**APA:**
-Lono, E. (2026, February 28). Federal Triage: The Wilson Loo Referral. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/federal-triage-governance-proximity/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/federal-triage-governance-proximity)
-
-**Chicago:**
-Ekewaka Lono. "Federal Triage: The Wilson Loo Referral." *GTCode.com Investigations*, February 28, 2026. https://gtcode.com/hawaii-courts/federal-triage-governance-proximity/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/federal-triage-governance-proximity.

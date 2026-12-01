@@ -1,13 +1,5 @@
 # Tutorial Part 2: Building the Parent SNOs
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/2-building-the-sno/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 This section establishes the **systematic SNO construction methodology** that serves as the template for DSPy automation. Each construction step demonstrates the quality control standards and structural requirements that must be maintained across n ≥ 30 automated synthesis pairs to ensure statistical validity.
 
 The manual construction process provides the **quality benchmark** for automated generation, establishing the evidence standards, reasoning graph complexity, and hypothesis precision required for rigorous synthesis validation. This methodology will be encoded in DSPy optimization to maintain scientific rigor while scaling to statistically significant sample sizes.
@@ -184,22 +176,6 @@ This template ensures that automated generation maintains the scientific rigor d
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20252buildingsno_8725,
-      author  = {{GTCode Editorial}},
-      title   = {Tutorial Part 2: Building the Parent SNOs},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/2-building-the-sno/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/2-building-the-sno}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Tutorial Part 2: Building the Parent SNOs. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/2-building-the-sno/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/2-building-the-sno)
-
-**Chicago:**
-GTCode Editorial. "Tutorial Part 2: Building the Parent SNOs." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/2-building-the-sno/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/2-building-the-sno.

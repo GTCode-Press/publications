@@ -1,13 +1,5 @@
 # 24 — Dashboard and Audit UI Plan
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/dashboard-audit-ui/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 24 — Dashboard and Audit UI Plan
 
 ## Purpose
@@ -108,22 +100,6 @@ Avoid:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026dashboardauditui,
-      author  = {{GTCode Editorial}},
-      title   = {24 — Dashboard and Audit UI Plan},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/dashboard-audit-ui/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/dashboard-audit-ui}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 24 — Dashboard and Audit UI Plan. *GTCode.com Guides*. https://gtcode.com/guides/cns/dashboard-audit-ui/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/dashboard-audit-ui)
-
-**Chicago:**
-GTCode Editorial. "24 — Dashboard and Audit UI Plan." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/dashboard-audit-ui/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/dashboard-audit-ui.

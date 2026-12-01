@@ -1,13 +1,5 @@
 # TRACE: Contrast-Guided Discovery — Overview
 
-**Author:** GTCode.com
-**Published:** November 15, 2026
-**Canonical URL:** https://gtcode.com/guides/trace/overview/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 > **Research proposal · Version 0.1 · 15 November 2026.** TRACE has not yet been empirically evaluated.
 
 **Start here:** [Read the full TRACE research proposal](https://gtcode.com/papers/trace/) · [Download the compiled PDF](https://gtcode.com/papers/trace/trace-research-proposal.pdf) · [Examine the proposed evaluation design](https://gtcode.com/guides/trace/evaluation/)
@@ -148,22 +140,6 @@ For the formal definitions, complete literature discussion and discussion of ris
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodecom2026overview,
-      author  = {{GTCode.com}},
-      title   = {TRACE: Contrast-Guided Discovery — Overview},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = nov,
-      url     = {https://gtcode.com/guides/trace/overview/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/trace/overview}}
-    }
-
-**APA:**
-GTCode.com (2026, November 15). TRACE: Contrast-Guided Discovery — Overview. *GTCode.com Guides*. https://gtcode.com/guides/trace/overview/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/trace/overview)
-
-**Chicago:**
-GTCode.com. "TRACE: Contrast-Guided Discovery — Overview." *GTCode.com Guides*, November 15, 2026. https://gtcode.com/guides/trace/overview/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/trace/overview.

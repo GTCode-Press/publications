@@ -1,15 +1,6 @@
 # What the Universe Remembers
 
-> Quantum birthmarks, the mystery of experience, and the possibility that choice becomes history
-
-**Author:** GTCode.com Research
-**Published:** October 12, 2026
-**Last Modified:** November 7, 2026
-**Canonical URL:** https://gtcode.com/articles/what-the-universe-remembers/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Quantum birthmarks, the mystery of experience, and the possibility that choice becomes history
 
 You may not remember the decision that changed your life.
 
@@ -271,22 +262,6 @@ The distinction between a surviving trace and readable information leads to a fu
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecomresearch2026whatuniverseremembers,
-      author  = {{GTCode.com Research}},
-      title   = {What the Universe Remembers},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/articles/what-the-universe-remembers/},
-      note    = {Last modified 2026-11-07; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/what-the-universe-remembers}}
-    }
-
-**APA:**
-GTCode.com Research (2026, October 12). What the Universe Remembers. *GTCode.com Articles*. https://gtcode.com/articles/what-the-universe-remembers/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/what-the-universe-remembers)
-
-**Chicago:**
-GTCode.com Research. "What the Universe Remembers." *GTCode.com Articles*, October 12, 2026. https://gtcode.com/articles/what-the-universe-remembers/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/what-the-universe-remembers.

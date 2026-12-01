@@ -1,13 +1,5 @@
 # 05 — SNO-8 Object Model
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/sno8-object-model/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 05 — SNO-8 Object Model
 
 ## SNO-8 schema
@@ -166,22 +158,6 @@ Synthesis lineage records:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026sno8objectmodel,
-      author  = {{GTCode Editorial}},
-      title   = {05 — SNO-8 Object Model},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/sno8-object-model/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/sno8-object-model}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 05 — SNO-8 Object Model. *GTCode.com Guides*. https://gtcode.com/guides/cns/sno8-object-model/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/sno8-object-model)
-
-**Chicago:**
-GTCode Editorial. "05 — SNO-8 Object Model." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/sno8-object-model/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/sno8-object-model.

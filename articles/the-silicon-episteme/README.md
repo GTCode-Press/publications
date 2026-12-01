@@ -1,14 +1,6 @@
 # The Silicon Episteme
 
-> A research proposal for controllable civilizational pretraining, synthetic future histories, and an experimental apparatus for separating universal structure from the accidents of human biology
-
-**Author:** GTCode.com Research
-**Published:** October 3, 2026
-**Canonical URL:** https://gtcode.com/articles/the-silicon-episteme/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A research proposal for controllable civilizational pretraining, synthetic future histories, and an experimental apparatus for separating universal structure from the accidents of human biology
 
 In Terry Bisson's *They're Made Out of Meat*[^1], two aliens survey Earth and refuse to believe that anything thinks inside those soft wet bodies. It's a joke about chauvinism, and it cuts the other way too. Every corpus we have used to train a foundation model assumes, without ever saying so, that the thinking behind it happened in meat. The datasets differ in language, century and politics, but they all come from one biological lineage: organisms that get hungry, get sick, raise children, die, and build institutions to manage all four. The books, contracts, jokes, diagnostic manuals and programming languages in a pretraining mix are what that lineage left behind.
 
@@ -463,22 +455,6 @@ Synthetic-data research has become good at producing answers, proofs, code and e
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecomresearch2026siliconepisteme,
-      author  = {{GTCode.com Research}},
-      title   = {The Silicon Episteme},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/articles/the-silicon-episteme/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/the-silicon-episteme}}
-    }
-
-**APA:**
-GTCode.com Research (2026, October 3). The Silicon Episteme. *GTCode.com Articles*. https://gtcode.com/articles/the-silicon-episteme/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/the-silicon-episteme)
-
-**Chicago:**
-GTCode.com Research. "The Silicon Episteme." *GTCode.com Articles*, October 3, 2026. https://gtcode.com/articles/the-silicon-episteme/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/the-silicon-episteme.

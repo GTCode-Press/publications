@@ -1,13 +1,5 @@
 # Tutorial Part 1: Introduction to the Case Study
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/1-introduction/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 This advanced tutorial demonstrates how a single, well-defined case study is used as a 'statistical prototype' to establish the methodology for a large-scale, scientifically rigorous validation of the CNS 2.0 synthesis engine. It is intended for researchers who need to understand the project's experimental design and validation framework.
 
 ## Statistical Prototype Design: Establishing the Mathematical Foundation
@@ -92,22 +84,6 @@ This statistical prototype provides the mathematical foundation and methodologic
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20251introduction_9f89,
-      author  = {{GTCode Editorial}},
-      title   = {Tutorial Part 1: Introduction to the Case Study},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/1-introduction/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/1-introduction}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Tutorial Part 1: Introduction to the Case Study. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/1-introduction/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/1-introduction)
-
-**Chicago:**
-GTCode Editorial. "Tutorial Part 1: Introduction to the Case Study." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/1-introduction/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/1-introduction.

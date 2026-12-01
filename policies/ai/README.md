@@ -1,14 +1,5 @@
 # AI Ethics Guidelines
 
-**Author:** GTCode Editorial
-**Published:** November 12, 2025
-**Last Modified:** October 8, 2026
-**Canonical URL:** https://gtcode.com/policies/ai/
-**Section:** Policies
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # AI Ethics Guidelines
 
 ## Access Policy
@@ -40,22 +31,6 @@ For questions about AI access policies:
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025ai,
-      author  = {{GTCode Editorial}},
-      title   = {AI Ethics Guidelines},
-      institution = {GTCode.com Policies},
-      year    = {2025},
-      month   = nov,
-      url     = {https://gtcode.com/policies/ai/},
-      note    = {Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/policies/ai}}
-    }
-
-**APA:**
-GTCode Editorial (2025, November 12). AI Ethics Guidelines. *GTCode.com Policies*. https://gtcode.com/policies/ai/ (Archived at https://github.com/GTCode-Press/publications/tree/main/policies/ai)
-
-**Chicago:**
-GTCode Editorial. "AI Ethics Guidelines." *GTCode.com Policies*, November 12, 2025. https://gtcode.com/policies/ai/. Archived at https://github.com/GTCode-Press/publications/tree/main/policies/ai.

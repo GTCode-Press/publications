@@ -1,15 +1,6 @@
 # The Defense Table Went Quiet
 
-> Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal.
-
-**Author:** Ekewaka Lono
-**Published:** October 3, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal.
 
 The State built its record through witness testimony, numbered exhibits, and arguments in court. Defense counsel had to respond through cross-examination, objections, offers of proof, motions, testimony, consultation, and preservation of issues for review.
 
@@ -457,22 +448,6 @@ Any participant with records that materially alter the chronology may respond th
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026defensetablewent,
-      author  = {Lono, Ekewaka},
-      title   = {The Defense Table Went Quiet},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-defense-table-went-quiet}}
-    }
-
-**APA:**
-Lono, E. (2026, October 3). The Defense Table Went Quiet. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-defense-table-went-quiet)
-
-**Chicago:**
-Ekewaka Lono. "The Defense Table Went Quiet." *GTCode.com Investigations*, October 3, 2026. https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-defense-table-went-quiet.

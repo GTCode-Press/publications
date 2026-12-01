@@ -1,13 +1,5 @@
 # 02 — Lineage Repair Audit
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/lineage-repair-audit/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 02 — Lineage Repair Audit
 
 ## Purpose
@@ -114,22 +106,6 @@ Avoid prose that sounds like a naming correction or political repair. Write the 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026lineagerepairaudit,
-      author  = {{GTCode Editorial}},
-      title   = {02 — Lineage Repair Audit},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/lineage-repair-audit/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/lineage-repair-audit}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 02 — Lineage Repair Audit. *GTCode.com Guides*. https://gtcode.com/guides/cns/lineage-repair-audit/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/lineage-repair-audit)
-
-**Chicago:**
-GTCode Editorial. "02 — Lineage Repair Audit." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/lineage-repair-audit/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/lineage-repair-audit.

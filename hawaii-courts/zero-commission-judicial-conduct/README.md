@@ -1,16 +1,6 @@
 # The Zero Commission
 
-> Closed Loop Part I on appointments, confidentiality rules, and complaint outcomes
-
-**Author:** Ekewaka Lono
-**Published:** February 15, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/
-**Section:** Investigations
-**Series:** The Closed Loop — Part I
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Closed Loop Part I on appointments, confidentiality rules, and complaint outcomes
 
 There is a building in Honolulu where complaints can leave almost no public review trail.
 
@@ -165,22 +155,6 @@ The Commission also received 70 advisory opinion requests in FY 2018–2019 and 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026zerocommissionjudicial,
-      author  = {Lono, Ekewaka},
-      title   = {The Zero Commission},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/},
-      note    = {The Closed Loop, Part I; Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/zero-commission-judicial-conduct}}
-    }
-
-**APA:**
-Lono, E. (2026, February 15). The Zero Commission. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/zero-commission-judicial-conduct)
-
-**Chicago:**
-Ekewaka Lono. "The Zero Commission." *GTCode.com Investigations*, February 15, 2026. https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/zero-commission-judicial-conduct.

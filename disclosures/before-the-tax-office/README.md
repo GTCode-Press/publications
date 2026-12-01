@@ -1,15 +1,6 @@
 # Before the Tax Office
 
-> The private-information and housing history, threats, and institutional account that followed
-
-**Author:** Ekewaka Lono
-**Published:** October 1, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/disclosures/before-the-tax-office/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## The private-information and housing history, threats, and institutional account that followed
 
 *A reporter-disclosure chronology and public accountability letter by Ekewaka Lono.*
 
@@ -169,22 +160,6 @@ My move, housing records, private message, and café encounter preceded the tax-
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026beforetaxoffice,
-      author  = {Lono, Ekewaka},
-      title   = {Before the Tax Office},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/disclosures/before-the-tax-office/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/disclosures/before-the-tax-office}}
-    }
-
-**APA:**
-Lono, E. (2026, October 1). Before the Tax Office. *GTCode.com Investigations*. https://gtcode.com/disclosures/before-the-tax-office/ (Archived at https://github.com/GTCode-Press/publications/tree/main/disclosures/before-the-tax-office)
-
-**Chicago:**
-Ekewaka Lono. "Before the Tax Office." *GTCode.com Investigations*, October 1, 2026. https://gtcode.com/disclosures/before-the-tax-office/. Archived at https://github.com/GTCode-Press/publications/tree/main/disclosures/before-the-tax-office.

@@ -1,13 +1,5 @@
 # Physics-Informed Spatiotemporal Digests: WSTD, OMR-Gated RF Verification, and Residual Security under Learned-Model Attackers
 
-**Author:** GTCode.com
-**Published:** April 1, 2026
-**Canonical URL:** https://gtcode.com/papers/maxwell-bound-spatiotemporal-digests-paper/
-**Section:** Research Papers
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # Physics-Informed Spatiotemporal Digests: WSTD, OMR-Gated RF Verification, and Residual Security under Learned-Model Attackers
 
 ## Abstract
@@ -1389,22 +1381,6 @@ That is a bounded claim. It is also, at least for now, a useful one.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @techreport{gtcodecom2026maxwellboundspatiotemporal,
-      author  = {{GTCode.com}},
-      title   = {Physics-Informed Spatiotemporal Digests: WSTD, OMR-Gated RF Verification, and Residual Security under Learned-Model Attackers},
-      institution = {GTCode.com Research Papers},
-      year    = {2026},
-      month   = apr,
-      url     = {https://gtcode.com/papers/maxwell-bound-spatiotemporal-digests-paper/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/papers/maxwell-bound-spatiotemporal-digests-paper}}
-    }
-
-**APA:**
-GTCode.com (2026, April 1). Physics-Informed Spatiotemporal Digests: WSTD, OMR-Gated RF Verification, and Residual Security under Learned-Model Attackers. *GTCode.com Research Papers*. https://gtcode.com/papers/maxwell-bound-spatiotemporal-digests-paper/ (Archived at https://github.com/GTCode-Press/publications/tree/main/papers/maxwell-bound-spatiotemporal-digests-paper)
-
-**Chicago:**
-GTCode.com. "Physics-Informed Spatiotemporal Digests: WSTD, OMR-Gated RF Verification, and Residual Security under Learned-Model Attackers." *GTCode.com Research Papers*, April 1, 2026. https://gtcode.com/papers/maxwell-bound-spatiotemporal-digests-paper/. Archived at https://github.com/GTCode-Press/publications/tree/main/papers/maxwell-bound-spatiotemporal-digests-paper.

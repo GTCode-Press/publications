@@ -1,13 +1,5 @@
 # The Cinema Debugger: Reinventing Code Review Through Semantic Graph Navigation and Multi-Resolution Intelligence
 
-**Author:** GTCode.com
-**Published:** January 9, 2026
-**Canonical URL:** https://gtcode.com/articles/cinema-debugger-semantic-code-review/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 What if code review could work like editing a film rather than proofreading a manuscript? This article introduces the Cinema Debugger paradigm: a fundamental reimagining of how developers navigate, understand, and approve code changes. Rather than scrolling through flat text diffs, reviewers scrub through temporal sequences of semantic changes, zoom between abstraction levels, and traverse knowledge graphs that connect every token to its architectural implications.
 
 ## The Problem: Code Review at Scale is Broken
@@ -407,22 +399,6 @@ The diffs are becoming dimensions. The scrollbar is becoming a timeline. The rev
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026cinemadebuggersemantic,
-      author  = {{GTCode.com}},
-      title   = {The Cinema Debugger: Reinventing Code Review Through Semantic Graph Navigation and Multi-Resolution Intelligence},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = jan,
-      url     = {https://gtcode.com/articles/cinema-debugger-semantic-code-review/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/cinema-debugger-semantic-code-review}}
-    }
-
-**APA:**
-GTCode.com (2026, January 9). The Cinema Debugger: Reinventing Code Review Through Semantic Graph Navigation and Multi-Resolution Intelligence. *GTCode.com Articles*. https://gtcode.com/articles/cinema-debugger-semantic-code-review/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/cinema-debugger-semantic-code-review)
-
-**Chicago:**
-GTCode.com. "The Cinema Debugger: Reinventing Code Review Through Semantic Graph Navigation and Multi-Resolution Intelligence." *GTCode.com Articles*, January 9, 2026. https://gtcode.com/articles/cinema-debugger-semantic-code-review/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/cinema-debugger-semantic-code-review.

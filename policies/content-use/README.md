@@ -1,13 +1,5 @@
 # Copyright and Republication
 
-**Author:** Ekewaka Lono
-**Published:** October 8, 2026
-**Canonical URL:** https://gtcode.com/policies/content-use/
-**Section:** Policies
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # Copyright and Republication
 
 Original reporting, essays, research, and other original material published by Ekewaka Lono through GTCode and Oahu Underground are protected by copyright. All rights reserved.
@@ -24,22 +16,6 @@ For permission, contact [inquire@gtcode.com](mailto:inquire@gtcode.com) with the
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{lono2026contentuse,
-      author  = {Lono, Ekewaka},
-      title   = {Copyright and Republication},
-      institution = {GTCode.com Policies},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/policies/content-use/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/policies/content-use}}
-    }
-
-**APA:**
-Lono, E. (2026, October 8). Copyright and Republication. *GTCode.com Policies*. https://gtcode.com/policies/content-use/ (Archived at https://github.com/GTCode-Press/publications/tree/main/policies/content-use)
-
-**Chicago:**
-Ekewaka Lono. "Copyright and Republication." *GTCode.com Policies*, October 8, 2026. https://gtcode.com/policies/content-use/. Archived at https://github.com/GTCode-Press/publications/tree/main/policies/content-use.

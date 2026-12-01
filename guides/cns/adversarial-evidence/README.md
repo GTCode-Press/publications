@@ -1,13 +1,5 @@
 # 15 — Risk Register and Failure Modes
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/adversarial-evidence/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 15 — Risk Register and Failure Modes
 
 ## Risk 1 — Reverting to verification/ranking
@@ -84,22 +76,6 @@ Mitigation: output category enforcement and confidence language table.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026adversarialevidence_c425,
-      author  = {{GTCode Editorial}},
-      title   = {15 — Risk Register and Failure Modes},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/adversarial-evidence/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/adversarial-evidence}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 15 — Risk Register and Failure Modes. *GTCode.com Guides*. https://gtcode.com/guides/cns/adversarial-evidence/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/adversarial-evidence)
-
-**Chicago:**
-GTCode Editorial. "15 — Risk Register and Failure Modes." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/adversarial-evidence/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/adversarial-evidence.

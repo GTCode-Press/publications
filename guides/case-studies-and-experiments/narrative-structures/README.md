@@ -1,13 +1,5 @@
 # Narrative Structures
 
-**Author:** GTCode Editorial
-**Published:** August 5, 2025
-**Canonical URL:** https://gtcode.com/guides/case-studies-and-experiments/narrative-structures/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## **Introduction**
 Narrative structure refers to the fundamental framework that shapes how a story is presented and understood.[^1] It constitutes the organized framework that influences the presentation of events, characters, and themes to an audience.[^3] Understanding narrative structure involves examining how various narrative elements, such as character actions and settings, interact and are organized.[^1] While initial analysis often begins with foundational questions about the "who, what, when, where, and why" of a story to grasp its basic facts, a deeper investigation into the plot's dramatic structure is required for full comprehension.[^1]
 A critical distinction within narratology is that between "story" and "plot".[^1] The "story," also known as
@@ -282,22 +274,6 @@ Ultimately, despite profound technological advancements, the core human need for
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025narrativestructures,
-      author  = {{GTCode Editorial}},
-      title   = {Narrative Structures},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = aug,
-      url     = {https://gtcode.com/guides/case-studies-and-experiments/narrative-structures/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/case-studies-and-experiments/narrative-structures}}
-    }
-
-**APA:**
-GTCode Editorial (2025, August 5). Narrative Structures. *GTCode.com Guides*. https://gtcode.com/guides/case-studies-and-experiments/narrative-structures/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/case-studies-and-experiments/narrative-structures)
-
-**Chicago:**
-GTCode Editorial. "Narrative Structures." *GTCode.com Guides*, August 5, 2025. https://gtcode.com/guides/case-studies-and-experiments/narrative-structures/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/case-studies-and-experiments/narrative-structures.

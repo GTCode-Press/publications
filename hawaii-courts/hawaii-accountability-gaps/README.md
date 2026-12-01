@@ -1,15 +1,6 @@
 # Hawaii Accountability Gaps: Case File Guide
 
-> A guide to the event accounts and the records needed to review them
-
-**Author:** Ekewaka Lono
-**Published:** August 13, 2025
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A guide to the event accounts and the records needed to review them
 
 ### Sources and Scope {#methodology--editorial-standards}
 
@@ -79,22 +70,6 @@ Corrections and responses can be sent under the [Corrections Policy](https://gtc
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2025hawaiiaccountabilitygaps,
-      author  = {Lono, Ekewaka},
-      title   = {Hawaii Accountability Gaps: Case File Guide},
-      journal = {GTCode.com Investigations},
-      year    = {2025},
-      month   = aug,
-      url     = {https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/hawaii-accountability-gaps}}
-    }
-
-**APA:**
-Lono, E. (2025, August 13). Hawaii Accountability Gaps: Case File Guide. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/hawaii-accountability-gaps)
-
-**Chicago:**
-Ekewaka Lono. "Hawaii Accountability Gaps: Case File Guide." *GTCode.com Investigations*, August 13, 2025. https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/hawaii-accountability-gaps.

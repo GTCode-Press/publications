@@ -1,15 +1,6 @@
 # The Review Gap
 
-> A police report marked “MISC PUB,” a closed assault referral, and a commission that declined renewed review
-
-**Author:** Ekewaka Lono
-**Published:** August 26, 2025
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/review-gap-police-judicial-oversight/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A police report marked “MISC PUB,” a closed assault referral, and a commission that declined renewed review
 
 <span id="legal-notice"></span>
 
@@ -130,22 +121,6 @@ These files do not establish coordination between police and judicial oversight.
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2025reviewgappolice,
-      author  = {Lono, Ekewaka},
-      title   = {The Review Gap},
-      journal = {GTCode.com Investigations},
-      year    = {2025},
-      month   = aug,
-      url     = {https://gtcode.com/hawaii-courts/review-gap-police-judicial-oversight/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/review-gap-police-judicial-oversight}}
-    }
-
-**APA:**
-Lono, E. (2025, August 26). The Review Gap. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/review-gap-police-judicial-oversight/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/review-gap-police-judicial-oversight)
-
-**Chicago:**
-Ekewaka Lono. "The Review Gap." *GTCode.com Investigations*, August 26, 2025. https://gtcode.com/hawaii-courts/review-gap-police-judicial-oversight/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/review-gap-police-judicial-oversight.

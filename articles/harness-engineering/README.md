@@ -1,14 +1,5 @@
 # Harness Engineering: From Agent Prompts to Engineering Control Systems
 
-**Author:** GTCode.com
-**Published:** March 4, 2026
-**Last Modified:** May 13, 2026
-**Canonical URL:** https://gtcode.com/articles/harness-engineering/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 *Harness engineering is the executable control layer around AI coding agents: repository knowledge, capability boundaries, context bundles, architectural invariants, runtime evidence, normalizing feedback loops, and lineage records that turn model output into maintainable software.*
 
 ## Executive Abstract
@@ -2576,22 +2567,6 @@ That is the difference between agentic code generation and agentic software engi
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026harnessengineering,
-      author  = {{GTCode.com}},
-      title   = {Harness Engineering: From Agent Prompts to Engineering Control Systems},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = mar,
-      url     = {https://gtcode.com/articles/harness-engineering/},
-      note    = {Last modified 2026-05-13; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/harness-engineering}}
-    }
-
-**APA:**
-GTCode.com (2026, March 4). Harness Engineering: From Agent Prompts to Engineering Control Systems. *GTCode.com Articles*. https://gtcode.com/articles/harness-engineering/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/harness-engineering)
-
-**Chicago:**
-GTCode.com. "Harness Engineering: From Agent Prompts to Engineering Control Systems." *GTCode.com Articles*, March 4, 2026. https://gtcode.com/articles/harness-engineering/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/harness-engineering.

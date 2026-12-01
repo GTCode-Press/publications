@@ -1,13 +1,5 @@
 # Geometric Semantic Communication for Emergent Multi-Agent Intelligence
 
-**Author:** GTCode.com
-**Published:** December 20, 2025
-**Canonical URL:** https://gtcode.com/papers/geometric-semantic-communication/
-**Section:** Research Papers
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 **A Research Agenda**
 
 ---
@@ -861,22 +853,6 @@ where $\rho(\mathbf{x})$ is local agent density and $\bar{\rho}$ is target unifo
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @techreport{gtcodecom2025geometricsemanticcommunication,
-      author  = {{GTCode.com}},
-      title   = {Geometric Semantic Communication for Emergent Multi-Agent Intelligence},
-      institution = {GTCode.com Research Papers},
-      year    = {2025},
-      month   = dec,
-      url     = {https://gtcode.com/papers/geometric-semantic-communication/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/papers/geometric-semantic-communication}}
-    }
-
-**APA:**
-GTCode.com (2025, December 20). Geometric Semantic Communication for Emergent Multi-Agent Intelligence. *GTCode.com Research Papers*. https://gtcode.com/papers/geometric-semantic-communication/ (Archived at https://github.com/GTCode-Press/publications/tree/main/papers/geometric-semantic-communication)
-
-**Chicago:**
-GTCode.com. "Geometric Semantic Communication for Emergent Multi-Agent Intelligence." *GTCode.com Research Papers*, December 20, 2025. https://gtcode.com/papers/geometric-semantic-communication/. Archived at https://github.com/GTCode-Press/publications/tree/main/papers/geometric-semantic-communication.

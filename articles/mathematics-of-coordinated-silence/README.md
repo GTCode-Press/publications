@@ -1,13 +1,5 @@
 # The Mathematics of Coordinated Silence
 
-**Author:** GTCode.com
-**Published:** February 4, 2026
-**Canonical URL:** https://gtcode.com/articles/mathematics-of-coordinated-silence/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 *How computational systems are learning to detect the invisible architecture of institutional coverups*
 
 ---
@@ -118,22 +110,6 @@ If other readers find themselves paying close attention—well, that's the natur
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026mathematicscoordinatedsilence,
-      author  = {{GTCode.com}},
-      title   = {The Mathematics of Coordinated Silence},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/articles/mathematics-of-coordinated-silence/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/mathematics-of-coordinated-silence}}
-    }
-
-**APA:**
-GTCode.com (2026, February 4). The Mathematics of Coordinated Silence. *GTCode.com Articles*. https://gtcode.com/articles/mathematics-of-coordinated-silence/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/mathematics-of-coordinated-silence)
-
-**Chicago:**
-GTCode.com. "The Mathematics of Coordinated Silence." *GTCode.com Articles*, February 4, 2026. https://gtcode.com/articles/mathematics-of-coordinated-silence/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/mathematics-of-coordinated-silence.

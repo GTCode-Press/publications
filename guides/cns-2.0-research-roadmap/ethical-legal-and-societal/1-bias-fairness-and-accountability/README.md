@@ -1,13 +1,5 @@
 # Project 1: Bias, Fairness, and Accountability
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/ethical-legal-and-societal/1-bias-fairness-and-accountability/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ### The Challenge: AI as a Mirror to Society
 
 AI systems trained on vast datasets of human-generated text can inadvertently learn, reflect, and even amplify the societal biases present in that data. A system like CNS 2.0, designed to synthesize knowledge from the world's information, is particularly vulnerable. If source narratives are biased, the resulting synthesis may be biased as well, creating a risk of laundering biased opinions into seemingly objective, machine-generated conclusions. This raises critical questions that we must address head-on.
@@ -56,22 +48,6 @@ Ultimately, this work seeks to build the essential foundation of trust between u
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20251biasfairness,
-      author  = {{GTCode Editorial}},
-      title   = {Project 1: Bias, Fairness, and Accountability},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/ethical-legal-and-societal/1-bias-fairness-and-accountability/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/ethical-legal-and-societal/1-bias-fairness-and-accountability}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Project 1: Bias, Fairness, and Accountability. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/ethical-legal-and-societal/1-bias-fairness-and-accountability/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/ethical-legal-and-societal/1-bias-fairness-and-accountability)
-
-**Chicago:**
-GTCode Editorial. "Project 1: Bias, Fairness, and Accountability." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/ethical-legal-and-societal/1-bias-fairness-and-accountability/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/ethical-legal-and-societal/1-bias-fairness-and-accountability.

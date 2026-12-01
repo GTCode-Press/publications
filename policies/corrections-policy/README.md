@@ -1,14 +1,5 @@
 # Corrections Policy
 
-**Author:** GTCode Editorial
-**Published:** February 14, 2026
-**Last Modified:** June 12, 2026
-**Canonical URL:** https://gtcode.com/policies/corrections-policy/
-**Section:** Policies
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # Corrections Policy
 
 Accuracy is treated as an ongoing obligation.
@@ -36,22 +27,6 @@ Send correction requests to [tips@GTCode.com](mailto:tips@gtcode.com) with subje
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026correctionspolicy,
-      author  = {{GTCode Editorial}},
-      title   = {Corrections Policy},
-      institution = {GTCode.com Policies},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/policies/corrections-policy/},
-      note    = {Last modified 2026-06-12; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/policies/corrections-policy}}
-    }
-
-**APA:**
-GTCode Editorial (2026, February 14). Corrections Policy. *GTCode.com Policies*. https://gtcode.com/policies/corrections-policy/ (Archived at https://github.com/GTCode-Press/publications/tree/main/policies/corrections-policy)
-
-**Chicago:**
-GTCode Editorial. "Corrections Policy." *GTCode.com Policies*, February 14, 2026. https://gtcode.com/policies/corrections-policy/. Archived at https://github.com/GTCode-Press/publications/tree/main/policies/corrections-policy.

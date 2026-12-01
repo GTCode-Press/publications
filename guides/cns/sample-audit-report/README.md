@@ -1,13 +1,5 @@
 # Sample CNS 8.0 Audit Report
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/sample-audit-report/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # Sample CNS 8.0 Audit Report
 
 ## Synthesis status
@@ -73,22 +65,6 @@ The synthesis narrows the contradiction by dose context but does not erase subgr
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026sampleauditreport,
-      author  = {{GTCode Editorial}},
-      title   = {Sample CNS 8.0 Audit Report},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/sample-audit-report/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/sample-audit-report}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). Sample CNS 8.0 Audit Report. *GTCode.com Guides*. https://gtcode.com/guides/cns/sample-audit-report/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/sample-audit-report)
-
-**Chicago:**
-GTCode Editorial. "Sample CNS 8.0 Audit Report." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/sample-audit-report/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/sample-audit-report.

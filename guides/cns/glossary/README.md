@@ -1,13 +1,5 @@
 # 17 — Glossary
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/glossary/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 17 — Glossary
 
 **Chiral Narrative Synthesis (CNS):** A framework for grounded dialectical synthesis over structured narrative objects.
@@ -70,22 +62,6 @@
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026glossary_98c4,
-      author  = {{GTCode Editorial}},
-      title   = {17 — Glossary},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/glossary/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/glossary}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 17 — Glossary. *GTCode.com Guides*. https://gtcode.com/guides/cns/glossary/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/glossary)
-
-**Chicago:**
-GTCode Editorial. "17 — Glossary." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/glossary/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/glossary.

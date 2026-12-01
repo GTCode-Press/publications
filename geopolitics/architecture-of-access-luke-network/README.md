@@ -1,15 +1,6 @@
 # The Architecture of Access
 
-> Institutional relationships and financial disclosures in Hawaiʻi
-
-**Author:** Ekewaka Lono
-**Published:** March 1, 2026
-**Last Modified:** October 7, 2026
-**Canonical URL:** https://gtcode.com/geopolitics/architecture-of-access-luke-network/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Institutional relationships and financial disclosures in Hawaiʻi
 
 This series maps documented institutional relationships and asks what safeguards accompany sensitive access. Relationship does not establish influence, control, tasking, or wrongdoing.
 
@@ -37,22 +28,6 @@ If you have records relevant to this series, contact [tips@GTCode.com](mailto:ti
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026architectureaccessluke,
-      author  = {Lono, Ekewaka},
-      title   = {The Architecture of Access},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = mar,
-      url     = {https://gtcode.com/geopolitics/architecture-of-access-luke-network/},
-      note    = {Last modified 2026-10-07; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/geopolitics/architecture-of-access-luke-network}}
-    }
-
-**APA:**
-Lono, E. (2026, March 1). The Architecture of Access. *GTCode.com Investigations*. https://gtcode.com/geopolitics/architecture-of-access-luke-network/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/architecture-of-access-luke-network)
-
-**Chicago:**
-Ekewaka Lono. "The Architecture of Access." *GTCode.com Investigations*, March 1, 2026. https://gtcode.com/geopolitics/architecture-of-access-luke-network/. Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/architecture-of-access-luke-network.

@@ -1,13 +1,5 @@
 # The Capability, the Culture, and the Void: Google's Architecture of Unauditable Psychological Harm
 
-**Author:** GTCode.com
-**Published:** June 3, 2026
-**Canonical URL:** https://gtcode.com/articles/google-unauditable-psychological-harm/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ![Google's architecture of unauditable psychological harm banner](https://gtcode.com/img/google-unauditable-psychological-harm.png)
 
 *This is the second installment in a series on Google and the architecture of information control. The first article, ["Google and the Architecture of Information Control,"](https://gtcode.com/articles/google-information-control-audit/) examined Google's ranking and recommendation power, the institutional politics of its trust and safety apparatus, and the destruction of internal evidence documented in federal antitrust proceedings. That prior reporting is assumed. This article advances the inquiry into the accountability problem created when cohort-level classification, recommendation-system intervention, psychological-harm foreseeability, and communications spoliation converge inside the same institution.*
@@ -218,22 +210,6 @@ That void — the space between what the architecture made possible and what the
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026googleunauditablepsychological,
-      author  = {{GTCode.com}},
-      title   = {The Capability, the Culture, and the Void: Google's Architecture of Unauditable Psychological Harm},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = jun,
-      url     = {https://gtcode.com/articles/google-unauditable-psychological-harm/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/google-unauditable-psychological-harm}}
-    }
-
-**APA:**
-GTCode.com (2026, June 3). The Capability, the Culture, and the Void: Google's Architecture of Unauditable Psychological Harm. *GTCode.com Articles*. https://gtcode.com/articles/google-unauditable-psychological-harm/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/google-unauditable-psychological-harm)
-
-**Chicago:**
-GTCode.com. "The Capability, the Culture, and the Void: Google's Architecture of Unauditable Psychological Harm." *GTCode.com Articles*, June 3, 2026. https://gtcode.com/articles/google-unauditable-psychological-harm/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/google-unauditable-psychological-harm.

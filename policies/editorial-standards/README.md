@@ -1,14 +1,5 @@
 # Editorial Standards
 
-**Author:** GTCode Editorial
-**Published:** February 14, 2026
-**Last Modified:** October 8, 2026
-**Canonical URL:** https://gtcode.com/policies/editorial-standards/
-**Section:** Policies
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # Editorial Standards
 
 Oahu Underground reporting follows an evidence-first process.
@@ -73,22 +64,6 @@ Questions about standards can be sent to [tips@GTCode.com](mailto:tips@gtcode.co
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026editorialstandards,
-      author  = {{GTCode Editorial}},
-      title   = {Editorial Standards},
-      institution = {GTCode.com Policies},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/policies/editorial-standards/},
-      note    = {Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/policies/editorial-standards}}
-    }
-
-**APA:**
-GTCode Editorial (2026, February 14). Editorial Standards. *GTCode.com Policies*. https://gtcode.com/policies/editorial-standards/ (Archived at https://github.com/GTCode-Press/publications/tree/main/policies/editorial-standards)
-
-**Chicago:**
-GTCode Editorial. "Editorial Standards." *GTCode.com Policies*, February 14, 2026. https://gtcode.com/policies/editorial-standards/. Archived at https://github.com/GTCode-Press/publications/tree/main/policies/editorial-standards.

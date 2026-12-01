@@ -1,14 +1,5 @@
 # The Body Keeps the Receipts
 
-**Author:** Ekewaka Lono
-**Published:** February 26, 2026
-**Last Modified:** October 7, 2026
-**Canonical URL:** https://gtcode.com/personal-essays/the-body-keeps-the-receipts/
-**Section:** Personal Essays
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## I. What Is Remembered
 
 > **Account and authorship:** GTCode.com is my own publication. I supply the personal history, presented here in an AI-assisted research review and editorial synthesis. This first-person account draws on my recollections in the first-person letter, plus additional recollections about the graduation party, bruxism, hearing symptoms, and drumming that are not in the letter. The essays are not independent corroboration, and the cited research does not verify the individual events.
@@ -131,22 +122,6 @@ The personal chronology follows the companion open letter and uses school grades
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026bodykeepsreceipts,
-      author  = {Lono, Ekewaka},
-      title   = {The Body Keeps the Receipts},
-      journal = {GTCode.com Personal Essays},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/personal-essays/the-body-keeps-the-receipts/},
-      note    = {Last modified 2026-10-07; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/personal-essays/the-body-keeps-the-receipts}}
-    }
-
-**APA:**
-Lono, E. (2026, February 26). The Body Keeps the Receipts. *GTCode.com Personal Essays*. https://gtcode.com/personal-essays/the-body-keeps-the-receipts/ (Archived at https://github.com/GTCode-Press/publications/tree/main/personal-essays/the-body-keeps-the-receipts)
-
-**Chicago:**
-Ekewaka Lono. "The Body Keeps the Receipts." *GTCode.com Personal Essays*, February 26, 2026. https://gtcode.com/personal-essays/the-body-keeps-the-receipts/. Archived at https://github.com/GTCode-Press/publications/tree/main/personal-essays/the-body-keeps-the-receipts.

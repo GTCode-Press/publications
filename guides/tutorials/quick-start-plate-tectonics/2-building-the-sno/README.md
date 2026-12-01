@@ -1,13 +1,5 @@
 # Part 2: Building the Parent SNOs
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/2-building-the-sno/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 This section provides the Python code to construct the two parent Structured Narrative Objects (SNOs): one for Geosyncline theory and one for Plate Tectonics.
 
 ### Setting Up the Environment
@@ -125,22 +117,6 @@ print("SNO_PlateTectonics created successfully.")
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20252buildingsno_bfc8,
-      author  = {{GTCode Editorial}},
-      title   = {Part 2: Building the Parent SNOs},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/2-building-the-sno/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/2-building-the-sno}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Part 2: Building the Parent SNOs. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/2-building-the-sno/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/2-building-the-sno)
-
-**Chicago:**
-GTCode Editorial. "Part 2: Building the Parent SNOs." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/2-building-the-sno/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/2-building-the-sno.

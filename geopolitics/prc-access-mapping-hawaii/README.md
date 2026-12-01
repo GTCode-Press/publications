@@ -1,16 +1,6 @@
 # The Bridges
 
-> Public-record mapping of Pacific Forum, APCSS Foundation, Punahou, and PRC-facing institutional engagement characterized by cited sources
-
-**Author:** Ekewaka Lono
-**Published:** March 1, 2026
-**Last Modified:** October 8, 2026
-**Canonical URL:** https://gtcode.com/geopolitics/prc-access-mapping-hawaii/
-**Section:** Investigations
-**Series:** The Architecture of Access — Part I
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Public-record mapping of Pacific Forum, APCSS Foundation, Punahou, and PRC-facing institutional engagement characterized by cited sources
 
 *Part I of [The Architecture of Access](https://gtcode.com/geopolitics/architecture-of-access-luke-network/), examining documented PRC-facing institutional relationships and the safeguards attached to access.*
 
@@ -366,22 +356,6 @@ The relevant custodians are ordinary: Punahou, Pacific Forum, APCSS Foundation, 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026prcaccessmapping,
-      author  = {Lono, Ekewaka},
-      title   = {The Bridges},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = mar,
-      url     = {https://gtcode.com/geopolitics/prc-access-mapping-hawaii/},
-      note    = {The Architecture of Access, Part I; Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/geopolitics/prc-access-mapping-hawaii}}
-    }
-
-**APA:**
-Lono, E. (2026, March 1). The Bridges. *GTCode.com Investigations*. https://gtcode.com/geopolitics/prc-access-mapping-hawaii/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/prc-access-mapping-hawaii)
-
-**Chicago:**
-Ekewaka Lono. "The Bridges." *GTCode.com Investigations*, March 1, 2026. https://gtcode.com/geopolitics/prc-access-mapping-hawaii/. Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/prc-access-mapping-hawaii.

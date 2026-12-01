@@ -1,13 +1,5 @@
 # GCTS Theory
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns-gcts/theory/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 GCTS separates three questions that are often collapsed:
 
 1. What is strictly proven?
@@ -211,22 +203,6 @@ The system must emit `P(c | E,A,I)`, `P0(c | E)`, and `Conf(c)` separately.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026theory_42e5,
-      author  = {{GTCode Editorial}},
-      title   = {GCTS Theory},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns-gcts/theory/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/theory}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). GCTS Theory. *GTCode.com Guides*. https://gtcode.com/guides/cns-gcts/theory/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/theory)
-
-**Chicago:**
-GTCode Editorial. "GCTS Theory." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns-gcts/theory/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/theory.

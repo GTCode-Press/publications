@@ -1,13 +1,5 @@
 # Tutorial Part 4: Analyzing the Results
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/4-analyzing-the-results/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 This section demonstrates the **two-part statistical analysis protocol** that provides the empirical foundation for CNS 2.0 validation. The quantitative metrics and qualitative ground truth validation framework established here scales directly to hypothesis testing across n ≥ 30 synthesis pairs, generating the statistical evidence required for publication-quality validation.
 
 The analysis protocol demonstrates how individual synthesis results contribute to the statistical validation of CNS 2.0's core hypothesis: that dialectical synthesis systematically generates higher-quality narratives than parent components with measurable effect sizes and statistical significance.
@@ -172,22 +164,6 @@ The manual prototype validates the core synthesis methodology and establishes th
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20254analyzingresults_b20d,
-      author  = {{GTCode Editorial}},
-      title   = {Tutorial Part 4: Analyzing the Results},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/4-analyzing-the-results/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/4-analyzing-the-results}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Tutorial Part 4: Analyzing the Results. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/4-analyzing-the-results/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/4-analyzing-the-results)
-
-**Chicago:**
-GTCode Editorial. "Tutorial Part 4: Analyzing the Results." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/4-analyzing-the-results/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/4-analyzing-the-results.

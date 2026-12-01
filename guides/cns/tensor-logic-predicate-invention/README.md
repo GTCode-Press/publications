@@ -1,13 +1,5 @@
 # 07 — Tensor Logic and Predicate Invention
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/tensor-logic-predicate-invention/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 07 — Tensor Logic and Predicate Invention
 
 ## Why tensor logic belongs in CNS
@@ -135,22 +127,6 @@ The first implementation should use simple dense/sparse tensors in Python:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026tensorlogicpredicate,
-      author  = {{GTCode Editorial}},
-      title   = {07 — Tensor Logic and Predicate Invention},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/tensor-logic-predicate-invention/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/tensor-logic-predicate-invention}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 07 — Tensor Logic and Predicate Invention. *GTCode.com Guides*. https://gtcode.com/guides/cns/tensor-logic-predicate-invention/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/tensor-logic-predicate-invention)
-
-**Chicago:**
-GTCode Editorial. "07 — Tensor Logic and Predicate Invention." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/tensor-logic-predicate-invention/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/tensor-logic-predicate-invention.

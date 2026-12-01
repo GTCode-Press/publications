@@ -1,15 +1,6 @@
 # The Lawyer in the Room
 
-> What did Petricevic see and understand, and did Rule 8.3(b) require him to report?
-
-**Author:** Ekewaka Lono
-**Published:** May 10, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## What did Petricevic see and understand, and did Rule 8.3(b) require him to report?
 
 <span id="evidence-classification"></span>
 
@@ -197,22 +188,6 @@ This article states the professional consequence if the knowledge, seriousness, 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026lawyerroombosko,
-      author  = {Lono, Ekewaka},
-      title   = {The Lawyer in the Room},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/lawyer-in-the-room-bosko-petricevic}}
-    }
-
-**APA:**
-Lono, E. (2026, May 10). The Lawyer in the Room. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/lawyer-in-the-room-bosko-petricevic)
-
-**Chicago:**
-Ekewaka Lono. "The Lawyer in the Room." *GTCode.com Investigations*, May 10, 2026. https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/lawyer-in-the-room-bosko-petricevic.

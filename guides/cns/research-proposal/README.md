@@ -1,13 +1,5 @@
 # 01 — CNS 8.0 Research Proposal
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/research-proposal/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 01 — CNS 8.0 Research Proposal
 
 ## Title
@@ -107,22 +99,6 @@ The first CNS 8.0 MVP targets:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026researchproposal,
-      author  = {{GTCode Editorial}},
-      title   = {01 — CNS 8.0 Research Proposal},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/research-proposal/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/research-proposal}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 01 — CNS 8.0 Research Proposal. *GTCode.com Guides*. https://gtcode.com/guides/cns/research-proposal/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/research-proposal)
-
-**Chicago:**
-GTCode Editorial. "01 — CNS 8.0 Research Proposal." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/research-proposal/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/research-proposal.

@@ -1,13 +1,5 @@
 # Epistemic Fragmentation in Multi-Model AI Systems: The Challenge of Synthesizing Divergent Knowledge Claims
 
-**Author:** GTCode.com
-**Published:** November 9, 2025
-**Canonical URL:** https://gtcode.com/articles/epistemic-fragmentation-multi-model-ai-systems/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 > **Update:** This article reflects the earlier CNS/SNO framing of epistemic
 > fragmentation. The current CNS research line is
 > **[CNS 7.1 / GCTS](https://gtcode.com/guides/cns-gcts/)**, which extends the work with
@@ -579,22 +571,6 @@ What remains is implementation—and the will to demand that our AI systems do b
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2025epistemicfragmentationmulti,
-      author  = {{GTCode.com}},
-      title   = {Epistemic Fragmentation in Multi-Model AI Systems: The Challenge of Synthesizing Divergent Knowledge Claims},
-      journal = {GTCode.com Articles},
-      year    = {2025},
-      month   = nov,
-      url     = {https://gtcode.com/articles/epistemic-fragmentation-multi-model-ai-systems/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/epistemic-fragmentation-multi-model-ai-systems}}
-    }
-
-**APA:**
-GTCode.com (2025, November 9). Epistemic Fragmentation in Multi-Model AI Systems: The Challenge of Synthesizing Divergent Knowledge Claims. *GTCode.com Articles*. https://gtcode.com/articles/epistemic-fragmentation-multi-model-ai-systems/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/epistemic-fragmentation-multi-model-ai-systems)
-
-**Chicago:**
-GTCode.com. "Epistemic Fragmentation in Multi-Model AI Systems: The Challenge of Synthesizing Divergent Knowledge Claims." *GTCode.com Articles*, November 9, 2025. https://gtcode.com/articles/epistemic-fragmentation-multi-model-ai-systems/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/epistemic-fragmentation-multi-model-ai-systems.

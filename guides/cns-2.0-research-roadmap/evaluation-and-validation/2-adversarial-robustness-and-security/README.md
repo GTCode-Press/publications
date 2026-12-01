@@ -1,13 +1,5 @@
 # Project 2: Adversarial Robustness & Security
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/2-adversarial-robustness-and-security/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ### The Challenge: From Benign Errors to Malicious Attacks
 
 Standard evaluation tests a system's performance under normal, benign conditions. However, a system designed to operate on real-world information from the open internet will inevitably face adversaries who wish to manipulate its conclusions. These are not random errors; they are carefully crafted attacks designed to exploit a system's reasoning and data-processing vulnerabilities to produce a desired, incorrect, and potentially harmful output.
@@ -65,22 +57,6 @@ This work is critical for building the public and expert trust necessary for the
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20252adversarialrobustness,
-      author  = {{GTCode Editorial}},
-      title   = {Project 2: Adversarial Robustness & Security},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/2-adversarial-robustness-and-security/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/2-adversarial-robustness-and-security}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Project 2: Adversarial Robustness & Security. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/2-adversarial-robustness-and-security/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/2-adversarial-robustness-and-security)
-
-**Chicago:**
-GTCode Editorial. "Project 2: Adversarial Robustness & Security." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/2-adversarial-robustness-and-security/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/2-adversarial-robustness-and-security.

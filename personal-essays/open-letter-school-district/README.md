@@ -1,15 +1,6 @@
 # An Open Letter to [Redacted] Township School District
 
-> A request for institutional accountability for peer violence, school responses, head injuries, and educational consequences during 1988–1992
-
-**Author:** Ekewaka Lono
-**Published:** September 27, 2026
-**Last Modified:** October 14, 2026
-**Canonical URL:** https://gtcode.com/personal-essays/open-letter-school-district/
-**Section:** Personal Essays
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A request for institutional accountability for peer violence, school responses, head injuries, and educational consequences during 1988–1992
 
 ![An Open Letter to [Redacted] Township School District — A confidential student records folder with redactions and an official open letter manuscript on an administrative conference table, with an empty school hallway and library in the background.](open-letter-school-district.jpg)
 
@@ -215,22 +206,6 @@ Ekewaka Lono
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026openletterschool,
-      author  = {Lono, Ekewaka},
-      title   = {An Open Letter to [Redacted] Township School District},
-      journal = {GTCode.com Personal Essays},
-      year    = {2026},
-      month   = sep,
-      url     = {https://gtcode.com/personal-essays/open-letter-school-district/},
-      note    = {Last modified 2026-10-14; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/personal-essays/open-letter-school-district}}
-    }
-
-**APA:**
-Lono, E. (2026, September 27). An Open Letter to [Redacted] Township School District. *GTCode.com Personal Essays*. https://gtcode.com/personal-essays/open-letter-school-district/ (Archived at https://github.com/GTCode-Press/publications/tree/main/personal-essays/open-letter-school-district)
-
-**Chicago:**
-Ekewaka Lono. "An Open Letter to [Redacted] Township School District." *GTCode.com Personal Essays*, September 27, 2026. https://gtcode.com/personal-essays/open-letter-school-district/. Archived at https://github.com/GTCode-Press/publications/tree/main/personal-essays/open-letter-school-district.

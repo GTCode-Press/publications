@@ -1,13 +1,5 @@
 # Chapter 5: System Integration
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-5-system-integration/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## Assembling the Autonomous System
 
 Now that we've implemented the core components—SNOs, Critics, and the Synthesis Engine—it's time to integrate them into a cohesive, stateful, and autonomous system. This chapter focuses on building the **System Operational Loop** described in Section 3.3 of the research proposal. We will implement the operational workflow that allows the CNS 2.0 system to run continuously, processing information and refining its knowledge base over time.
@@ -504,22 +496,6 @@ By tracking these metrics, you gain crucial, actionable visibility into the syst
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter5system,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 5: System Integration},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-5-system-integration/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-5-system-integration}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 5: System Integration. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-5-system-integration/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-5-system-integration)
-
-**Chicago:**
-GTCode Editorial. "Chapter 5: System Integration." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-5-system-integration/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-5-system-integration.

@@ -1,13 +1,5 @@
 # CNS 8.0 Table of Contents
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/source-table-of-contents/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # CNS 8.0 Table of Contents
 
 ## Core docs
@@ -63,22 +55,6 @@
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026sourcetablecontents,
-      author  = {{GTCode Editorial}},
-      title   = {CNS 8.0 Table of Contents},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/source-table-of-contents/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/source-table-of-contents}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). CNS 8.0 Table of Contents. *GTCode.com Guides*. https://gtcode.com/guides/cns/source-table-of-contents/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/source-table-of-contents)
-
-**Chicago:**
-GTCode Editorial. "CNS 8.0 Table of Contents." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/source-table-of-contents/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/source-table-of-contents.

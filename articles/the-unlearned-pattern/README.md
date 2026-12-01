@@ -1,15 +1,6 @@
 # The Unlearned Pattern
 
-> Distant learning, physical memory, and the reach of acquired history
-
-**Author:** GTCode.com Research
-**Published:** November 7, 2026
-**Last Modified:** November 8, 2026
-**Canonical URL:** https://gtcode.com/articles/the-unlearned-pattern/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Distant learning, physical memory, and the reach of acquired history
 
 Imagine teaching a thousand people a rule that did not exist last week.
 
@@ -451,22 +442,6 @@ Return to the invented junction. Two exits offer equal local evidence. Somewhere
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecomresearch2026unlearnedpattern,
-      author  = {{GTCode.com Research}},
-      title   = {The Unlearned Pattern},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = nov,
-      url     = {https://gtcode.com/articles/the-unlearned-pattern/},
-      note    = {Last modified 2026-11-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/the-unlearned-pattern}}
-    }
-
-**APA:**
-GTCode.com Research (2026, November 7). The Unlearned Pattern. *GTCode.com Articles*. https://gtcode.com/articles/the-unlearned-pattern/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/the-unlearned-pattern)
-
-**Chicago:**
-GTCode.com Research. "The Unlearned Pattern." *GTCode.com Articles*, November 7, 2026. https://gtcode.com/articles/the-unlearned-pattern/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/the-unlearned-pattern.

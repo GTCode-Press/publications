@@ -1,13 +1,5 @@
 # Future Research Directions
 
-**Author:** GTCode Editorial
-**Published:** August 6, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/future-research-directions/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 The mission of Chiral Narrative Synthesis (CNS) is to build systems capable of transforming conflicting information into coherent, insightful, and trustworthy knowledge. Our current CNS 2.0 blueprint establishes a robust foundation for dialectical reasoning through Structured Narrative Objects (SNOs), a multi-component Critic pipeline, and a generative synthesis engine.
 
 However, true knowledge synthesis is not merely a logical process; it is a narrative one. To bridge the gap between computational accuracy and humanistic meaning, our future research is guided by a deeper integration of **narratology**—the formal study of story. This evolution is grounded in the foundational theories and frameworks detailed in our comprehensive case study on **[Narrative Structures](https://gtcode.com/guides/case-studies-and-experiments/narrative-structures/)**. The following research vectors represent the evolution of CNS from a powerful logic engine into a truly sophisticated **narrative intelligence system**.
@@ -64,22 +56,6 @@ The future of narrative is interactive. The CNS framework must evolve from a sta
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025futureresearchdirections,
-      author  = {{GTCode Editorial}},
-      title   = {Future Research Directions},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = aug,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/future-research-directions/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/future-research-directions}}
-    }
-
-**APA:**
-GTCode Editorial (2025, August 6). Future Research Directions. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/future-research-directions/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/future-research-directions)
-
-**Chicago:**
-GTCode Editorial. "Future Research Directions." *GTCode.com Guides*, August 6, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/future-research-directions/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/future-research-directions.

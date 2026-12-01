@@ -1,13 +1,5 @@
 # Part 3: Running the Synthesis
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/3-running-the-synthesis/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 This section shows how to take the two SNOs we built and feed them into the synthesis engine to generate a new, candidate SNO.
 
 ### 1. Initial Critic Evaluation
@@ -92,22 +84,6 @@ The engine has produced a new SNO containing a hypothesis that integrates concep
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20253runningsynthesis_add0,
-      author  = {{GTCode Editorial}},
-      title   = {Part 3: Running the Synthesis},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/3-running-the-synthesis/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/3-running-the-synthesis}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Part 3: Running the Synthesis. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/3-running-the-synthesis/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/3-running-the-synthesis)
-
-**Chicago:**
-GTCode Editorial. "Part 3: Running the Synthesis." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/quick-start-plate-tectonics/3-running-the-synthesis/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/quick-start-plate-tectonics/3-running-the-synthesis.

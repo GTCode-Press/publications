@@ -1,15 +1,6 @@
 # The Information Trail: Open Questions from 2015–2022
 
-> An Open Investigation into the 2015–2022 Sequence
-
-**Author:** Ekewaka Lono
-**Published:** October 3, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/information-trail-2015-2022/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## An Open Investigation into the 2015–2022 Sequence
 
 > **Open Investigation / Working Theories**  
 > This investigation brings together my account of the 2015–2022 events and the available records. It asks what each person knew, where they learned it, and which records could distinguish the possible explanations.
@@ -390,22 +381,6 @@ The later investigation asks whether earlier information reached people handling
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026informationtrail2015,
-      author  = {Lono, Ekewaka},
-      title   = {The Information Trail: Open Questions from 2015–2022},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/hawaii-courts/information-trail-2015-2022/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/information-trail-2015-2022}}
-    }
-
-**APA:**
-Lono, E. (2026, October 3). The Information Trail: Open Questions from 2015–2022. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/information-trail-2015-2022/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/information-trail-2015-2022)
-
-**Chicago:**
-Ekewaka Lono. "The Information Trail: Open Questions from 2015–2022." *GTCode.com Investigations*, October 3, 2026. https://gtcode.com/hawaii-courts/information-trail-2015-2022/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/information-trail-2015-2022.

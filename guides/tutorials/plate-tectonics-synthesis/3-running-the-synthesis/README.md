@@ -1,13 +1,5 @@
 # Tutorial Part 3: Running the Synthesis
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/3-running-the-synthesis/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 This section demonstrates the **quantitative synthesis validation protocol** that generates the statistical data required for rigorous CNS 2.0 validation. Each synthesis execution produces measurable outcomes that contribute to the statistical analysis across n ≥ 30 automated pairs, establishing the empirical foundation for publication-quality validation.
 
 The metrics collection framework established here provides the data structure for hypothesis testing, effect size calculation, and confidence interval estimation required for scientific validation of the dialectical synthesis methodology.
@@ -173,22 +165,6 @@ The single synthesis demonstrates the data generation methodology that DSPy will
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20253runningsynthesis_6c24,
-      author  = {{GTCode Editorial}},
-      title   = {Tutorial Part 3: Running the Synthesis},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/3-running-the-synthesis/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/3-running-the-synthesis}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Tutorial Part 3: Running the Synthesis. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/3-running-the-synthesis/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/3-running-the-synthesis)
-
-**Chicago:**
-GTCode Editorial. "Tutorial Part 3: Running the Synthesis." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/3-running-the-synthesis/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/3-running-the-synthesis.

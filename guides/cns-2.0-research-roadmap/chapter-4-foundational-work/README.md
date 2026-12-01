@@ -1,13 +1,5 @@
 # Chapter 4: Building on the Foundation
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-4-foundational-work/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 The successful completion of our Minimum Viable Experiment (MVE) establishes the foundational proof-of-concept for CNS 2.0. However, the acknowledged limitations—manual SNO creation and heuristic-based evaluation—define precise research objectives for scaling beyond controlled experimentation to autonomous operation.
 
 This chapter specifies two critical research projects comprising the **Foundational Work** phase, each with mathematical validation frameworks and statistical success criteria. These projects bridge the gap between our manual prototype and the self-optimizing system architecture detailed in the [Developer's Guide Chapter 7](https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration/), establishing the technical prerequisites for advanced research phases.
@@ -142,22 +134,6 @@ The completion of both foundational projects establishes the technical infrastru
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter4foundational,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 4: Building on the Foundation},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-4-foundational-work/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-4-foundational-work}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Chapter 4: Building on the Foundation. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-4-foundational-work/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-4-foundational-work)
-
-**Chicago:**
-GTCode Editorial. "Chapter 4: Building on the Foundation." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-4-foundational-work/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-4-foundational-work.

@@ -1,13 +1,5 @@
 # CodeClarity: An AI-Assisted Development Platform
 
-**Author:** GTCode Editorial
-**Published:** January 1, 2025
-**Canonical URL:** https://gtcode.com/reports/code-clarity/
-**Section:** Reports
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 CodeClarity
 
 [Vision](#vision)
@@ -133,22 +125,6 @@ Integrate with CI/CD pipelines, provide team analytics and knowledge sharing fea
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @techreport{gtcodeeditorial2025codeclarity,
-      author  = {{GTCode Editorial}},
-      title   = {CodeClarity: An AI-Assisted Development Platform},
-      institution = {GTCode.com Reports},
-      year    = {2025},
-      month   = jan,
-      url     = {https://gtcode.com/reports/code-clarity/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/reports/code-clarity}}
-    }
-
-**APA:**
-GTCode Editorial (2025, January 1). CodeClarity: An AI-Assisted Development Platform. *GTCode.com Reports*. https://gtcode.com/reports/code-clarity/ (Archived at https://github.com/GTCode-Press/publications/tree/main/reports/code-clarity)
-
-**Chicago:**
-GTCode Editorial. "CodeClarity: An AI-Assisted Development Platform." *GTCode.com Reports*, January 1, 2025. https://gtcode.com/reports/code-clarity/. Archived at https://github.com/GTCode-Press/publications/tree/main/reports/code-clarity.

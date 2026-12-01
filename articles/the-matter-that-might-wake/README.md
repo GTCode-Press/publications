@@ -1,15 +1,6 @@
 # The Matter That Might Wake
 
-> Cells, fields, dreams, and the engineering search for artificial experience
-
-**Author:** GTCode.com Research
-**Published:** November 15, 2026
-**Last Modified:** November 16, 2026
-**Canonical URL:** https://gtcode.com/articles/the-matter-that-might-wake/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Cells, fields, dreams, and the engineering search for artificial experience
 
 In a dream, you can walk into a room that has never existed. There is a floor beneath you, a person across from you, a light through an impossible window. The room can frighten you or make you homesick. Then an alarm goes off. The room disappears, and you discover that throughout the entire episode your eyes were closed and your body was mostly still.
 
@@ -547,22 +538,6 @@ Under a microscope, the matter that dreams already looks nothing like a room. Th
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecomresearch2026matterthatmight,
-      author  = {{GTCode.com Research}},
-      title   = {The Matter That Might Wake},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = nov,
-      url     = {https://gtcode.com/articles/the-matter-that-might-wake/},
-      note    = {Last modified 2026-11-16; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/the-matter-that-might-wake}}
-    }
-
-**APA:**
-GTCode.com Research (2026, November 15). The Matter That Might Wake. *GTCode.com Articles*. https://gtcode.com/articles/the-matter-that-might-wake/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/the-matter-that-might-wake)
-
-**Chicago:**
-GTCode.com Research. "The Matter That Might Wake." *GTCode.com Articles*, November 15, 2026. https://gtcode.com/articles/the-matter-that-might-wake/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/the-matter-that-might-wake.

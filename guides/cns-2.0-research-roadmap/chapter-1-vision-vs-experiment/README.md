@@ -1,13 +1,5 @@
 # Chapter 1: From Grand Vision to Focused Experiment
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-1-vision-vs-experiment/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## CNS 2.0 System Architecture
 
 The complete CNS 2.0 architecture encompasses four integrated subsystems: automated narrative ingestion with argumentation mining capabilities, GNN-based logical validation through multi-component critic pipelines, autonomous multi-agent synthesis environments, and self-optimizing DSPy-driven prompt evolution. Each subsystem implements specific mathematical frameworks—the ingestion pipeline employs transformer-based embedding models for semantic extraction, the critic system utilizes graph neural networks for logical relationship validation, the synthesis engine operates through dialectical pair selection using chirality scores and evidential entanglement metrics, and the optimization layer leverages programmatic prompt compilation with graded evaluation metrics.
@@ -38,22 +30,6 @@ This experimental framework establishes the foundation for statistically rigorou
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter1vision,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 1: From Grand Vision to Focused Experiment},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-1-vision-vs-experiment/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-1-vision-vs-experiment}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Chapter 1: From Grand Vision to Focused Experiment. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-1-vision-vs-experiment/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-1-vision-vs-experiment)
-
-**Chicago:**
-GTCode Editorial. "Chapter 1: From Grand Vision to Focused Experiment." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-1-vision-vs-experiment/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-1-vision-vs-experiment.

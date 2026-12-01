@@ -1,15 +1,6 @@
 # Wilson Loo: Hearing and Oversight in Hawaiʻi
 
-> Hawaii's Justice System Under Scrutiny
-
-**Author:** Ekewaka Lono
-**Published:** June 12, 2025
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Hawaii's Justice System Under Scrutiny
 
 <span id="evidence-classification"></span>
 <span id="legal-notice"></span>
@@ -323,22 +314,6 @@ regarding factual assertions may be directed to me.
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2025wilsonloojudicial,
-      author  = {Lono, Ekewaka},
-      title   = {Wilson Loo: Hearing and Oversight in Hawaiʻi},
-      journal = {GTCode.com Investigations},
-      year    = {2025},
-      month   = jun,
-      url     = {https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/wilson-loo-judicial-signaling}}
-    }
-
-**APA:**
-Lono, E. (2025, June 12). Wilson Loo: Hearing and Oversight in Hawaiʻi. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/wilson-loo-judicial-signaling)
-
-**Chicago:**
-Ekewaka Lono. "Wilson Loo: Hearing and Oversight in Hawaiʻi." *GTCode.com Investigations*, June 12, 2025. https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/wilson-loo-judicial-signaling.

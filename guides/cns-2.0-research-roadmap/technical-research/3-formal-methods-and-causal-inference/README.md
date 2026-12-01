@@ -1,13 +1,5 @@
 # Project 3: Formal Methods & Causal Inference
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/technical-research/3-formal-methods-and-causal-inference/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ### The Challenge: From Plausibility to Provability
 
 The core CNS 2.0 system, even with a GNN-based logic critic, operates primarily in the realm of **plausibility**. It generates syntheses that are coherent, well-grounded, and structurally sound based on patterns learned from data. However, it cannot *formally prove* that its conclusions are logically valid, nor can it distinguish a robust **causal** link from a simple correlation. For high-stakes domains like mathematical proofs, legal reasoning, or scientific discovery, this is a critical limitation.
@@ -52,22 +44,6 @@ Successfully integrating formal methods and causal inference would represent a m
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20253formalmethods,
-      author  = {{GTCode Editorial}},
-      title   = {Project 3: Formal Methods & Causal Inference},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/technical-research/3-formal-methods-and-causal-inference/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/technical-research/3-formal-methods-and-causal-inference}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Project 3: Formal Methods & Causal Inference. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/technical-research/3-formal-methods-and-causal-inference/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/technical-research/3-formal-methods-and-causal-inference)
-
-**Chicago:**
-GTCode Editorial. "Project 3: Formal Methods & Causal Inference." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/technical-research/3-formal-methods-and-causal-inference/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/technical-research/3-formal-methods-and-causal-inference.

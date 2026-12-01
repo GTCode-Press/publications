@@ -1,13 +1,5 @@
 # 1. Introduction: From Prompts to Programs
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/dspy-self-optimization/1-introduction/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ### The Problem: The Brittleness of Prompt Engineering
 
 Large Language Models (LLMs) are incredibly powerful, but getting them to perform a specific, complex reasoning task reliably is a major challenge. The standard approach is "prompt engineering": manually tweaking the text of a prompt, often through trial and error, until it produces the desired output for a few examples.
@@ -36,22 +28,6 @@ In this tutorial, we will walk through a concrete example of how to use DSPy to 
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20251introduction_7c4f,
-      author  = {{GTCode Editorial}},
-      title   = {1. Introduction: From Prompts to Programs},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/dspy-self-optimization/1-introduction/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/1-introduction}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). 1. Introduction: From Prompts to Programs. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/dspy-self-optimization/1-introduction/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/1-introduction)
-
-**Chicago:**
-GTCode Editorial. "1. Introduction: From Prompts to Programs." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/dspy-self-optimization/1-introduction/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/1-introduction.

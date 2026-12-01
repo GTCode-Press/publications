@@ -1,15 +1,6 @@
 # An Open Letter to Bosko Petricevic, Esq.
 
-> You Were in the Room
-
-**Author:** Ekewaka Lono
-**Published:** May 6, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## You Were in the Room
 
 Mr. Petricevic,
 
@@ -89,22 +80,6 @@ Mr. Petricevic and anyone with relevant records may respond through the site’s
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026openletterbosko,
-      author  = {Lono, Ekewaka},
-      title   = {An Open Letter to Bosko Petricevic, Esq.},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/open-letter-bosko-petricevic}}
-    }
-
-**APA:**
-Lono, E. (2026, May 6). An Open Letter to Bosko Petricevic, Esq.. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/open-letter-bosko-petricevic)
-
-**Chicago:**
-Ekewaka Lono. "An Open Letter to Bosko Petricevic, Esq.." *GTCode.com Investigations*, May 6, 2026. https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/open-letter-bosko-petricevic.

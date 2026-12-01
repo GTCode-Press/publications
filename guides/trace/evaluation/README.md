@@ -1,13 +1,5 @@
 # TRACE: Proposed Evaluation and Falsifiability Specification
 
-**Author:** GTCode.com
-**Published:** November 15, 2026
-**Canonical URL:** https://gtcode.com/guides/trace/evaluation/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 > **Research proposal · Version 0.1 · 15 November 2026.** Proposed design, not preregistered or executed. Development and pilot counts are exploratory choices, not evidence of power.
 
 [Full paper](https://gtcode.com/papers/trace/) · [Overview](https://gtcode.com/guides/trace/overview/) · [Protocol YAML](https://gtcode.com/papers/trace/proposed-evaluation-protocol.yaml) · [Prior-art audit](https://gtcode.com/papers/trace/prior-art-audit.md) · [Contribution matrix](https://gtcode.com/papers/trace/contribution-matrix.md)
@@ -99,22 +91,6 @@ Before any later confirmation, independently justify the sample size, estimand, 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodecom2026evaluation,
-      author  = {{GTCode.com}},
-      title   = {TRACE: Proposed Evaluation and Falsifiability Specification},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = nov,
-      url     = {https://gtcode.com/guides/trace/evaluation/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/trace/evaluation}}
-    }
-
-**APA:**
-GTCode.com (2026, November 15). TRACE: Proposed Evaluation and Falsifiability Specification. *GTCode.com Guides*. https://gtcode.com/guides/trace/evaluation/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/trace/evaluation)
-
-**Chicago:**
-GTCode.com. "TRACE: Proposed Evaluation and Falsifiability Specification." *GTCode.com Guides*, November 15, 2026. https://gtcode.com/guides/trace/evaluation/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/trace/evaluation.

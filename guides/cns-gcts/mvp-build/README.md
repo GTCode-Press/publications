@@ -1,13 +1,5 @@
 # GCTS MVP Build
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns-gcts/mvp-build/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 The GCTS MVP can be built without full custom model training. The first target
 is an auditable decision-support prototype that accepts a bounded corpus,
 extracts evidence and claims, models access states, enumerates worlds, and emits
@@ -128,22 +120,6 @@ proof, likely-truth posterior, and confidence reported separately.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026mvpbuild_d905,
-      author  = {{GTCode Editorial}},
-      title   = {GCTS MVP Build},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns-gcts/mvp-build/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/mvp-build}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). GCTS MVP Build. *GTCode.com Guides*. https://gtcode.com/guides/cns-gcts/mvp-build/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/mvp-build)
-
-**Chicago:**
-GTCode Editorial. "GCTS MVP Build." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns-gcts/mvp-build/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/mvp-build.

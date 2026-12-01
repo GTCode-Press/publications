@@ -1,15 +1,6 @@
 # Cartography for Guppies
 
-> A Publisher's Note
-
-**Author:** Ekewaka Lono
-**Published:** February 5, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/disclosures/cartography-for-guppies/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A Publisher's Note
 
 *A publisher's note from Ekewaka Lono*
 
@@ -103,22 +94,6 @@ Welcome to Oʻahu Underground.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026cartographyguppies,
-      author  = {Lono, Ekewaka},
-      title   = {Cartography for Guppies},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/disclosures/cartography-for-guppies/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/disclosures/cartography-for-guppies}}
-    }
-
-**APA:**
-Lono, E. (2026, February 5). Cartography for Guppies. *GTCode.com Investigations*. https://gtcode.com/disclosures/cartography-for-guppies/ (Archived at https://github.com/GTCode-Press/publications/tree/main/disclosures/cartography-for-guppies)
-
-**Chicago:**
-Ekewaka Lono. "Cartography for Guppies." *GTCode.com Investigations*, February 5, 2026. https://gtcode.com/disclosures/cartography-for-guppies/. Archived at https://github.com/GTCode-Press/publications/tree/main/disclosures/cartography-for-guppies.

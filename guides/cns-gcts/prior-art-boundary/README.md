@@ -1,13 +1,5 @@
 # GCTS Prior-Art Boundary
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns-gcts/prior-art-boundary/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 GCTS sits at the intersection of several mature research streams. The safest
 academic posture is straightforward: the components are crowded, and the
 research contribution is the specific architecture-level composition.
@@ -81,22 +73,6 @@ then expand into a full BibTeX bibliography before arXiv submission.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026priorartboundary_938b,
-      author  = {{GTCode Editorial}},
-      title   = {GCTS Prior-Art Boundary},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns-gcts/prior-art-boundary/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/prior-art-boundary}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). GCTS Prior-Art Boundary. *GTCode.com Guides*. https://gtcode.com/guides/cns-gcts/prior-art-boundary/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/prior-art-boundary)
-
-**Chicago:**
-GTCode Editorial. "GCTS Prior-Art Boundary." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns-gcts/prior-art-boundary/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/prior-art-boundary.

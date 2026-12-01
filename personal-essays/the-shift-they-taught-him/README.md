@@ -1,15 +1,6 @@
 # The Shift They Taught Him
 
-> A recollection of school responses to peer violence, and the records needed to examine them.
-
-**Author:** Ekewaka Lono
-**Published:** May 14, 2026
-**Last Modified:** October 7, 2026
-**Canonical URL:** https://gtcode.com/personal-essays/the-shift-they-taught-him/
-**Section:** Personal Essays
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A recollection of school responses to peer violence, and the records needed to examine them.
 
 ![Editorial illustration of an empty school hallway with documents and a backpack.](the-shift-they-taught-him.jpg)
 
@@ -196,22 +187,6 @@ I describe myself as a child who needed protection and care. The adults’ inten
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026shifttheytaught,
-      author  = {Lono, Ekewaka},
-      title   = {The Shift They Taught Him},
-      journal = {GTCode.com Personal Essays},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/personal-essays/the-shift-they-taught-him/},
-      note    = {Last modified 2026-10-07; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/personal-essays/the-shift-they-taught-him}}
-    }
-
-**APA:**
-Lono, E. (2026, May 14). The Shift They Taught Him. *GTCode.com Personal Essays*. https://gtcode.com/personal-essays/the-shift-they-taught-him/ (Archived at https://github.com/GTCode-Press/publications/tree/main/personal-essays/the-shift-they-taught-him)
-
-**Chicago:**
-Ekewaka Lono. "The Shift They Taught Him." *GTCode.com Personal Essays*, May 14, 2026. https://gtcode.com/personal-essays/the-shift-they-taught-him/. Archived at https://github.com/GTCode-Press/publications/tree/main/personal-essays/the-shift-they-taught-him.

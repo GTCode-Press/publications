@@ -1,13 +1,5 @@
 # 14 — Prior Art and Contribution Boundary
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/prior-art-boundary/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 14 — Prior Art and Contribution Boundary
 
 ## Purpose
@@ -102,22 +94,6 @@ Claim contribution for the CNS composition and the specific role each component 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026priorartboundary_e553,
-      author  = {{GTCode Editorial}},
-      title   = {14 — Prior Art and Contribution Boundary},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/prior-art-boundary/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/prior-art-boundary}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 14 — Prior Art and Contribution Boundary. *GTCode.com Guides*. https://gtcode.com/guides/cns/prior-art-boundary/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/prior-art-boundary)
-
-**Chicago:**
-GTCode Editorial. "14 — Prior Art and Contribution Boundary." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/prior-art-boundary/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/prior-art-boundary.

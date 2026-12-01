@@ -1,13 +1,5 @@
 # GCTS Experiments
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns-gcts/experiments/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 The project must test the theory and expose failure modes. Every GCTS
 experiment should have pre-registered hypotheses, baselines, ablations,
 held-out data, no runtime oracle, and failure criteria.
@@ -134,22 +126,6 @@ strategic partial production.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026experiments_41e9,
-      author  = {{GTCode Editorial}},
-      title   = {GCTS Experiments},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns-gcts/experiments/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/experiments}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). GCTS Experiments. *GTCode.com Guides*. https://gtcode.com/guides/cns-gcts/experiments/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/experiments)
-
-**Chicago:**
-GTCode Editorial. "GCTS Experiments." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns-gcts/experiments/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-gcts/experiments.

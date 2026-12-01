@@ -1,15 +1,6 @@
 # The Closed Loop
 
-> A series on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and gaps in public oversight
-
-**Author:** Ekewaka Lono
-**Published:** February 15, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A series on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and gaps in public oversight
 
 Hawaii's oversight bodies are often appointed by or work through the institutions they review. In this series, a "closed loop" means that appointments, information, and decisions remain close to the institution under scrutiny. Proceedings are often confidential, and reform bills can fail before changing the process.
 
@@ -68,22 +59,6 @@ The series turns on reviewability. The most useful next records are ordinary: CJ
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026closedloopoversight,
-      author  = {Lono, Ekewaka},
-      title   = {The Closed Loop},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/closed-loop-oversight-failure}}
-    }
-
-**APA:**
-Lono, E. (2026, February 15). The Closed Loop. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/closed-loop-oversight-failure)
-
-**Chicago:**
-Ekewaka Lono. "The Closed Loop." *GTCode.com Investigations*, February 15, 2026. https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/closed-loop-oversight-failure.

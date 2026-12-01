@@ -1,13 +1,5 @@
 # Chapter 6: Complete Implementation - Production Deployment and Scaling
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-6-complete-implementation/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## From Prototype to Production
 In Chapter 5, we built a fully functional, single-process CNS system using `asyncio`. This is an excellent architecture for development and testing. This chapter answers the critical next question: \*\*"How do I run this as a robust, scalable, production-grade service?"\*\*
 Taking a prototype to production requires evolving our architecture to be distributed, containerized, and observable. We will cover three pillars:
@@ -223,22 +215,6 @@ Your `CNSConfig` class would then load this file using a library like `PyYAML`. 
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter6complete,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 6: Complete Implementation - Production Deployment and Scaling},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-6-complete-implementation/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-6-complete-implementation}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 6: Complete Implementation - Production Deployment and Scaling. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-6-complete-implementation/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-6-complete-implementation)
-
-**Chicago:**
-GTCode Editorial. "Chapter 6: Complete Implementation - Production Deployment and Scaling." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-6-complete-implementation/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-6-complete-implementation.

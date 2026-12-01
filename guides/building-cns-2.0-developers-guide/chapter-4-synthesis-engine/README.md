@@ -1,13 +1,5 @@
 # Chapter 4: The Synthesis Engine & Relational Metrics
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-4-synthesis-engine/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## Beyond Averaging: The Dialectical Workflow
 The creative core of CNS 2.0 is its ability to generate genuinely new knowledge from conflict. This is achieved through a sophisticated, four-step dialectical workflow that forms the heart of the Synthesis Engine.
 1. \*\*Chiral Pair Selection:\*\* Identify the most "productive" conflicts—pairs of SNOs that are both highly contradictory and argue over the same facts.
@@ -721,22 +713,6 @@ These components form the heart of CNS 2.0's dialectical reasoning capability. I
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter4synthesis,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 4: The Synthesis Engine & Relational Metrics},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-4-synthesis-engine/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-4-synthesis-engine}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 4: The Synthesis Engine & Relational Metrics. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-4-synthesis-engine/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-4-synthesis-engine)
-
-**Chicago:**
-GTCode Editorial. "Chapter 4: The Synthesis Engine & Relational Metrics." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-4-synthesis-engine/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-4-synthesis-engine.

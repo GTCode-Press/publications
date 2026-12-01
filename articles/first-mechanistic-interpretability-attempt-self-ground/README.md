@@ -1,13 +1,5 @@
 # My First Real Mechanistic Interpretability Attempt: SELF-GROUND, Controls, and the Discipline of Negative Results
 
-**Author:** GTCode.com
-**Published:** June 26, 2026
-**Canonical URL:** https://gtcode.com/articles/first-mechanistic-interpretability-attempt-self-ground/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 I did not get the result I wanted from my first serious mechanistic interpretability attempt. Probably the best thing that could have happened.
 
 I started with an attractive idea: take sparse autoencoder features, connect them to a specific semantic target, intervene on the model through the decoded feature direction, and see whether the model's behavior moves in the predicted way. The target was negation scope. The model was small. The tools were concrete: [TransformerLens](https://transformerlensorg.github.io/TransformerLens/) for model execution and hooks, [SAELens](https://github.com/jbloomAus/SAELens) for the pretrained SAE path, and a local artifact ledger so I could not quietly turn a smoke test into a mechanism claim. The source repo for this line of work lives under [`ml_research/self-ground`](https://github.com/nshkrdotcom/learning/tree/main/ml_research/self-ground) in `nshkrdotcom/learning`.
@@ -171,22 +163,6 @@ The first serious result: I can now tell the difference between a path that runs
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026firstmechanisticinterpretability,
-      author  = {{GTCode.com}},
-      title   = {My First Real Mechanistic Interpretability Attempt: SELF-GROUND, Controls, and the Discipline of Negative Results},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = jun,
-      url     = {https://gtcode.com/articles/first-mechanistic-interpretability-attempt-self-ground/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/first-mechanistic-interpretability-attempt-self-ground}}
-    }
-
-**APA:**
-GTCode.com (2026, June 26). My First Real Mechanistic Interpretability Attempt: SELF-GROUND, Controls, and the Discipline of Negative Results. *GTCode.com Articles*. https://gtcode.com/articles/first-mechanistic-interpretability-attempt-self-ground/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/first-mechanistic-interpretability-attempt-self-ground)
-
-**Chicago:**
-GTCode.com. "My First Real Mechanistic Interpretability Attempt: SELF-GROUND, Controls, and the Discipline of Negative Results." *GTCode.com Articles*, June 26, 2026. https://gtcode.com/articles/first-mechanistic-interpretability-attempt-self-ground/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/first-mechanistic-interpretability-attempt-self-ground.

@@ -1,13 +1,5 @@
 # 10 — LLM and Fine-Tuning Strategy
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/llm-finetuning-strategy/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 10 — LLM and Fine-Tuning Strategy
 
 ## Principle
@@ -125,22 +117,6 @@ Then fine-tune extraction only if baseline prompting fails schema or citation ta
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026llmfinetuningstrategy,
-      author  = {{GTCode Editorial}},
-      title   = {10 — LLM and Fine-Tuning Strategy},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/llm-finetuning-strategy/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/llm-finetuning-strategy}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 10 — LLM and Fine-Tuning Strategy. *GTCode.com Guides*. https://gtcode.com/guides/cns/llm-finetuning-strategy/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/llm-finetuning-strategy)
-
-**Chicago:**
-GTCode Editorial. "10 — LLM and Fine-Tuning Strategy." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/llm-finetuning-strategy/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/llm-finetuning-strategy.

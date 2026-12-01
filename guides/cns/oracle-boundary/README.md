@@ -1,13 +1,5 @@
 # 19 — Runtime Oracle Boundary Policy
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/oracle-boundary/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 19 — Runtime Oracle Boundary Policy
 
 ## Policy
@@ -75,22 +67,6 @@ Human experts may review outputs. Their judgments are post-runtime annotations u
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026oracleboundary_4c29,
-      author  = {{GTCode Editorial}},
-      title   = {19 — Runtime Oracle Boundary Policy},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/oracle-boundary/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/oracle-boundary}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 19 — Runtime Oracle Boundary Policy. *GTCode.com Guides*. https://gtcode.com/guides/cns/oracle-boundary/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/oracle-boundary)
-
-**Chicago:**
-GTCode Editorial. "19 — Runtime Oracle Boundary Policy." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/oracle-boundary/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/oracle-boundary.

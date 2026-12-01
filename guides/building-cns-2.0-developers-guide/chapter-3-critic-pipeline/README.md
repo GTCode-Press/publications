@@ -1,13 +1,5 @@
 # Chapter 3: The Multi-Component Critic Pipeline
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-3-critic-pipeline/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## Why a Multi-Component Critic? The Problem with "Oracles"
 
 Many AI systems rely on opaque, monolithic "oracle" models for evaluation. These models produce a score but offer no insight into their reasoning, making them difficult to debug, trust, or adapt. If an oracle gives a low score, is it because the input was factually wrong, illogical, or simply unoriginal? It's impossible to know.
@@ -1029,22 +1021,6 @@ Before proceeding to Chapter 4, verify you can:
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter3critic,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 3: The Multi-Component Critic Pipeline},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-3-critic-pipeline/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-3-critic-pipeline}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 3: The Multi-Component Critic Pipeline. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-3-critic-pipeline/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-3-critic-pipeline)
-
-**Chicago:**
-GTCode Editorial. "Chapter 3: The Multi-Component Critic Pipeline." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-3-critic-pipeline/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-3-critic-pipeline.

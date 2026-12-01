@@ -1,16 +1,6 @@
 # The Ledger
 
-> IRS Form 990 filings show a one-year contribution spike and first-time grants; this report documents the filings and related public-record context.
-
-**Author:** Ekewaka Lono
-**Published:** March 4, 2026
-**Last Modified:** October 8, 2026
-**Canonical URL:** https://gtcode.com/geopolitics/ccch-financial-disclosure-ledger/
-**Section:** Investigations
-**Series:** The Architecture of Access — Part II
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## IRS Form 990 filings show a one-year contribution spike and first-time grants; this report documents the filings and related public-record context.
 
 *Part II of [The Architecture of Access](https://gtcode.com/geopolitics/architecture-of-access-luke-network/), following [The Bridges](https://gtcode.com/geopolitics/prc-access-mapping-hawaii/). This article examines CCCH’s financial filings and disclosure requirements.*
 
@@ -233,22 +223,6 @@ The Chinese Chamber of Commerce of Hawaii, its officers, and all individuals and
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026ccchfinancialdisclosure,
-      author  = {Lono, Ekewaka},
-      title   = {The Ledger},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = mar,
-      url     = {https://gtcode.com/geopolitics/ccch-financial-disclosure-ledger/},
-      note    = {The Architecture of Access, Part II; Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/geopolitics/ccch-financial-disclosure-ledger}}
-    }
-
-**APA:**
-Lono, E. (2026, March 4). The Ledger. *GTCode.com Investigations*. https://gtcode.com/geopolitics/ccch-financial-disclosure-ledger/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/ccch-financial-disclosure-ledger)
-
-**Chicago:**
-Ekewaka Lono. "The Ledger." *GTCode.com Investigations*, March 4, 2026. https://gtcode.com/geopolitics/ccch-financial-disclosure-ledger/. Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/ccch-financial-disclosure-ledger.

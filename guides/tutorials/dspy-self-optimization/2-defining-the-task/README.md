@@ -1,13 +1,5 @@
 # 2. Defining the Task for DSPy
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/dspy-self-optimization/2-defining-the-task/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 Before we can optimize our synthesis module, we need to formally define the task for DSPy. This involves three key components:
 
 1.  **The Signature:** Defines the inputs and outputs of our task.
@@ -125,22 +117,6 @@ With our `Signature`, `Metric`, and `Examples` defined, we now have a fully spec
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20252definingtask,
-      author  = {{GTCode Editorial}},
-      title   = {2. Defining the Task for DSPy},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/dspy-self-optimization/2-defining-the-task/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/2-defining-the-task}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). 2. Defining the Task for DSPy. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/dspy-self-optimization/2-defining-the-task/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/2-defining-the-task)
-
-**Chicago:**
-GTCode Editorial. "2. Defining the Task for DSPy." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/dspy-self-optimization/2-defining-the-task/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/2-defining-the-task.

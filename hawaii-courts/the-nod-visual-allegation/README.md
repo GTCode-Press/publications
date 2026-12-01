@@ -1,15 +1,6 @@
 # The Nod: A Firsthand Courtroom Account
 
-> Judge Wilson Loo’s head signal and what the sealed audio can establish
-
-**Author:** Ekewaka Lono
-**Published:** February 12, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/the-nod-visual-allegation/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Judge Wilson Loo’s head signal and what the sealed audio can establish
 
 <span id="evidence-classification"></span>
 <span id="evidence-standard"></span>
@@ -66,22 +57,6 @@ The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signalin
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026nodvisualallegation,
-      author  = {Lono, Ekewaka},
-      title   = {The Nod: A Firsthand Courtroom Account},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/hawaii-courts/the-nod-visual-allegation/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-nod-visual-allegation}}
-    }
-
-**APA:**
-Lono, E. (2026, February 12). The Nod: A Firsthand Courtroom Account. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-nod-visual-allegation/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-nod-visual-allegation)
-
-**Chicago:**
-Ekewaka Lono. "The Nod: A Firsthand Courtroom Account." *GTCode.com Investigations*, February 12, 2026. https://gtcode.com/hawaii-courts/the-nod-visual-allegation/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-nod-visual-allegation.

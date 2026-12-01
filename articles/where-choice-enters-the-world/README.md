@@ -1,15 +1,6 @@
 # Where Choice Enters the World
 
-> A research proposal for conditional ontological agency, intermittent free will, neural veto, and field-mediated control
-
-**Author:** GTCode.com Research
-**Published:** October 10, 2026
-**Last Modified:** November 7, 2026
-**Canonical URL:** https://gtcode.com/articles/where-choice-enters-the-world/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A research proposal for conditional ontological agency, intermittent free will, neural veto, and field-mediated control
 
 A person prepares to reach for a glass, then stops before the muscles move. A motor plan was forming, the neural state was changing, and perhaps the probability of action was rising. A fraction of a second later, the glass remains untouched. The stop might have been another physical event that began before the person felt they had decided. It might have expressed an old habit of restraint. Or the person might, at that moment, have authored a different future.
 
@@ -517,22 +508,6 @@ What survives the moment of choosing becomes the next question: [what does the w
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecomresearch2026wherechoiceenters,
-      author  = {{GTCode.com Research}},
-      title   = {Where Choice Enters the World},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/articles/where-choice-enters-the-world/},
-      note    = {Last modified 2026-11-07; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/where-choice-enters-the-world}}
-    }
-
-**APA:**
-GTCode.com Research (2026, October 10). Where Choice Enters the World. *GTCode.com Articles*. https://gtcode.com/articles/where-choice-enters-the-world/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/where-choice-enters-the-world)
-
-**Chicago:**
-GTCode.com Research. "Where Choice Enters the World." *GTCode.com Articles*, October 10, 2026. https://gtcode.com/articles/where-choice-enters-the-world/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/where-choice-enters-the-world.

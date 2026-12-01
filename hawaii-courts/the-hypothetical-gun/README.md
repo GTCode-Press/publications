@@ -1,15 +1,6 @@
 # The Hypothetical Gun: The Closing-Argument Record
 
-> Kwak’s charging and trial accounts, the booth diagram, and Kanemoto’s mock-pistol closing
-
-**Author:** Ekewaka Lono
-**Published:** October 1, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/the-hypothetical-gun/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Kwak’s charging and trial accounts, the booth diagram, and Kanemoto’s mock-pistol closing
 
 *A public accountability letter by Ekewaka Lono.*
 
@@ -237,22 +228,6 @@ The trial ended without a conviction. I still want answers about what the state 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026hypotheticalgun,
-      author  = {Lono, Ekewaka},
-      title   = {The Hypothetical Gun: The Closing-Argument Record},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/hawaii-courts/the-hypothetical-gun/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-hypothetical-gun}}
-    }
-
-**APA:**
-Lono, E. (2026, October 1). The Hypothetical Gun: The Closing-Argument Record. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-hypothetical-gun/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-hypothetical-gun)
-
-**Chicago:**
-Ekewaka Lono. "The Hypothetical Gun: The Closing-Argument Record." *GTCode.com Investigations*, October 1, 2026. https://gtcode.com/hawaii-courts/the-hypothetical-gun/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-hypothetical-gun.

@@ -1,15 +1,6 @@
 # The Reporting Duty
 
-> HRPC 8.3(b), Mens Rea, and Sealed-Record Dependency
-
-**Author:** Ekewaka Lono
-**Published:** June 8, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## HRPC 8.3(b), Mens Rea, and Sealed-Record Dependency
 
 <span id="evidence-note"></span>
 
@@ -414,22 +405,6 @@ The rule says "shall" when its requirements are met. The incentive model asks wh
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026reportingdutyhrpc,
-      author  = {Lono, Ekewaka},
-      title   = {The Reporting Duty},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = jun,
-      url     = {https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/reporting-duty-hrpc-8-3b}}
-    }
-
-**APA:**
-Lono, E. (2026, June 8). The Reporting Duty. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/reporting-duty-hrpc-8-3b)
-
-**Chicago:**
-Ekewaka Lono. "The Reporting Duty." *GTCode.com Investigations*, June 8, 2026. https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/reporting-duty-hrpc-8-3b.

@@ -1,13 +1,5 @@
 # Chapter 7: Advanced Optimization with DSPy
 
-**Author:** GTCode Editorial
-**Published:** October 28, 2025
-**Canonical URL:** https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## From Brittle Prompting to Robust Programming
 Throughout this guide, we've often assumed a developer would write fixed, static prompts to instruct the LLMs in our system. This "prompt engineering" is the standard way of working with LLMs, but it has critical weaknesses: a prompt that works well on one model (e.g., GPT-4) may fail completely on another (e.g., Llama 3), and optimizing it is a manual, time-consuming, and often unscientific process of trial and error.
 To build a truly robust and adaptive system, we must evolve from \*\*prompting\*\* to \*\*programming\*\*. This is where \*\*DSPy\*\* comes in. DSPy is a framework that fundamentally reframes the problem. Instead of hand-crafting prompts, we:
@@ -129,22 +121,6 @@ Finally, by integrating DSPy, we have shown a path from a static system to a dyn
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter7dspy,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 7: Advanced Optimization with DSPy},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = oct,
-      url     = {https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration}}
-    }
-
-**APA:**
-GTCode Editorial (2025, October 28). Chapter 7: Advanced Optimization with DSPy. *GTCode.com Guides*. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration)
-
-**Chicago:**
-GTCode Editorial. "Chapter 7: Advanced Optimization with DSPy." *GTCode.com Guides*, October 28, 2025. https://gtcode.com/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/building-cns-2.0-developers-guide/chapter-7-dspy-integration.

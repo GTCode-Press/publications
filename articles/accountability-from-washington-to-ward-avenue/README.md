@@ -1,13 +1,5 @@
 # Accountability from Washington to Ward Avenue: What Federal Reform Means for Hawaii
 
-**Author:** GTCode.com
-**Published:** January 29, 2026
-**Canonical URL:** https://gtcode.com/articles/accountability-from-washington-to-ward-avenue/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 In Washington they are talking about accountability again. The word gets used the way people in Honolulu use *aloha* — constantly, ceremonially, and sometimes to mean its opposite. But something concrete is happening at the Office of the Director of National Intelligence, and the person making it happen grew up on the windward side of Oahu, which means it belongs to us whether we claim it or not.
 
 Tulsi Gabbard, Hawaii's second district, DNI since February 2025. The partisan arguments about her you already know. Set those aside. What she has actually done in office is more interesting than what anyone thinks of her.
@@ -72,22 +64,6 @@ A woman from Hawaii's second district decided accountability was worth the cost.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026accountabilityfromwashington,
-      author  = {{GTCode.com}},
-      title   = {Accountability from Washington to Ward Avenue: What Federal Reform Means for Hawaii},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = jan,
-      url     = {https://gtcode.com/articles/accountability-from-washington-to-ward-avenue/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/accountability-from-washington-to-ward-avenue}}
-    }
-
-**APA:**
-GTCode.com (2026, January 29). Accountability from Washington to Ward Avenue: What Federal Reform Means for Hawaii. *GTCode.com Articles*. https://gtcode.com/articles/accountability-from-washington-to-ward-avenue/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/accountability-from-washington-to-ward-avenue)
-
-**Chicago:**
-GTCode.com. "Accountability from Washington to Ward Avenue: What Federal Reform Means for Hawaii." *GTCode.com Articles*, January 29, 2026. https://gtcode.com/articles/accountability-from-washington-to-ward-avenue/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/accountability-from-washington-to-ward-avenue.

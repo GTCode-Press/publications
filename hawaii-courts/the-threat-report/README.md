@@ -1,15 +1,6 @@
 # The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response
 
-> The Hartmann death threat, Audrey Stanley’s response, and the proposal that I leave Hawaiʻi
-
-**Author:** Ekewaka Lono
-**Published:** October 1, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/the-threat-report/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## The Hartmann death threat, Audrey Stanley’s response, and the proposal that I leave Hawaiʻi
 
 *A public accountability letter by Ekewaka Lono.*
 
@@ -145,22 +136,6 @@ I am asking Stanley to account for how she handled my report, what advice she ga
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026threatreport,
-      author  = {Lono, Ekewaka},
-      title   = {The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = oct,
-      url     = {https://gtcode.com/hawaii-courts/the-threat-report/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-threat-report}}
-    }
-
-**APA:**
-Lono, E. (2026, October 1). The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-threat-report/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-threat-report)
-
-**Chicago:**
-Ekewaka Lono. "The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response." *GTCode.com Investigations*, October 1, 2026. https://gtcode.com/hawaii-courts/the-threat-report/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-threat-report.

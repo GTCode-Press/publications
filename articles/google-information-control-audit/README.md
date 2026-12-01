@@ -1,13 +1,5 @@
 # Google and the Architecture of Information Control: A Technical Audit of Algorithmic Governance, Monopoly Maintenance, and Institutional Coordination
 
-**Author:** GTCode.com
-**Published:** February 18, 2026
-**Canonical URL:** https://gtcode.com/articles/google-information-control-audit/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ![Google information control audit banner](https://gtcode.com/img/google-information-control-audit.jpg)
 
 ## Scope and thesis
@@ -774,22 +766,6 @@ Ultimately, the cumulative picture is not of isolated incidents, but of a fundam
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026googleinformationcontrol,
-      author  = {{GTCode.com}},
-      title   = {Google and the Architecture of Information Control: A Technical Audit of Algorithmic Governance, Monopoly Maintenance, and Institutional Coordination},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/articles/google-information-control-audit/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/google-information-control-audit}}
-    }
-
-**APA:**
-GTCode.com (2026, February 18). Google and the Architecture of Information Control: A Technical Audit of Algorithmic Governance, Monopoly Maintenance, and Institutional Coordination. *GTCode.com Articles*. https://gtcode.com/articles/google-information-control-audit/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/google-information-control-audit)
-
-**Chicago:**
-GTCode.com. "Google and the Architecture of Information Control: A Technical Audit of Algorithmic Governance, Monopoly Maintenance, and Institutional Coordination." *GTCode.com Articles*, February 18, 2026. https://gtcode.com/articles/google-information-control-audit/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/google-information-control-audit.

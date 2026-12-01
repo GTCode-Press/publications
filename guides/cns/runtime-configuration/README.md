@@ -1,13 +1,5 @@
 # Runtime Configuration
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/runtime-configuration/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # Runtime Configuration
 
 ## configs/cns8_mvp.yaml
@@ -78,22 +70,6 @@ llm:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026runtimeconfiguration,
-      author  = {{GTCode Editorial}},
-      title   = {Runtime Configuration},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/runtime-configuration/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/runtime-configuration}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). Runtime Configuration. *GTCode.com Guides*. https://gtcode.com/guides/cns/runtime-configuration/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/runtime-configuration)
-
-**Chicago:**
-GTCode Editorial. "Runtime Configuration." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/runtime-configuration/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/runtime-configuration.

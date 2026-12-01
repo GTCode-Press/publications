@@ -1,13 +1,5 @@
 # Chapter 2: Statistical Prototype Framework for Dialectical Synthesis Validation
 
-**Author:** GTCode Editorial
-**Published:** August 5, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-2-minimum-viable-experiment/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 This chapter establishes the statistical prototype framework that transforms our manual plate tectonics validation into a mathematically rigorous experimental design capable of generating statistically significant results across multiple historical scientific debates. The framework integrates power analysis, effect size calculations, and DSPy automation to scale from single-case validation to comprehensive empirical validation of the CNS dialectical synthesis engine.
 
 ### 1. Statistical Hypothesis Framework
@@ -145,22 +137,6 @@ This statistical framework ensures that the plate tectonics prototype scales to 
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025chapter2minimum,
-      author  = {{GTCode Editorial}},
-      title   = {Chapter 2: Statistical Prototype Framework for Dialectical Synthesis Validation},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = aug,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-2-minimum-viable-experiment/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-2-minimum-viable-experiment}}
-    }
-
-**APA:**
-GTCode Editorial (2025, August 5). Chapter 2: Statistical Prototype Framework for Dialectical Synthesis Validation. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-2-minimum-viable-experiment/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-2-minimum-viable-experiment)
-
-**Chicago:**
-GTCode Editorial. "Chapter 2: Statistical Prototype Framework for Dialectical Synthesis Validation." *GTCode.com Guides*, August 5, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/chapter-2-minimum-viable-experiment/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/chapter-2-minimum-viable-experiment.

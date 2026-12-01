@@ -1,13 +1,5 @@
 # 22 — Theory Claims, Assumptions, and Theorem Sketches
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/theory-claims-assumptions/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 22 — Theory Claims, Assumptions, and Theorem Sketches
 
 ## Claim 1 — Productive conflict is not generic contradiction
@@ -82,22 +74,6 @@
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026theoryclaimsassumptions,
-      author  = {{GTCode Editorial}},
-      title   = {22 — Theory Claims, Assumptions, and Theorem Sketches},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/theory-claims-assumptions/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/theory-claims-assumptions}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 22 — Theory Claims, Assumptions, and Theorem Sketches. *GTCode.com Guides*. https://gtcode.com/guides/cns/theory-claims-assumptions/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/theory-claims-assumptions)
-
-**Chicago:**
-GTCode Editorial. "22 — Theory Claims, Assumptions, and Theorem Sketches." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/theory-claims-assumptions/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/theory-claims-assumptions.

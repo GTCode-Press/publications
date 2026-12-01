@@ -1,13 +1,5 @@
 # 4. Analyzing the Optimized Module
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/dspy-self-optimization/4-analyzing-the-optimized.module/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 After the DSPy compiler has finished its work, we are left with a new, optimized `compiled_synthesis_module`. But what has actually changed? And does it perform any better? In this final section, we'll inspect the results and run a comparison.
 
 ### 1. Inspecting the Generated Prompt
@@ -161,22 +153,6 @@ This self-optimization loop—where the system's own critics are used to improve
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20254analyzingoptimized.module,
-      author  = {{GTCode Editorial}},
-      title   = {4. Analyzing the Optimized Module},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/tutorials/dspy-self-optimization/4-analyzing-the-optimized.module/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/4-analyzing-the-optimized.module}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). 4. Analyzing the Optimized Module. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/dspy-self-optimization/4-analyzing-the-optimized.module/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/4-analyzing-the-optimized.module)
-
-**Chicago:**
-GTCode Editorial. "4. Analyzing the Optimized Module." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/tutorials/dspy-self-optimization/4-analyzing-the-optimized.module/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/dspy-self-optimization/4-analyzing-the-optimized.module.

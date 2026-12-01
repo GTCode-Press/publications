@@ -1,13 +1,5 @@
 # 16 — Publication Plan
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/publication-plan/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 16 — Publication Plan
 
 ## Paper 1 — CNS 8.0 system paper
@@ -83,22 +75,6 @@ Interactive dashboard:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026publicationplan,
-      author  = {{GTCode Editorial}},
-      title   = {16 — Publication Plan},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/publication-plan/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/publication-plan}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 16 — Publication Plan. *GTCode.com Guides*. https://gtcode.com/guides/cns/publication-plan/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/publication-plan)
-
-**Chicago:**
-GTCode Editorial. "16 — Publication Plan." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/publication-plan/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/publication-plan.

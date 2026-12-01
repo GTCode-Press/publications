@@ -1,13 +1,5 @@
 # Annotated References
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/references/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # Annotated References
 
 ## CNS lineage sources
@@ -153,22 +145,6 @@ ICD 203 and Analysis of Competing Hypotheses provide discipline for analytic sta
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026references_92a8,
-      author  = {{GTCode Editorial}},
-      title   = {Annotated References},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/references/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/references}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). Annotated References. *GTCode.com Guides*. https://gtcode.com/guides/cns/references/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/references)
-
-**Chicago:**
-GTCode Editorial. "Annotated References." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/references/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/references.

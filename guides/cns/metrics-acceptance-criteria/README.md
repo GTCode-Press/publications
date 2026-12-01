@@ -1,13 +1,5 @@
 # 13 — Metrics and Acceptance Criteria
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/metrics-acceptance-criteria/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 13 — Metrics and Acceptance Criteria
 
 ## Core metrics
@@ -138,22 +130,6 @@ Do not collapse these into one confidence score.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026metricsacceptancecriteria,
-      author  = {{GTCode Editorial}},
-      title   = {13 — Metrics and Acceptance Criteria},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/metrics-acceptance-criteria/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/metrics-acceptance-criteria}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 13 — Metrics and Acceptance Criteria. *GTCode.com Guides*. https://gtcode.com/guides/cns/metrics-acceptance-criteria/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/metrics-acceptance-criteria)
-
-**Chicago:**
-GTCode Editorial. "13 — Metrics and Acceptance Criteria." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/metrics-acceptance-criteria/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/metrics-acceptance-criteria.

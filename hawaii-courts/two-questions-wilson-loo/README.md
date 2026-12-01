@@ -1,15 +1,6 @@
 # The Two Questions: How One Interview Could Test the Wilson Loo Case
 
-> A Map of the Shortest Investigative Path
-
-**Author:** Ekewaka Lono
-**Published:** February 23, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/two-questions-wilson-loo/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## A Map of the Shortest Investigative Path
 
 <span id="how-one-interview-could-test-the-wilson-loo-case"></span>
 <span id="evidence-classification"></span>
@@ -174,22 +165,6 @@ Public Integrity acknowledged receipt of the complaint. As of October 7, 2026, I
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026twoquestionswilson,
-      author  = {Lono, Ekewaka},
-      title   = {The Two Questions: How One Interview Could Test the Wilson Loo Case},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/hawaii-courts/two-questions-wilson-loo/},
-      note    = {Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/two-questions-wilson-loo}}
-    }
-
-**APA:**
-Lono, E. (2026, February 23). The Two Questions: How One Interview Could Test the Wilson Loo Case. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/two-questions-wilson-loo/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/two-questions-wilson-loo)
-
-**Chicago:**
-Ekewaka Lono. "The Two Questions: How One Interview Could Test the Wilson Loo Case." *GTCode.com Investigations*, February 23, 2026. https://gtcode.com/hawaii-courts/two-questions-wilson-loo/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/two-questions-wilson-loo.

@@ -1,13 +1,5 @@
 # Project 1: Longitudinal & Cross-Domain Studies
 
-**Author:** GTCode Editorial
-**Published:** July 30, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/1-longitudinal-and-cross-domain-studies/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ### The Challenge: Beyond a Single Snapshot
 
 Most AI system evaluations are based on static, single-domain datasets. This provides a valuable but incomplete snapshot, failing to answer critical questions about real-world viability. A truly robust and trustworthy reasoning system must be both **stable** over long-term operation and **generalizable** to new, unforeseen contexts.
@@ -53,22 +45,6 @@ This research will produce a framework for the longitudinal and cross-domain eva
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20251longitudinalcross,
-      author  = {{GTCode Editorial}},
-      title   = {Project 1: Longitudinal & Cross-Domain Studies},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = jul,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/1-longitudinal-and-cross-domain-studies/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/1-longitudinal-and-cross-domain-studies}}
-    }
-
-**APA:**
-GTCode Editorial (2025, July 30). Project 1: Longitudinal & Cross-Domain Studies. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/1-longitudinal-and-cross-domain-studies/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/1-longitudinal-and-cross-domain-studies)
-
-**Chicago:**
-GTCode Editorial. "Project 1: Longitudinal & Cross-Domain Studies." *GTCode.com Guides*, July 30, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/evaluation-and-validation/1-longitudinal-and-cross-domain-studies/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/evaluation-and-validation/1-longitudinal-and-cross-domain-studies.

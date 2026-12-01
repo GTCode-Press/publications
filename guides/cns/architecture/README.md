@@ -1,13 +1,5 @@
 # 06 — Dialectical Agent Architecture
 
-**Author:** GTCode Editorial
-**Published:** May 15, 2026
-**Canonical URL:** https://gtcode.com/guides/cns/architecture/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # 06 — Dialectical Agent Architecture
 
 ## Agent set
@@ -211,22 +203,6 @@ Produces final report:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2026architecture_324d,
-      author  = {{GTCode Editorial}},
-      title   = {06 — Dialectical Agent Architecture},
-      institution = {GTCode.com Guides},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/guides/cns/architecture/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns/architecture}}
-    }
-
-**APA:**
-GTCode Editorial (2026, May 15). 06 — Dialectical Agent Architecture. *GTCode.com Guides*. https://gtcode.com/guides/cns/architecture/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/architecture)
-
-**Chicago:**
-GTCode Editorial. "06 — Dialectical Agent Architecture." *GTCode.com Guides*, May 15, 2026. https://gtcode.com/guides/cns/architecture/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns/architecture.

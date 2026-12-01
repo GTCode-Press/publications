@@ -1,16 +1,6 @@
 # The Paper Bag and the Architecture of Self-Investigation
 
-> Closed Loop Part II on special counsel authority and executive self-investigation limits
-
-**Author:** Ekewaka Lono
-**Published:** February 20, 2026
-**Last Modified:** November 21, 2026
-**Canonical URL:** https://gtcode.com/hawaii-courts/paper-bag-self-investigation/
-**Section:** Investigations
-**Series:** The Closed Loop — Part II
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Closed Loop Part II on special counsel authority and executive self-investigation limits
 
 In January 2024, [Senate Bill 2107](https://data.capitol.hawaii.gov/sessions/session2024/bills/SB2107_.HTM) reached the Senate Judiciary Committee. It proposed a new section in HRS Chapter 28 allowing the Attorney General to select outside special counsel for investigations that might present a departmental conflict. The proposed counsel would still be subject to the Attorney General’s oversight.
 
@@ -298,22 +288,6 @@ The July case changes the earlier comparison: the list now includes a prosecutio
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026paperbagself,
-      author  = {Lono, Ekewaka},
-      title   = {The Paper Bag and the Architecture of Self-Investigation},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/hawaii-courts/paper-bag-self-investigation/},
-      note    = {The Closed Loop, Part II; Last modified 2026-11-21; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/paper-bag-self-investigation}}
-    }
-
-**APA:**
-Lono, E. (2026, February 20). The Paper Bag and the Architecture of Self-Investigation. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/paper-bag-self-investigation/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/paper-bag-self-investigation)
-
-**Chicago:**
-Ekewaka Lono. "The Paper Bag and the Architecture of Self-Investigation." *GTCode.com Investigations*, February 20, 2026. https://gtcode.com/hawaii-courts/paper-bag-self-investigation/. Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/paper-bag-self-investigation.

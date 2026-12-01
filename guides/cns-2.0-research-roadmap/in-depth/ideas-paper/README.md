@@ -1,13 +1,5 @@
 # CNS 2.0 Ideas Paper
 
-**Author:** GTCode Editorial
-**Published:** August 6, 2025
-**Canonical URL:** https://gtcode.com/guides/cns-2.0-research-roadmap/in-depth/ideas-paper/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 # CNS 2.0 Ideas Paper: A Computational Framework for Chiral Narrative Synthesis in Automated Knowledge Discovery
 
 **Author:** Ekewaka Lono, Conceptual AI Laboratory
@@ -1753,22 +1745,6 @@ CNS 2.0 thus represents not merely a technical achievement, but a foundational c
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial2025ideaspaper,
-      author  = {{GTCode Editorial}},
-      title   = {CNS 2.0 Ideas Paper},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = aug,
-      url     = {https://gtcode.com/guides/cns-2.0-research-roadmap/in-depth/ideas-paper/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/in-depth/ideas-paper}}
-    }
-
-**APA:**
-GTCode Editorial (2025, August 6). CNS 2.0 Ideas Paper. *GTCode.com Guides*. https://gtcode.com/guides/cns-2.0-research-roadmap/in-depth/ideas-paper/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/in-depth/ideas-paper)
-
-**Chicago:**
-GTCode Editorial. "CNS 2.0 Ideas Paper." *GTCode.com Guides*, August 6, 2025. https://gtcode.com/guides/cns-2.0-research-roadmap/in-depth/ideas-paper/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/cns-2.0-research-roadmap/in-depth/ideas-paper.

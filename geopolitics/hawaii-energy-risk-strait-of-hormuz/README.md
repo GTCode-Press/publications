@@ -1,15 +1,6 @@
 # The Barrel
 
-> Hawaii’s Energy Exposure in the March 2026 Hormuz Crisis
-
-**Author:** Ekewaka Lono
-**Published:** March 8, 2026
-**Last Modified:** October 8, 2026
-**Canonical URL:** https://gtcode.com/geopolitics/hawaii-energy-risk-strait-of-hormuz/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Hawaii’s Energy Exposure in the March 2026 Hormuz Crisis
 
 **Historical-snapshot notice:** The market prices, military developments, scenario weights, and “now” recommendations in this assessment refer to the March 8–13, 2026 reporting window. The October 8 page modification date should not be read as an October verification of those conditions.
 
@@ -693,22 +684,6 @@ Washington may be able to impose a rapid military ceiling on the crisis without 
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026hawaiienergyrisk,
-      author  = {Lono, Ekewaka},
-      title   = {The Barrel},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = mar,
-      url     = {https://gtcode.com/geopolitics/hawaii-energy-risk-strait-of-hormuz/},
-      note    = {Last modified 2026-10-08; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/geopolitics/hawaii-energy-risk-strait-of-hormuz}}
-    }
-
-**APA:**
-Lono, E. (2026, March 8). The Barrel. *GTCode.com Investigations*. https://gtcode.com/geopolitics/hawaii-energy-risk-strait-of-hormuz/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/hawaii-energy-risk-strait-of-hormuz)
-
-**Chicago:**
-Ekewaka Lono. "The Barrel." *GTCode.com Investigations*, March 8, 2026. https://gtcode.com/geopolitics/hawaii-energy-risk-strait-of-hormuz/. Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/hawaii-energy-risk-strait-of-hormuz.

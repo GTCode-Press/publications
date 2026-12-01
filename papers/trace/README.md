@@ -1,13 +1,5 @@
 # TRACE: Contrast-Guided Discovery from Conflicting Accounts
 
-**Author:** GTCode.com
-**Published:** November 15, 2026
-**Canonical URL:** https://gtcode.com/papers/trace/
-**Section:** Research Papers
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 > **Research proposal · Version 0.1 · 15 November 2026.** TRACE has not yet been empirically evaluated. This paper is neither peer reviewed nor preregistered.
 
 [Read the accessible overview](https://gtcode.com/guides/trace/overview/) · [See the proposed evaluation protocol](https://gtcode.com/guides/trace/evaluation/) · [Download PDF](https://gtcode.com/papers/trace/trace-research-proposal.pdf) · [Download LaTeX source](https://gtcode.com/papers/trace/trace-latex-source.zip)
@@ -564,22 +556,6 @@ https://gtcode.com/guides/cns/worked-example/
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @techreport{gtcodecom2026trace,
-      author  = {{GTCode.com}},
-      title   = {TRACE: Contrast-Guided Discovery from Conflicting Accounts},
-      institution = {GTCode.com Research Papers},
-      year    = {2026},
-      month   = nov,
-      url     = {https://gtcode.com/papers/trace/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/papers/trace}}
-    }
-
-**APA:**
-GTCode.com (2026, November 15). TRACE: Contrast-Guided Discovery from Conflicting Accounts. *GTCode.com Research Papers*. https://gtcode.com/papers/trace/ (Archived at https://github.com/GTCode-Press/publications/tree/main/papers/trace)
-
-**Chicago:**
-GTCode.com. "TRACE: Contrast-Guided Discovery from Conflicting Accounts." *GTCode.com Research Papers*, November 15, 2026. https://gtcode.com/papers/trace/. Archived at https://github.com/GTCode-Press/publications/tree/main/papers/trace.

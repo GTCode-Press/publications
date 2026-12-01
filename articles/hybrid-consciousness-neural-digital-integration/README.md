@@ -1,13 +1,5 @@
 # The Bio-Digital Interface: Hybrid Consciousness Integration, the Simulacrum-Bliss Analysis, and the NEXUS Frontier
 
-**Author:** GTCode.com
-**Published:** May 22, 2026
-**Canonical URL:** https://gtcode.com/articles/hybrid-consciousness-neural-digital-integration/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 > [!NOTE]
 > **Scope and status:** This article describes the design rationale, theoretical framework, and experimental protocols of the Bio-Digital Interface research program. The BARLI-QM and Q-CHIF phases reflect completed simulation and modeling work. The Simulacrum-Bliss scenario (Section 2) is a projected failure mode derived from simulation analysis, presented narratively to motivate the safety architecture. The SCIN and NEXUS phases describe planned architectures currently in pre-Phase-1 development. Claims about consciousness, sentience, and qualia throughout this article are treated as testable hypotheses, not established findings.
 
@@ -357,22 +349,6 @@ Whether the foundational theorems survive contact with multi-substrate empirical
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026hybridconsciousnessneural,
-      author  = {{GTCode.com}},
-      title   = {The Bio-Digital Interface: Hybrid Consciousness Integration, the Simulacrum-Bliss Analysis, and the NEXUS Frontier},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/articles/hybrid-consciousness-neural-digital-integration/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/hybrid-consciousness-neural-digital-integration}}
-    }
-
-**APA:**
-GTCode.com (2026, May 22). The Bio-Digital Interface: Hybrid Consciousness Integration, the Simulacrum-Bliss Analysis, and the NEXUS Frontier. *GTCode.com Articles*. https://gtcode.com/articles/hybrid-consciousness-neural-digital-integration/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/hybrid-consciousness-neural-digital-integration)
-
-**Chicago:**
-GTCode.com. "The Bio-Digital Interface: Hybrid Consciousness Integration, the Simulacrum-Bliss Analysis, and the NEXUS Frontier." *GTCode.com Articles*, May 22, 2026. https://gtcode.com/articles/hybrid-consciousness-neural-digital-integration/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/hybrid-consciousness-neural-digital-integration.

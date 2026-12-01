@@ -1,15 +1,6 @@
 # Bing Indexing Diagnostics
 
-> Inconsistent webmaster diagnostics, partial domain visibility, and zero Hawaii Courts search results
-
-**Author:** Ekewaka Lono
-**Published:** February 13, 2026
-**Last Modified:** October 10, 2026
-**Canonical URL:** https://gtcode.com/diagnostics/bing-search-indexing-anomaly/
-**Section:** Investigations
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## Inconsistent webmaster diagnostics, partial domain visibility, and zero Hawaii Courts search results
 
 **Capture dates:** The exhibits cover February 12–October 8, 2026. The latest captures document partial domain visibility and zero results for the targeted Hawaii Courts query.
 
@@ -54,9 +45,7 @@ This status could reflect a page awaiting discovery or an out-of-date diagnostic
 
 This is the exhibit that first indicated the diagnostic pattern was not limited to one article.
 
-{{% repos-visible %}}
-URL Inspection of `gtcode.com/repos/agent_session_manager/` — an open-source Elixir software package page — returns **"Blocked."**
-{{% /repos-visible %}}
+
 
 ![Bing URL Inspection showing "Blocked" for open-source Elixir package](https://gtcode.com/img/bing-block-agent-session-manager.webp)
 
@@ -193,9 +182,7 @@ Compare this to the other URL Inspections documented in this investigation:
 |------|---------|-------------|
 | `/` | Homepage | **Discovered but not crawled** |
 | `/hawaii-courts/the-nod-visual-allegation/` | Judicial-accountability investigation | **Blocked** |
-{{% repos-visible %}}
-| `/repos/agent_session_manager/` | Open-source Elixir software docs | **Blocked** |
-{{% /repos-visible %}}
+
 | `/consulting/` | Services page | **Indexed successfully** |
 
 Bing's own URL Inspection tool reported that a consulting page on `gtcode.com` was indexed and could appear in search results. But Exhibit A showed that, on February 12, 2026, a `site:gtcode.com` search on Bing returned **zero visible results**.
@@ -358,22 +345,6 @@ The next record-building steps are straightforward:
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{lono2026bingsearchindexing,
-      author  = {Lono, Ekewaka},
-      title   = {Bing Indexing Diagnostics},
-      journal = {GTCode.com Investigations},
-      year    = {2026},
-      month   = feb,
-      url     = {https://gtcode.com/diagnostics/bing-search-indexing-anomaly/},
-      note    = {Last modified 2026-10-10; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/diagnostics/bing-search-indexing-anomaly}}
-    }
-
-**APA:**
-Lono, E. (2026, February 13). Bing Indexing Diagnostics. *GTCode.com Investigations*. https://gtcode.com/diagnostics/bing-search-indexing-anomaly/ (Archived at https://github.com/GTCode-Press/publications/tree/main/diagnostics/bing-search-indexing-anomaly)
-
-**Chicago:**
-Ekewaka Lono. "Bing Indexing Diagnostics." *GTCode.com Investigations*, February 13, 2026. https://gtcode.com/diagnostics/bing-search-indexing-anomaly/. Archived at https://github.com/GTCode-Press/publications/tree/main/diagnostics/bing-search-indexing-anomaly.

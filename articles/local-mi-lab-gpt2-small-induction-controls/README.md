@@ -1,13 +1,5 @@
 # Local MI Lab: How Controls Broke My First Induction Story
 
-**Author:** GTCode.com
-**Published:** June 26, 2026
-**Canonical URL:** https://gtcode.com/articles/local-mi-lab-gpt2-small-induction-controls/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 I built Local MI Lab because [SELF-GROUND](https://gtcode.com/articles/first-mechanistic-interpretability-attempt-self-ground/) had become too heavy for the amount of mechanistic interpretability practice I actually had. The negation SAE work taught me a lot, but it also wrapped every question in model/SAE compatibility, task calibration, control suites, and claim ledgers. I needed something small enough that I could see every part of the loop and still have energy left to ask whether the evidence meant anything. The source repo for this practice loop lives under [`ml_research/local-mi-lab`](https://github.com/nshkrdotcom/learning/tree/main/ml_research/local-mi-lab) in `nshkrdotcom/learning`.
 
 [GPT-2 small](https://huggingface.co/openai-community/gpt2) was the right size for that. [TransformerLens](https://transformerlensorg.github.io/TransformerLens/) support was mature, the runs were fast, and repeated-token induction gave me a behavior I could test without pretending I had discovered a new task. I wanted practice: build prompts, check behavior, inspect attention, patch activations, add controls, replicate, then try to break the result on held-out constructions.
@@ -162,22 +154,6 @@ No induction head, circuit, broad GPT-2 claim, or new head search came out of th
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2026localmilab,
-      author  = {{GTCode.com}},
-      title   = {Local MI Lab: How Controls Broke My First Induction Story},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = jun,
-      url     = {https://gtcode.com/articles/local-mi-lab-gpt2-small-induction-controls/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/local-mi-lab-gpt2-small-induction-controls}}
-    }
-
-**APA:**
-GTCode.com (2026, June 26). Local MI Lab: How Controls Broke My First Induction Story. *GTCode.com Articles*. https://gtcode.com/articles/local-mi-lab-gpt2-small-induction-controls/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/local-mi-lab-gpt2-small-induction-controls)
-
-**Chicago:**
-GTCode.com. "Local MI Lab: How Controls Broke My First Induction Story." *GTCode.com Articles*, June 26, 2026. https://gtcode.com/articles/local-mi-lab-gpt2-small-induction-controls/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/local-mi-lab-gpt2-small-induction-controls.

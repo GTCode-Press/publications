@@ -1,13 +1,5 @@
 # Tutorial Part 5: DSPy Automation Framework
 
-**Author:** GTCode Editorial
-**Published:** August 5, 2025
-**Canonical URL:** https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/5-dspy-automation-framework/
-**Section:** Guides
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 ## DSPy Automation for Statistical Validation
 
 This section provides the complete technical specifications for automating the manual plate tectonics prototype through DSPy optimization to generate n ≥ 30 statistically valid synthesis pairs. The automation framework maintains the scientific rigor demonstrated in the manual prototype while scaling to the sample sizes required for publication-quality validation of CNS 2.0's dialectical synthesis capabilities.
@@ -234,22 +226,6 @@ This comprehensive automation framework transforms the manual plate tectonics pr
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @misc{gtcodeeditorial20255dspyautomation,
-      author  = {{GTCode Editorial}},
-      title   = {Tutorial Part 5: DSPy Automation Framework},
-      institution = {GTCode.com Guides},
-      year    = {2025},
-      month   = aug,
-      url     = {https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/5-dspy-automation-framework/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/5-dspy-automation-framework}}
-    }
-
-**APA:**
-GTCode Editorial (2025, August 5). Tutorial Part 5: DSPy Automation Framework. *GTCode.com Guides*. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/5-dspy-automation-framework/ (Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/5-dspy-automation-framework)
-
-**Chicago:**
-GTCode Editorial. "Tutorial Part 5: DSPy Automation Framework." *GTCode.com Guides*, August 5, 2025. https://gtcode.com/guides/tutorials/plate-tectonics-synthesis/5-dspy-automation-framework/. Archived at https://github.com/GTCode-Press/publications/tree/main/guides/tutorials/plate-tectonics-synthesis/5-dspy-automation-framework.

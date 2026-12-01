@@ -1,15 +1,6 @@
 # Grounded Chiral Tensor Synthesis: Likely Truth When the Record Is Incomplete
 
-> An access-aware research architecture for evidence, missing records, and structured possible worlds
-
-**Author:** GTCode.com Research
-**Published:** May 13, 2026
-**Last Modified:** May 15, 2026
-**Canonical URL:** https://gtcode.com/articles/grounded-chiral-tensor-synthesis/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
+## An access-aware research architecture for evidence, missing records, and structured possible worlds
 
 Most AI systems are built for answer production. Ask a question, retrieve some
 documents, generate a response. If the retrieved material looks authoritative,
@@ -218,22 +209,6 @@ possible worlds, access modeling, and the oracle boundary central.
 
 ---
 
-## How to Cite
+© 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecomresearch2026groundedchiraltensor,
-      author  = {{GTCode.com Research}},
-      title   = {Grounded Chiral Tensor Synthesis: Likely Truth When the Record Is Incomplete},
-      journal = {GTCode.com Articles},
-      year    = {2026},
-      month   = may,
-      url     = {https://gtcode.com/articles/grounded-chiral-tensor-synthesis/},
-      note    = {Last modified 2026-05-15; Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/grounded-chiral-tensor-synthesis}}
-    }
-
-**APA:**
-GTCode.com Research (2026, May 13). Grounded Chiral Tensor Synthesis: Likely Truth When the Record Is Incomplete. *GTCode.com Articles*. https://gtcode.com/articles/grounded-chiral-tensor-synthesis/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/grounded-chiral-tensor-synthesis)
-
-**Chicago:**
-GTCode.com Research. "Grounded Chiral Tensor Synthesis: Likely Truth When the Record Is Incomplete." *GTCode.com Articles*, May 13, 2026. https://gtcode.com/articles/grounded-chiral-tensor-synthesis/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/grounded-chiral-tensor-synthesis.

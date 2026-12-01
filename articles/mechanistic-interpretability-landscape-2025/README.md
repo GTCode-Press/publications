@@ -1,13 +1,5 @@
 # The Mechanistic Interpretability Landscape: A Technical Survey of How We Are Learning to Understand Large Language Models
 
-**Author:** GTCode.com
-**Published:** December 21, 2025
-**Canonical URL:** https://gtcode.com/articles/mechanistic-interpretability-landscape-2025/
-**Section:** Articles
-**Rights:** All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission. [Content-use policy](https://gtcode.com/policies/content-use/).
-
----
-
 The field of mechanistic interpretability has matured rapidly over the past two years, transitioning from an academic curiosity to a critical component of AI safety research. As large language models are deployed in increasingly high-stakes domains, understanding *how* these models arrive at their outputs has become essential. This article synthesizes findings from dozens of papers into a coherent picture of what we know, what we can do with that knowledge, and where our understanding remains fundamentally limited.
 
 ## Introduction: Opening the Black Box
@@ -412,22 +404,6 @@ Many of the most significant papers cited here emerged from the **MATS (ML Align
 
 ---
 
-## How to Cite
+© 2025 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.
+Content-use policy: https://gtcode.com/policies/content-use/
 
-**BibTeX:**
-
-    @article{gtcodecom2025mechanisticinterpretabilitylandscape,
-      author  = {{GTCode.com}},
-      title   = {The Mechanistic Interpretability Landscape: A Technical Survey of How We Are Learning to Understand Large Language Models},
-      journal = {GTCode.com Articles},
-      year    = {2025},
-      month   = dec,
-      url     = {https://gtcode.com/articles/mechanistic-interpretability-landscape-2025/},
-      note    = {Archived at \url{https://github.com/GTCode-Press/publications/tree/main/articles/mechanistic-interpretability-landscape-2025}}
-    }
-
-**APA:**
-GTCode.com (2025, December 21). The Mechanistic Interpretability Landscape: A Technical Survey of How We Are Learning to Understand Large Language Models. *GTCode.com Articles*. https://gtcode.com/articles/mechanistic-interpretability-landscape-2025/ (Archived at https://github.com/GTCode-Press/publications/tree/main/articles/mechanistic-interpretability-landscape-2025)
-
-**Chicago:**
-GTCode.com. "The Mechanistic Interpretability Landscape: A Technical Survey of How We Are Learning to Understand Large Language Models." *GTCode.com Articles*, December 21, 2025. https://gtcode.com/articles/mechanistic-interpretability-landscape-2025/. Archived at https://github.com/GTCode-Press/publications/tree/main/articles/mechanistic-interpretability-landscape-2025.
