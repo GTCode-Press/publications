@@ -17,15 +17,21 @@ This is my account of that history and of the institutional decisions that follo
 
 In late 2014 or early 2015, I was living in [neighborhood redacted] on Oʻahu. I met [name redacted] through a hiking group.
 
-[name redacted] discussed access to an Oʻahu “celebrity” tracking or stalker service and encouraged me to use 23andMe. In a later call, she described a “dream” involving pancakes and [food redacted]—foods I had recently eaten. I place the pancakes inside [venue redacted] and the [food redacted] at [venue redacted] in Kahala.
+About a week before she called to cancel our date, she told me she participated in what she described as a celebrity-stalking website involving people on Oʻahu. She also encouraged me to use 23andMe.
 
-I found the call disturbing and left the area for Haleʻiwa within weeks. I have not established whether the similarity reflected observation, shared information, coincidence, or another explanation. Messages, call records, payment records, and people I told at the time could help establish the timing and what was said.
+After she told me about the website, I ate gelato at [venue redacted] in Kahala Mall. At the time I was moving on from one canoe club and trying out at another, a private club. In our conversations, that move carried social and political weight. She had expressed strong opposition to the predominantly haole social environment I associated with the private club. I ate pancakes inside that club and paid by credit card.
+
+The next day she called to cancel our date. As I remember it, she said:
+
+> “I had a dream that you were eating pancakes and gelato, and it was bad.”
+
+I hadn’t told her about either meal. Given her earlier statement about participating in the website, I understood the remark as gaslighting and intimidation. One meal had been inside the club we’d disagreed about. I moved to Haleʻiwa within weeks. Messages, call records, the credit-card receipt, and anyone I told at the time could help establish the sequence and what was said.
 
 ## Haleʻiwa: Housing and the Reference Path
 
 By August 2015, I was renting the back unit of a Haleʻiwa duplex. Gene and Rita Hartmann occupied the front unit. My account includes a property and family connection that also appeared in the room application’s references.
 
-That shared environment matters because it placed the people in this history close enough to observe routines, arrivals, and housing changes. The residential street address is omitted. Lease, occupancy, and county property records can establish the relevant arrangement without publishing a private residential locator.
+Before I moved to Hawaiʻi, I had worked professionally in music and had ties to music and entertainment circles. In Haleʻiwa, I lived near people with connections to prominent households in music and the surfing industry. Professional, social, and residential relationships overlapped there. Lease, occupancy, and county property records can establish the housing arrangement. I’ve withheld the street address.
 
 A prospective tenant contacted me about a room. The application material listed a person connected to the property and a manager in the surfing community as references. **Her role here is the room inquiry and application. I do not accuse her of misconduct.** Her name and the property reference’s name are withheld; the application and reference contacts remain the records to examine.
 
@@ -34,6 +40,8 @@ The application and reference records could establish what was submitted, when i
 The same rule applies to public figures and relatives appearing around this history. Marriage, mentorship, family, housing, or geographic proximity does not make a person responsible for someone else's conduct. The account assigns conduct to speakers and participants, not to everyone connected to them.
 
 ## August 2015: [company redacted], [venue redacted], and a Call
+
+The room inquiry brought my housing arrangement into contact with the local surfing community through the applicant’s references. I already knew how information could travel informally through music and entertainment circles. I call that kind of exchange “street intelligence.” The overlap between those circles and the people connected to the house is why I considered the café remark in the context of the room inquiry. How the man at the café came to mention my business inquiry remains open.
 
 Around August 10, 2015, I sent a private Facebook message to [name redacted] of [company redacted] about pro-audio equipment or reconnecting with the company. That inquiry was separate from the room application.
 
@@ -69,7 +77,7 @@ I understood his words as a threat of invasive investigation and humiliation—a
 
 The investigator's identity and assignment, Yuen's records, interview notes or recording, and interagency communications are the evidence needed to establish the official side of the event.
 
-The meeting followed the tax-office encounter. It does not establish who relayed the earlier private message.
+The meeting followed the tax-office encounter. How the café speaker came to mention my earlier inquiry remains unresolved.
 
 ## Kwak's Account Became the State's Account
 
@@ -115,7 +123,13 @@ In that trial, I watched Kanemoto use the mock-pistol gesture and hypothetical-g
 
 The July 2017 trial ended in a hung jury. The State did not retry the case, and I later obtained an expungement.
 
-Later encounters at [venue redacted] continued to make the reference path significant to me. In fall 2017, I heard a woman say she had spoken to “[name redacted],” followed by “who?” In early 2018, after I had sent a private iMessage referring to “Henry,” I heard a woman nearby say, “Ok he's listening now. Henry.” The remarks reinforced my concern at the time. The shared name does not establish that anyone had accessed my message, and no technical evidence of interception is presented here.
+I returned to [venue redacted] after the trial. In fall 2017, I heard a woman say she had spoken to “[name redacted],” followed by “who?”
+
+In early 2018, on the day my father died, I was discussing the earlier Hartmann threat in a private iMessage conversation with a longtime friend. I mentioned Henry, who was connected to Gene. I was not identifying Henry as a participant in the threat. The next day at the café, I heard a patron nearby say:
+
+> “Ok he's listening now. Henry.”
+
+Given the timing and what my friend and I had been discussing, I thought the remark might have been directed at me. The iMessage record could establish what I wrote and when. I have no technical evidence of interception.
 
 No contemporaneous press coverage of the 2015–2017 prosecution or the surrounding threat history has been identified. As a practical consequence, the threat, counsel response, and courtroom issues did not receive contemporaneous scrutiny through news coverage.
 
@@ -136,6 +150,8 @@ That is the omission I am challenging. The earlier history is not an excuse to a
 ## Sources, Evidence, and Response
 
 This chronology draws on my firsthand account and the records and source materials identified below.
+
+I have not established whether the similarity between the dream remark and the two meals reflected observation, shared information, coincidence, or another explanation.
 
 | Evidence class | Material |
 | --- | --- |
