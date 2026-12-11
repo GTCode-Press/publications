@@ -298,9 +298,7 @@ The reversal began before the courtroom. After I abandoned collection of the mon
 
 Stanley dismissed my report of a death threat. My retained lawyer advised me to omit it from my testimony, and I followed that advice. Brandt blocked a later effort to place the threat in a police report. Loo stopped my immediate description of his signal; sealing then restricted access to the spoken sequence and the exhibit already in the file. What never enters the record becomes harder to bring before the next reviewer. What is sealed becomes harder to examine from outside.
 
-**[How “not recorded” becomes “never happened.”](https://x.com/p_lowndes/status/2121787363777228970)**
-
-Four failures in how institutions record events and review complaints. **[Read the post on X →](https://x.com/p_lowndes/status/2121787363777228970)**
+![Four distributed-systems failure modes in reporting and review](https://gtcode.com/img/homepage-x-failure-modes.png)
 
 My later complaints produced no prosecution of the man I reported for assault, stalking, and the vehicle attacks. At the December 2, 2022 hearing, Loo denied my requested injunction. The defendant obtained the injunction he sought. The repeated approaches I had reported stopped after that. The hearing record was sealed. The assault referral was closed later that December without contacting me; in 2026 I sent the prosecutor the photograph establishing the corrected date. The Commission on Judicial Conduct reported its 2023 closure and refused renewed review in 2025.
 
