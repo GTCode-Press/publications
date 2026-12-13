@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you reference this work, please cite it using the metadata below.
+type: article
+title: The Report Numbers
+authors:
+- family-names: Lono
+  given-names: Ekewaka
+date-released: '2026-12-13'
+url: https://gtcode.com/hawaii-courts/the-report-numbers/
+repository-code: https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-report-numbers
+license-url: https://gtcode.com/policies/content-use/
+abstract: I identified the man who tried to run me down. HPD entry 22-353421 left
+  out his name and the attack. Where does the number on the card, 22-353654, lead?
+keywords:
+- Hawaii Courts
+- Honolulu Police Department
+- Police report numbers
+- 22-353421
+- 22-353654
+- TRO service
+- Wahiawā

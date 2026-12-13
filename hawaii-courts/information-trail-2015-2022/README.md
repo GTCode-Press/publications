@@ -334,6 +334,12 @@ UIPA provides a route to seek government-held records, but HRS §92F-13 permits 
 
 ### 9. HPD Service, Intake, and Alleged Contrary Information
 
+At Malama in December 2021, he drove into the lot where I was walking and accused me of stalking him. That gives us a specific claim to trace. Compare [the Malama account](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama), the first dispatch notes, his petition, the police narratives and counsel’s argument. When did each person first receive that accusation? Did the version they received include who drove toward whom?
+
+Run the same comparison for the money. My collection messages and the email writing off the debt give dates. Who first described the debt as a payment? Did that description precede the detective’s call? Identify the first document or person supplying it.
+
+For September 12, start with [22-353421 and 22-353654](https://gtcode.com/hawaii-courts/the-report-numbers/#september-12-paalaa). Compare the original narratives, any cross-reference, the version available to the desk sergeant and the copy released to me. Identify what reached the court from each source before treating repeated wording as independent support.
+
 **Question:** What did HPD do with reports 22-353421 and 22-365099 and the later attempt to report the Hartmann threat? What actual evidence supported the desk sergeant's suggestion of a contrary account? Where did the detective get the claim that I had received the unpaid $200, and did the earlier tax-office accusation prejudice his response to the vehicle attack?
 
 **Records:** CAD/RMS histories; reports 22-353421 and 22-365099 and supplements; linked reports; service records; intake, officer, investigator-contact and assignment notes; debt-collection correspondence; witness statements; BWC audit trails and retained station recordings; supervisory workflow and classification history; credibility assessments and closure or declination notes; any retained phone or criminal-history query logs; the earlier case's disposition records, expungement certificate, and court orders; and the reporting policies applicable to the 2022 handling.
@@ -378,6 +384,12 @@ The later investigation asks whether earlier information reached people handling
 [^3]: Andrés Páez and Janaina Matida, [Editorial of dossier “Epistemic Injustice in Criminal Procedure”](https://www.scielo.br/j/rbdpp/a/ThyMmfMDr8qjZczTB3wgJjt/?lang=en), *Revista Brasileira de Direito Processual Penal* 9(1), 11–38 (2023). DOI: [10.22197/rbdpp.v9i1.821](https://doi.org/10.22197/rbdpp.v9i1.821). An editorial synthesis addressing credibility deficits, excess credibility, and testimonial agency; the H2 inquiry still requires evidence of transmission and influence. ([archival copy — publisher full text](https://gtcode.com/sources/academic-foundations/Paez_Matida_Epistemic_Injustice_2023.html))
 
 [^4]: Hawaiʻi Office of Information Practices, [Uniform Information Practices Act](https://ags.hawaii.gov/oip/uipa/); [HRS §92F-13, exceptions to disclosure](https://data.capitol.hawaii.gov/hrscurrent/Vol02_Ch0046-0115/HRS0092F/HRS_0092F-0013.htm), especially subsections (2)–(4). Subsection (2) covers records pertaining to litigation involving the State or a county to the extent they would not be discoverable; subsections (3)–(4) address government functions requiring confidentiality and records protected by law or court order. UIPA governs agency-held records; it does not make a privately retained lawyer's own file a government record. A disclosure response does not itself resolve the source, authority, or purpose of the proposal.
+
+## How to Cite
+
+Lono, E. (2026, October 3). The Information Trail: Open Questions from 2015–2022. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/information-trail-2015-2022/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/information-trail-2015-2022)
+
+
 
 ---
 

@@ -42,6 +42,20 @@ The cause of incomplete review or non-resolution remains unresolved. Intake and 
 
 ### Law Enforcement
 
+I want HPD to account for each decision between my call and the copy it handed me. [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) identifies the files. [The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) gives the events behind them.
+
+| Stage | What I brought to HPD | What I want answered |
+| --- | --- | --- |
+| Intake | I called 911 after he crossed the double yellow and identified him to police. | Which dispatch event and officer assignment correspond to the call at about 9:50 a.m.? |
+| Documentation | The entry I saw was **22-353421**. The September 12 card transcription gives **22-353654**. | What did each file contain before redaction? Who approved “MISC PUB”? |
+| Investigation | I had already called about his truck in June and July. | Who compared those reports with the September attack and the July 24 demand to leave me alone? |
+| Service | I delivered the order on September 16 under **22-359628**. I called again on September 20 under **22-365099**. | What did the station ledger show at eight that morning and four that afternoon? |
+| Referral | HPD sent the Starbucks assault to prosecutors. | Which other incidents went with it? Who decided what the prosecutor would see? |
+| Charging | The prosecutor closed the assault referral after the hearing. | What did she review and why did she close it without asking me about the date? |
+| Follow-up | I supplied additional information on May 26, 2024, concerning **24-173698**. | Who got the supplement, what did they do with it and what decision did they communicate? |
+
+The Records counter matters because I went there **before** I stood in front of Loo. If a fuller account existed inside HPD, which version could I put in front of the judge? Compare the release log with the court’s exhibit list.
+
 **Firsthand account and identified report files:** I filed multiple reports with the Honolulu Police Department regarding the defendant's conduct, including the physical assault, the attempt to run me down, and the stalking campaign. Officers referenced in my account include **Officer Brandt** and **Officer Shatoo**.
 
 My reporting covered the Starbucks assault and repeated vehicle threats between December 2021 and September 2022. I sent a cease-and-desist email on July 24 and submitted a TRO on September 16. The police records include reports 22-353421 and 22-365099. HPD advised me to avoid PaaLaa Road. I encountered the man while walking or cycling on main roads in Haleiwa; I was not seeking him out.
@@ -49,6 +63,8 @@ My reporting covered the Starbucks assault and repeated vehicle threats between 
 I identify Shatoo with the September 12, 2022 PaaLaa Road vehicle run-over attempt (report locator **22-353421**) and Brandt with the September 20, 2022 Breakers / North Shore Marketplace harassment and alleged service-status deception event (report locator **22-365099**). These are my officer identifications, to be checked against CAD/RMS and assignment records.
 
 Officer Shatoo told me the man had been served with my TRO. Officer Brandt acknowledged service but told me the man could still harass me because the return of service had not been processed. I called HPD again and confirmed service. What did Brandt know about the return, and what authority did he rely on when he told me that? HPD service records, CAD/RMS entries, officer notes, body-camera footage, and related records can establish what each officer knew and what was represented. After 2022, Officer Brandt prevented another HPD officer from receiving my report about the Hartmann threat. This later intake event is distinct from the September 20, 2022 response; the [later reporting account](https://gtcode.com/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record) identifies the records to retrieve.
+
+My earlier written account says I was told he had “not yet been served.” I remember Brandt distinguishing service from processing the return. The card names J. Torres as initial officer. Two officers responded. Identify both, recover their notes and [compare what they told me with the time of service](https://gtcode.com/hawaii-courts/the-report-numbers/#september-20-breakers).
 
 **Report 22-353421 and the HPD Records office.** I identified the man who tried to run me down when I reported the September 12 attack. The entry I saw was labeled “MISC PUB.” It omitted his name and contained no narrative of the attack. Before the December 2 hearing, I brought the report numbers to the HPD Records office in downtown Honolulu. Staff initially told me, “There are no reports under these numbers.” After I showed them photos of the signed report cards, they returned about 20 minutes later with heavily redacted documents bearing different numbers. The officer’s name was also redacted. The CAD and RMS histories, report-number cross-references, and supervisory approvals could show whether “MISC PUB” was the dispatch or final classification and where HPD recorded the reported conduct. The [full account](https://gtcode.com/record/#v-police-reports-blocked-complaints-diverted-and-review-closed) records the questions about how HPD classified the report. The archived 2016 reporting requirements are set out in [HPD Policy 8.06, §§ V.A and V.B.3, 5](https://gtcode.com/sources/hpd-intake-and-record-framing/HPD_Policy_8_06_Police_Reports_20161101.pdf).
 
@@ -118,6 +134,12 @@ These files do not establish coordination between police and judicial oversight.
 ## Sources and Notes
 
 [^1]: Peter Hupe and Michael Hill, [Street-Level Bureaucracy and Public Accountability](https://onlinelibrary.wiley.com/doi/10.1111/j.1467-9299.2007.00650.x), *Public Administration* 85(2), 279–299 (2007). DOI: [10.1111/j.1467-9299.2007.00650.x](https://doi.org/10.1111/j.1467-9299.2007.00650.x). Their framework concerns frontline discretion within governance and accountability relationships. ([archival copy — institutional publication record and abstract](https://gtcode.com/sources/academic-foundations/Hupe_Hill_Accountability_2007.html))
+
+## How to Cite
+
+Lono, E. (2025, August 26). The Review Gap. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/review-gap-police-judicial-oversight/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/review-gap-police-judicial-oversight)
+
+
 
 ---
 

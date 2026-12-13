@@ -57,6 +57,12 @@ The Attorney General’s office opposed SB2107 in 2024 as unnecessary. [Judiciar
 
 The series turns on reviewability. The most useful next records are ordinary: CJC recusal and disposition statistics that do not identify complainants; SIPD case, staffing, and disposition reports of the kind proposed in unenacted SB2930 SD2; written conflict-screening analysis for high-level executive-branch investigations; Police Commission complaint-outcome summaries; SHOPO arbitration outcomes in machine-readable form; and any legislative files explaining why reform bills did not advance. Those records could explain how oversight decisions were made without requiring any reader to infer motive from silence.
 
+## How to Cite
+
+Lono, E. (2026, February 15). The Closed Loop. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/closed-loop-oversight-failure)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

@@ -19,6 +19,8 @@ I saw Judge Loo signal “no” to the sworn witness. Loo shouted me down when I
 
 ## Events Before the Hearing {#reported-pre-hearing-events}
 
+[The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) gives my full account. [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) follows my calls, the signed cards and the records I requested before the hearing.
+
 Before the hearing, the defendant stalked me, assaulted me, and threatened me with his vehicle. The timeline below also identifies my earlier reports to federal authorities.
 
 ### Timeline {#timeline-of-reported-events}
@@ -76,13 +78,20 @@ HRS § 604-10.5(g) directs that the court “shall receive all evidence that is 
 
 The statute calls the prohibited conduct “harassment,” but its definition expressly includes physical harm, assault, and threats of imminent physical harm under subsection (a)(1). Subsection (a)(2) separately addresses an intentional or knowing course of conduct, continuity of purpose, lack of a legitimate purpose, and emotional distress. My account included an assault, repeated vehicle threats, and an attempt to run me down. Those acts went directly to the statutory grounds for protection.[^2]
 
-| Incident or record | Question it could help the court decide | Record needed to test the account and its treatment at the hearing |
-| --- | --- | --- |
-| December 2021 Malama Marketplace vehicle intimidation; June 2022 Breakers vehicle threat; July 2022 Waialua Beach Road bicycle/vehicle intimidation | What happened on each occasion; whether the acts showed a knowing or intentional course of conduct and continuity of purpose | My petition and declarations, messages, witnesses, any police or surveillance records, and the complete hearing audio |
-| January 2022 Starbucks physical assault | Whether an assault occurred; how it related to the later incidents | Contemporaneous photo, HPD investigation and prosecutor referral, exhibits, and testimony; the earlier report's November 2021 date must be distinguished from the corrected date |
-| July 24, 2022 cease-and-desist email and subsequent encounters | Notice that contact was unwanted; purpose and continuation of the conduct | Email and surrounding communications, later incident accounts, and findings |
-| September 12, 2022 PaaLaa Road vehicle run-over attempt, identified as HPD report 22-353421 | Driver identity, acceleration, crossing the double yellow line toward me, near miss, and whether the act involved imminent physical harm | Report and supplements, officer notes, witnesses or retained video, petition, exhibits, and oral testimony |
-| Continued September stalking, taunts, and competing TRO/service history, including report 22-365099 | What continued, when each order was served, and the factual sequence before the hearing | Both court files, service returns, CAD/RMS records, officer notes, and the audio |
+I came with a stack of documents. My [three-page hearing statement and handwritten inventory](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#court-papers) show how I organized the incidents. I submitted emails. I want the clerk’s list of exhibits and the complete audio compared with what I prepared, item by item. Which documents did I get to offer? Which did the court receive? Where did Loo stop me?
+
+| What I was trying to establish | Evidence to compare with the hearing |
+| --- | --- |
+| I gave up collecting the $200 and told him to leave me alone. | My payment requests, email after the kick and later demands to stop. Which did Loo read? |
+| He drove at me at Malama in December 2021 and accused me of stalking him. | My written statement and the first 911 call. When did that accusation first appear in his account? |
+| He kicked me at Starbucks in January 2022. | The original November date, HPD referral and his words at the hearing. I found the photograph correcting the date in 2026. It was unavailable to me at the hearing. |
+| He drove off the road toward me at Breakers on June 9 and cut across my bicycle on July 24. | Both calls, the incident inventory and the July 24 email warning him I would tell the community. |
+| On September 12 he crossed the double yellow toward me and nearly ran me down. | The 911 call, my statement, entry 22-353421 and the card transcribed as 22-353654. What did HPD release in time for court? |
+| He kept approaching me during the competing proceedings. | Both petitions, the September 15 temporary order, September 16 intake 22-359628, service returns, hearing minutes and September 20 report 22-365099. |
+| I changed routes on HPD advice and reported further encounters. | September 21–22 calls, the 22-367717 reference and the September 28 dispatch account. Which incidents did I get to finish describing? |
+| He overtook my bicycle on Haleʻiwa Road. His lawyer portrayed me as stalking him. | The separate post-service call, counsel’s exact argument, my opportunity to respond and Loo’s findings on each petition. |
+
+Judge Loo, you could have asked me to start with the most dangerous incident. You could have asked me for the July email. You could have asked which of us was ahead on the bicycle path. **Which of those questions did you answer before you denied me protection?**
 
 ### Nervousness Was No Reason to Cut Off the Case
 
@@ -311,6 +320,12 @@ regarding factual assertions may be directed to me.
 [^10]: Hawaiʻi State Legislature, [HRS Chapter 831, 2017 edition: § 831-3.2](https://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF%27s/HRS_0831.pdf), pp. 6–7. Subsection (b) supplies the protection after issuance of the certificate; (d)(3) provides the law-enforcement exception; (g) defines “arrest record” as photographic and fingerprint cards; (i) preserves chapter 846 information. Expungement and police access are therefore distinct questions. ([archival copy](https://gtcode.com/sources/hpd-intake-and-record-framing/Hawaii_HRS_831_2017.pdf)) [2018 Act 97](https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2018/SLH2018_Act97.pdf), approved June 29, 2018, effective July 1, 2018, §§ 2–3, amends § 831-3.2(a) and § 846-9; the latter permits dissemination of nonconviction data to criminal-justice agencies for criminal-justice purposes. These pre-2022 texts identify possible access routes, not an actual query or use in this case. ([archival copy](https://gtcode.com/sources/hpd-intake-and-record-framing/Hawaii_Act97_2018.pdf))
 
 [^11]: Charles Gardner Geyh, [The Dimensions of Judicial Impartiality](https://scholarship.law.ufl.edu/flr/vol65/iss2/4/), 65 *Florida Law Review* 493–551, abstract and Part II. The journal article distinguishes procedural, ethical, and political dimensions; the latter concerns public confidence. ([archival copy — journal article](https://gtcode.com/sources/academic-foundations/Geyh_Dimensions_Journal.pdf))
+
+## How to Cite
+
+Lono, E. (2025, June 12). Wilson Loo: Hearing and Oversight in Hawaiʻi. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/wilson-loo-judicial-signaling)
+
+
 
 ---
 

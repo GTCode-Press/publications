@@ -92,6 +92,12 @@ Welcome to Oʻahu Underground.
 
 [^3]: State of Hawaiʻi, Commission to Improve Standards of Conduct, [Final Report](https://data.capitol.hawaii.gov/CommitteeFiles/Special/CISC/Document/FinalReport.pdf), December 1, 2022. Official reform record: Executive Summary, pp. 1–3; Appendix B, July 27 minutes, B-032–B-033 (PDF pp. 78–79). Roth’s remarks are attributed presentation summaries; the August 17 minutes record adoption of the July 27 minutes. [Archived source copy](https://gtcode.com/sources/corruption-normalization/Hawaii_CISC_Final_Report_2022.pdf).
 
+## How to Cite
+
+Lono, E. (2026, February 5). Cartography for Guppies. *GTCode.com Investigations*. https://gtcode.com/disclosures/cartography-for-guppies/ (Archived at https://github.com/GTCode-Press/publications/tree/main/disclosures/cartography-for-guppies)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

@@ -682,6 +682,12 @@ Washington may be able to impose a rapid military ceiling on the crisis without 
 
 [^50]: Supreme Court of the United States, *Learning Resources, Inc. v. Trump*, Nos. 24-1287 and 25-250 (February 20, 2026), slip opinion (IEEPA does not authorize the President to impose tariffs), https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf
 
+## How to Cite
+
+Lono, E. (2026, March 8). The Barrel. *GTCode.com Investigations*. https://gtcode.com/geopolitics/hawaii-energy-risk-strait-of-hormuz/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/hawaii-energy-risk-strait-of-hormuz)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

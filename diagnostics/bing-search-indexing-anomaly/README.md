@@ -343,6 +343,12 @@ The next record-building steps are straightforward:
 
 *— Ekewaka Lono, 13 February 2026 (updated 10 October 2026)*
 
+## How to Cite
+
+Lono, E. (2026, February 13). Bing Indexing Diagnostics. *GTCode.com Investigations*. https://gtcode.com/diagnostics/bing-search-indexing-anomaly/ (Archived at https://github.com/GTCode-Press/publications/tree/main/diagnostics/bing-search-indexing-anomaly)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

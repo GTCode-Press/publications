@@ -174,6 +174,12 @@ My move, housing records, private message, and café encounter preceded the tax-
 
 [^1]: Hawaiʻi State Judiciary, [First Circuit Per Diem Judges (Oʻahu)](https://www.courts.state.hi.us/courts/district/first_circuit), lists Audrey L.E. Stanley with an asterisk identifying Family Court per diem judges. ([archival copy](https://gtcode.com/sources/audrey-stanley/Hawaii_First_Circuit_Per_Diem_Judges.html)) Judicial Selection Commission, [Second Circuit judicial nominees](https://www.courts.state.hi.us/jsc/2021/09/judicial-selection-commission-press-release-circuit-judge-circuit-court-of-the-second-circuit-nominees-release-date-09-13-2021), September 13, 2021, lists Audrey L. E. Stanley as a nominee. ([archival copy](https://gtcode.com/sources/audrey-stanley/Hawaii_JSC_Nominees_20210913.html)) Attorney-directory profiles use [Audrey L. Stanley (FindLaw)](https://lawyers.findlaw.com/hawaii/honolulu/5063522_1/) and [Audrey Lani Ehrhorn Stanley (Martindale-Hubbell)](https://www.martindale.com/attorney/audrey-lani-ehrhorn-stanley-168500074/). FindLaw displays an update date of March 3, 2026; Martindale-Hubbell lists Hawaiʻi admission in 2009. Stanley’s [2024 judicial financial disclosure](https://www.courts.state.hi.us/wp-content/uploads/2025/05/StanleyAudrey2024FDS.pdf#page=1), filed April 21, 2025, lists September 23, 2024 as the date of her per diem Family Court appointment on page 1. These sources establish professional listings, name variants, and the disclosed appointment date; they do not corroborate the client conversations described here. Listings accessed October 6, 2026; financial disclosure accessed October 7, 2026.
 
+## How to Cite
+
+Lono, E. (2026, October 1). Before the Tax Office. *GTCode.com Investigations*. https://gtcode.com/disclosures/before-the-tax-office/ (Archived at https://github.com/GTCode-Press/publications/tree/main/disclosures/before-the-tax-office)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

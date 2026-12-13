@@ -16,6 +16,8 @@ Read [The Record’s 25 firsthand entries and complaint outcomes](https://gtcode
 | Hartmann death threat, counsel response, and departure concept | [The Threat Report](https://gtcode.com/hawaii-courts/the-threat-report/) | Public Defender notes, client communications, and any departure-proposal records |
 | Kwak’s testimony, booth diagram, and mock-pistol closing | [The Hypothetical Gun](https://gtcode.com/hawaii-courts/the-hypothetical-gun/) | Grand-jury and trial records, prior statements, scene measurements, and witness preparation |
 | Retained counsel, chambers, and plea pressure | [The Defense Table Went Quiet](https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/) | Counsel’s file, plea communications, trial transcript, and chambers accounts |
+| Vehicle attacks, competing orders and the stalking accusation | [The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) | July 24 demand, competing petitions, hearing statement and 911 calls |
+| HPD report numbers, service and dispositions | [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) | Signed cards, dispatch entries, released copies and service returns |
 | December 2, 2022 courtroom sequence | [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) | Sealed audio, the exhibit, courtroom layout, and testimony from people present |
 | Wider hearing and subsequent reporting | [Wilson Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) | Complete hearing record, submissions, police records, and oversight correspondence |
 
@@ -67,6 +69,12 @@ Platform observations and geopolitics research belong to separate portfolios. Th
 Police files, counsel notes, court recordings, sealed exhibits, and oversight correspondence could show what each person received, did, and explained. Records of substantive investigation, advice, recusal, or a reasoned decision could change the assessment of institutional handling. The linked articles identify what would change their own accounts or theories.
 
 Corrections and responses can be sent under the [Corrections Policy](https://gtcode.com/policies/corrections-policy/).
+
+## How to Cite
+
+Lono, E. (2025, August 13). Hawaii Accountability Gaps: Case File Guide. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/hawaii-accountability-gaps/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/hawaii-accountability-gaps)
+
+
 
 ---
 

@@ -101,7 +101,7 @@ That is the problem of relying on opposing counsel’s professional duty when th
 
 The public record cannot yet resolve what Petricevic saw or understood. Line-of-sight reconstruction, eyewitness testimony, and the surrounding audio sequence must test perception first; if perception is established, the analysis turns to his understanding and the reporting duty.
 
-Loo also cut off my explanation of the stalking, assault, and vehicle attacks; the [overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) addresses that separate hearing failure.
+Loo also cut off my explanation of [the stalking, assault and vehicle attacks](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/); the [overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) addresses that separate hearing failure.
 
 ## The Three Gates Before "Shall"
 
@@ -402,6 +402,12 @@ The rule says "shall" when its requirements are met. The incentive model asks wh
 [^30]: *United States v. Flint*, 993 F.2d 885 (Table) (9th Cir. 1993) (unpublished memorandum disposition), available through [Justia](https://law.justia.com/cases/federal/appellate-courts/F2/993/885/310361/). The Justia copy labels the disposition as a Ninth Circuit memorandum and includes the Rule 36-3 nonpublication notice. Current Ninth Circuit Rule 36-3 treats unpublished dispositions and orders as nonprecedential and limits citation of pre-2007 unpublished dispositions in courts of the circuit, while preserving narrow exceptions including factual-purpose citation. This article uses *Flint* only as a nonprecedential factual illustration that a nod can carry evidentiary meaning when surrounding context supplies that meaning; it is not cited as authority for judicial misconduct, HRPC 8.3(b), Section 242, subornation, or any criminal element. ([archival copy — Justia case](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/Justia_US_v_Flint.html)) ([archival copy — Ninth Circuit Rule 36-3 PDF](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/Ninth_Circuit_FRAP_Rules_2025.pdf))
 
 [^31]: Frances J. Milliken, Elizabeth W. Morrison, and Patricia F. Hewlin, [An Exploratory Study of Employee Silence: Issues that Employees Don't Communicate Upward and Why](https://onlinelibrary.wiley.com/doi/10.1111/1467-6486.00387), *Journal of Management Studies* 40(6), 1453–1476 (2003). DOI: [10.1111/1467-6486.00387](https://doi.org/10.1111/1467-6486.00387). Interviews with 40 employees identify relational and reputational concerns; they do not supply a lawyer's actual-knowledge or reporting standard. ([archival copy — author manuscript](https://gtcode.com/sources/academic-foundations/Milliken_Employee_Silence_2003.pdf))
+
+## How to Cite
+
+Lono, E. (2026, June 8). The Reporting Duty. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/reporting-duty-hrpc-8-3b/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/reporting-duty-hrpc-8-3b)
+
+
 
 ---
 

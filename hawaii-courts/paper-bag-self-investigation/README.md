@@ -286,6 +286,12 @@ The July case changes the earlier comparison: the list now includes a prosecutio
 
 [^july-case]: [Indictment, State v. Solidum et al., 1CPC-26-0000936, filed July 24, 2026](https://www.hawaiifreepress.com/Portals/0/Article%20Attachments/Article%20Attachments%202026/INDICTMENT%20Luke%20Fuchigami%20Solidum%20Yamane%20Asuncion%20July%2024%202026.pdf) (court document hosted by Hawaiʻi Free Press), including Luke’s bribery and candidate-report charges and the campaign-contribution allegations. [Civil Beat’s July 24 report](https://www.civilbeat.org/2026/07/bribery-charges-sylvia-luke-ex-state-rep-and-others-indicted-in-corruption-case/) identifies the AG/SIPD investigation and explains that the indictment does not directly allege a $35,000 cash handover. The allegations remain unadjudicated.
 
+## How to Cite
+
+Lono, E. (2026, February 20). The Paper Bag and the Architecture of Self-Investigation. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/paper-bag-self-investigation/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/paper-bag-self-investigation)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

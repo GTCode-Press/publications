@@ -66,6 +66,14 @@ Other witness-coaching cases are merely illustrative, not necessary to the legal
 
 For Rule 8.3(b), this is material. A lawyer in the room cannot dismiss judicial signaling as legally trivial merely because it was nonverbal. The law is capable of recognizing nonverbal communication. Judge Loo made the signal. The independent factual inquiries are what Petricevic saw, what he understood, and what other witnesses perceived. What professional duty followed is a separate legal question.
 
+## Who approached whom? {#who-followed-whom}
+
+Mr. Petricevic, when you used my ride past Long Bridge against me, what evidence did you have that I was following your client? I was already on the path. He came from behind. I called 911.
+
+Did you review the July 24 email in which I demanded that he leave me alone? Did you know I had changed my route on police advice? Which petition, incident report or witness placed me behind your client in pursuit of him?
+
+Identify the call you relied on, if any. On September 21 I was walking on Waialua Beach Road. On the [ride you used against me](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) I was cycling on Haleʻiwa Road. Compare the [dispatch records](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only) with the argument you made and the response I tried to give. What did you tell the court about who caught up with whom?
+
 ## The Sealing Request Restricted Outside Review
 
 Petricevic requested sealing, and the court granted it. The resulting restriction limited outside access to the recorded proceedings. This section examines counsel’s request and its consequences for independent review; [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) holds the underlying courtroom account.
@@ -185,6 +193,12 @@ This article states the professional consequence if the knowledge, seriousness, 
 [^8]: Hawaii State Judiciary, [Commission on Judicial Conduct](https://www.courts.state.hi.us/courts/judicial_conduct/commission_on_judicial_conduct) and [Rules of the Supreme Court of the State of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm), Rule 8.2(b), concerning Commission jurisdiction over conduct reported no later than ninety days after a judge leaves office. The Commission investigates judicial misconduct and may recommend discipline; it is not a trial or appellate court. ([archival copy — Commission page](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_CJC_Commission_on_Judicial_Conduct.html)) ([archival copy — rules](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_RSCH_2025.html))
 
 [^9]: American Bar Association Standing Committee on Ethics and Professional Responsibility, [Formal Opinion 522, “Lawyer’s Obligation to Disclose Information About Grounds for a Judge’s Disqualification”](https://www.americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-522.pdf) (Apr. 8, 2026). ([archival copy](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/ABA_FormalOpinion_522.pdf))
+
+## How to Cite
+
+Lono, E. (2026, May 10). The Lawyer in the Room. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/lawyer-in-the-room-bosko-petricevic)
+
+
 
 ---
 

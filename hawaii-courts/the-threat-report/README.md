@@ -134,6 +134,12 @@ I am asking Stanley to account for how she handled my report, what advice she ga
 
 [^9]: Section 707-764(2) requires actual compulsion or inducement. In *State v. Pineda*, 70 Haw. 245, 251, 768 P.2d 239, 242 (1989), the victim’s agreement to withdraw a complaint after threats was sufficient, although he later changed his mind and continued with it. [Opinion, section II](https://www.casemine.com/judgement/us/59148af8add7b0493451a9d6). If the threat did not compel or induce the relevant conduct or abstention, completed extortion presents a different question; any attempt liability requires separate analysis.
 
+## How to Cite
+
+Lono, E. (2026, October 1). The Threat Report: A Death Threat During Defense Investigation — and Counsel’s Dismissive Response. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-threat-report/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-threat-report)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

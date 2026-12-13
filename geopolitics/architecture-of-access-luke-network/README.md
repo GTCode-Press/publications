@@ -26,6 +26,12 @@ Board minutes, agreements, grant conditions, donor explanations, conflict-screen
 
 If you have records relevant to this series, contact [tips@GTCode.com](mailto:tips@gtcode.com).
 
+## How to Cite
+
+Lono, E. (2026, March 1). The Architecture of Access. *GTCode.com Investigations*. https://gtcode.com/geopolitics/architecture-of-access-luke-network/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/architecture-of-access-luke-network)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

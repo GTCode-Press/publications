@@ -36,6 +36,8 @@ Source notes in the investigations refer to this rule and identify the facts and
 | Hartmann threat, Stanley’s response, and the departure concept she relayed | [The Threat Report](https://gtcode.com/hawaii-courts/the-threat-report/) |
 | Kwak’s testimony, the booth diagram, and Kanemoto’s mock-pistol closing | [The Hypothetical Gun](https://gtcode.com/hawaii-courts/the-hypothetical-gun/) |
 | Retained counsel, chambers, and plea pressure | [The Defense Table Went Quiet](https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/) |
+| Vehicle attacks, competing orders and the stalking accusation | [The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) |
+| HPD report numbers, service and dispositions | [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) |
 | December 2, 2022 signal, denial, and interrupted record statement | [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) |
 | Wider December 2022 hearing and later reporting | [Wilson Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) |
 
@@ -43,7 +45,7 @@ The Nod is the sole narrative account of the December 2, 2022 signal, denial, an
 
 Direct phrasing identifies the source as firsthand evidence; it does not convert firsthand testimony into independent corroboration or an adjudicated finding.
 
-**Updated:** October 8, 2026.
+**Updated:** December 13, 2026.
 
 ## Source Archive Policy
 

@@ -226,6 +226,12 @@ The trial ended without a conviction. I still want answers about what the state 
 
 [^14]: *State v. Maluia*, 107 Hawaiʻi 20, 25–26, 108 P.3d 974, 979–80 (2005), section III.A.2, [opinion](https://caselaw.findlaw.com/court/hi-supreme-court/1076725.html). The court distinguishes improper prosecutorial conduct, prejudice requiring reversal, and professional misconduct under the Hawaiʻi Rules of Professional Conduct. A finding of prosecutorial misconduct does not itself establish a violation of those rules.
 
+## How to Cite
+
+Lono, E. (2026, October 1). The Hypothetical Gun: The Closing-Argument Record. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-hypothetical-gun/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-hypothetical-gun)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

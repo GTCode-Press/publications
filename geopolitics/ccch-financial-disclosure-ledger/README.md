@@ -221,6 +221,12 @@ The Chinese Chamber of Commerce of Hawaii, its officers, and all individuals and
 
 [^16]: ProPublica Nonprofit Explorer API, organization summary for EIN 99‑0035507 (shows `pdf_url: null` for recent filings). External: https://projects.propublica.org/nonprofits/api/v2/organizations/990035507.json. ([archival copy](https://gtcode.com/sources/the-ledger/ProPublica_CCCH_990.json)) Retrieved 2026-03-04.
 
+## How to Cite
+
+Lono, E. (2026, March 4). The Ledger. *GTCode.com Investigations*. https://gtcode.com/geopolitics/ccch-financial-disclosure-ledger/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/ccch-financial-disclosure-ledger)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

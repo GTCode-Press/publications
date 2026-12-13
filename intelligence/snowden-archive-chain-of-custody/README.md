@@ -561,6 +561,12 @@ The public record leaves decisive questions open while making Moscow's role hard
 
 [^68]: Edward Snowden, "Whistleblower Edward Snowden on Trump, Obama & How He Ended Up in Russia to Avoid U.S. Extradition," Democracy Now!, September 30, 2019. His account of anticipated interception follows his description of government interference with travel. https://www.democracynow.org/2019/9/30/how_edward_snowden_avoided_extradition_to ([source extract](https://gtcode.com/sources/the-chain-of-custody/DemocracyNow_Snowden_Travel_20190930_excerpt.txt)).
 
+## How to Cite
+
+Lono, E. (2026, March 11). The Chain of Custody. *GTCode.com Investigations*. https://gtcode.com/intelligence/snowden-archive-chain-of-custody/ (Archived at https://github.com/GTCode-Press/publications/tree/main/intelligence/snowden-archive-chain-of-custody)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

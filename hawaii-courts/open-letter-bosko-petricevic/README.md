@@ -58,6 +58,16 @@ When they do, your role in the sequence can be evaluated through the same condit
 
 Read [my account of Petricevic’s conduct and sealing request](https://gtcode.com/record/#entry-15).
 
+## Who followed whom? {#who-followed-whom}
+
+You used [my ride on Haleʻiwa Road](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to portray me as stalking your client. I was riding toward the park. He came up behind me, slowed beside me and growled. I called 911. I didn’t get to answer you in court. Answer me here.
+
+1. Which encounter did you put before Loo? Give the road, direction of travel and your source.
+2. Where did I turn, wait for your client or follow him? Who saw me do it?
+3. Did you listen to [my emergency call](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only) or read the dispatch entry?
+4. Had you read my July 24 demand that he leave me alone, the competing petitions and the service returns?
+5. What evidence did you have about his approaches after he filed against me? What did you tell the judge about them?
+
 ## Scope Boundaries
 
 A reporting-duty finding requires evidence of qualifying judicial misconduct, your actual knowledge, a duty consistent with Rules 8.3(c) and 1.6, and failure to make the required report. The public record contains no adjudicated finding of a violation.
@@ -77,6 +87,12 @@ Mr. Petricevic and anyone with relevant records may respond through the site’s
 [^rcjc]: Hawaii State Judiciary, [Hawaiʻi Revised Code of Judicial Conduct](https://www.courts.state.hi.us/wp-content/uploads/2025/07/rcjc_ada.htm), Rules 1.2, 2.2, and 2.6. The operative duties cited here were already present in the [December 17, 2008 order and attached Code](https://www.courts.state.hi.us/docs/court_rules/pdf/2008/2008_rcjcam2_ada.pdf), effective January 1, 2009, and remain materially unchanged from those applicable on December 2, 2022. The current rule-specific histories place the amendments to Rules 2.2 and 2.6 before that event; the [2022 amendment index](https://www.courts.state.hi.us/hawaii-court-rules-orders-of-amendment-2022) lists no RCJC amendments. ([archival copy](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_RCJC_2025.html)) ([archival copy — 2022 amendment index](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_Court_Rules_Orders_of_Amendment_2022.html))
 
 [^rsch82]: Hawaii State Judiciary, [Rules of the Supreme Court of the State of Hawaiʻi](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm), Rule 8.2(b), concerning Commission jurisdiction over conduct reported no later than ninety days after a judge leaves office. ([archival copy](https://gtcode.com/sources/silent-conspiracy-rule-83-mens-rea/Hawaii_RSCH_2025.html))
+
+## How to Cite
+
+Lono, E. (2026, May 6). An Open Letter to Bosko Petricevic, Esq.. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/open-letter-bosko-petricevic)
+
+
 
 ---
 

@@ -142,6 +142,8 @@ The Nod holds the [courtroom account](https://gtcode.com/hawaii-courts/the-nod-v
 
 | File | Published | Summary |
 | --- | --- | --- |
+| [The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) | Dec 13, 2026 | The conduct I sought protection from |
+| [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/) | Dec 13, 2026 | HPD entries, verification cards and service records |
 | [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/) | Feb 12, 2026 | Firsthand report of judicial signaling from the bench |
 | [The Zero Commission](https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/) | Feb 15, 2026 | Public-record review of judicial-discipline appointment, confidentiality, and complaint outcomes |
 | [The Closed Loop](https://gtcode.com/hawaii-courts/closed-loop-oversight-failure/) | Feb 15, 2026 | Series overview of oversight design and self-review limits |
@@ -162,6 +164,12 @@ Public Integrity acknowledged receipt of the complaint. As of October 7, 2026, I
 ---
 
 *— Ekewaka Lono, 23 February 2026*
+
+## How to Cite
+
+Lono, E. (2026, February 23). The Two Questions: How One Interview Could Test the Wilson Loo Case. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/two-questions-wilson-loo/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/two-questions-wilson-loo)
+
+
 
 ---
 

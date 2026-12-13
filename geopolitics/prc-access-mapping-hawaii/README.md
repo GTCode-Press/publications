@@ -354,6 +354,12 @@ The relevant custodians are ordinary: Punahou, Pacific Forum, APCSS Foundation, 
 
 [^78]: Pacific Forum, "Eleventh China-US Dialogue on Strategic Nuclear Dynamics" (event page describing the Track 1.5 format and participation structure). https://pacforum.org/event/eleventh-china-us-dialogue-on-strategic-nuclear-dynamics/
 
+## How to Cite
+
+Lono, E. (2026, March 1). The Bridges. *GTCode.com Investigations*. https://gtcode.com/geopolitics/prc-access-mapping-hawaii/ (Archived at https://github.com/GTCode-Press/publications/tree/main/geopolitics/prc-access-mapping-hawaii)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

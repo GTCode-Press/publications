@@ -153,6 +153,12 @@ The Commission also received 70 advisory opinion requests in FY 2018–2019 and 
 
 [^3]: Hawaiʻi Commission on Judicial Conduct, [33rd Annual Report, 2022–2023](https://www.courts.state.hi.us/wp-content/uploads/2025/07/AR-22-23.pdf#page=2), PDF p. 2, "Complaints & Related Inquiries," covering July 1, 2022 through June 30, 2023. ([archival copy](https://gtcode.com/sources/commission-reporting/COJC_Annual_Report_2022_2023.pdf#page=2))
 
+## How to Cite
+
+Lono, E. (2026, February 15). The Zero Commission. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/zero-commission-judicial-conduct)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

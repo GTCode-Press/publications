@@ -306,6 +306,12 @@ The framework should not be applied where ordinary records show substantive revi
 
 [^18]: Brian Martin and Will Rifkin, [The Dynamics of Employee Dissent: Whistleblowers and Organizational Jiu-Jitsu](https://www.bmartin.cc/pubs/04por.html), *Public Organization Review* 4(3), 221–238 (2004). DOI: [10.1023/B:PORJ.0000036869.45076.39](https://doi.org/10.1023/B:PORJ.0000036869.45076.39). The employee-dissent model distinguishes underlying wrongdoing from responses to reporting it; the case-specific comparison requires separate records of each response. ([archival copy — published article](https://gtcode.com/sources/academic-foundations/Martin_Rifkin_Dissent_2004.pdf))
 
+## How to Cite
+
+Lono, E. (2026, February 24). Mechanisms of Review Failure. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/mechanisms-of-review-failure)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

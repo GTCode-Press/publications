@@ -78,6 +78,12 @@ Confirmation of an investigation, transfer, or merits decision would change the 
 
 [^capacity]: Reuters, [How Trump defanged the Justice Department’s political corruption watchdogs](https://www.reuters.com/investigations/how-trump-defanged-justice-departments-political-corruption-watchdogs-2025-06-09/), June 9, 2025 ([archival copy](https://gtcode.com/sources/the-federal-layer/Reuters_DOJ_PublicIntegrity_2025.html)). An [August 28, 2025 congressional oversight letter](https://docs.house.gov/meetings/JU/JU00/20250917/118612/HHRG-119-JU00-20250917-SD001.pdf) also cited reports of those reductions and sought an explanation from DOJ and FBI. Neither source addresses this referral.
 
+## How to Cite
+
+Lono, E. (2026, February 28). Federal Triage: The Wilson Loo Referral. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/federal-triage-governance-proximity/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/federal-triage-governance-proximity)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

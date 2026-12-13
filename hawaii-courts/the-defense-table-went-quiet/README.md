@@ -446,6 +446,12 @@ Any participant with records that materially alter the chronology may respond th
 
 [^24]: American Bar Association, [Defense Function Standards](https://www.americanbar.org/groups/criminal_justice/resources/standards/defense-function/), Standards 4-6.2 and 4-8.3 address negotiated dispositions and sentencing responsibilities. These aspirational standards do not themselves establish a professional violation.
 
+## How to Cite
+
+Lono, E. (2026, October 3). The Defense Table Went Quiet. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-defense-table-went-quiet)
+
+
+
 ---
 
 © 2026 Ekewaka Lono. All rights reserved. Linking is permitted. Republishing or redistributing our original content requires prior written permission. Attribution alone does not grant permission.

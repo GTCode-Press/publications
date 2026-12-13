@@ -33,7 +33,7 @@ Read [my full account of Loo’s signal, interruption, and sealing](https://gtco
 
 ## The Separate Hearing Issue
 
-Loo also cut off my explanation of the stalking, assault, and vehicle attacks; the [overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) sets out that account and the court's duty to receive relevant evidence.
+Loo also cut off my explanation of [the stalking, assault and vehicle attacks](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/); the [overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) sets out that account and the court's duty to receive relevant evidence.
 
 ## Competing Factual Accounts and Limits {#ordinary-defenses-and-limits}
 
@@ -54,6 +54,12 @@ The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signalin
 ---
 
 *— Ekewaka Lono, 12 February 2026*
+
+## How to Cite
+
+Lono, E. (2026, February 12). The Nod: A Firsthand Courtroom Account. *GTCode.com Investigations*. https://gtcode.com/hawaii-courts/the-nod-visual-allegation/ (Archived at https://github.com/GTCode-Press/publications/tree/main/hawaii-courts/the-nod-visual-allegation)
+
+
 
 ---
 
