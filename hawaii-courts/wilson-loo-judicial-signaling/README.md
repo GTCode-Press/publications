@@ -36,7 +36,7 @@ I disclosed details of the prior federal incidents.
 
 **Physical Violence:** The defendant kicked me at a Starbucks during his yearlong course of stalking and violence.
 
-**Repeated Vehicle Threats and an Attempt to Run Me Down:** He repeatedly used his vehicle to threaten me. On September 12, 2022, on PaaLaa Road, he accelerated from behind, crossed the double yellow toward me, narrowly missed me, and raced off. I reported that attempt to run me down to HPD under report **22-353421**.
+**Repeated Vehicle Threats and an Attempt to Run Me Down:** He repeatedly used his vehicle to threaten me. On September 12, 2022, on [PaaLaa Road](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#paalaa-road), he accelerated, crossed the double yellow line toward me and missed me by about a foot. I identified him to HPD. The entry I saw, **22-353421**, was marked “MISC PUB.” It left out his name and the attack.
 
 **Police Reports Filed:** I filed multiple reports with HPD. No arrests were made. HPD investigated the Starbucks assault and referred it to prosecutors, but none of my reports resulted in a prosecution of the defendant. Intake, investigation, and disposition records are needed to establish what happened to each report.
 
@@ -68,9 +68,11 @@ Loo had served on Hawaiʻi’s Commission on Judicial Conduct. His prior Commiss
 
 ## The Case Loo Cut Off
 
-He stalked me for about a year, physically assaulted me, and repeatedly threatened me with his vehicle. On PaaLaa Road, he tried to run me down. I came to court with a stack of documents and tried to explain what he had done. I was nervous and struggled to summarize it. Loo cut me off and said, in substance, that I could go on all day. He never asked for the short version. All he had to do was ask. Loo denied my request for an injunction.
+I came to court to explain a year of stalking, the kick at Starbucks and the vehicle attacks culminating in his attempt to run me down on PaaLaa Road. I was nervous and struggled to summarize it. Loo cut me off and told me, in substance, that I could go on all day.
 
-Loo cut short my presentation of material evidence central to the case, yet permitted the opposing party to repeat a false claim as established fact during final remarks, after testimony had ended. The issue was the court's unequal treatment of what each party could present and challenge. The sealed audio can establish how that sequence unfolded.
+Petricevic used [the ride on which his client overtook me](https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#who-followed-whom) to portray me as stalking him. I never got to answer that accusation.
+
+After testimony ended, Loo let the opposing party repeat a false claim during final remarks and stopped me from responding. Play the complete exchange from the end of testimony through the ruling. Loo denied my petition and granted the other man’s.
 
 ### The Court Had to Hear the Evidence
 
@@ -83,7 +85,7 @@ I came with a stack of documents. My [three-page hearing statement and handwritt
 | What I was trying to establish | Evidence to compare with the hearing |
 | --- | --- |
 | I gave up collecting the $200 and told him to leave me alone. | My payment requests, email after the kick and later demands to stop. Which did Loo read? |
-| He drove at me at Malama in December 2021 and accused me of stalking him. | My written statement and the first 911 call. When did that accusation first appear in his account? |
+| He drove at me at [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) in December 2021 and accused me of stalking him. | My written statement and the first 911 call. Compare my position in the lot with the path of his truck. |
 | He kicked me at Starbucks in January 2022. | The original November date, HPD referral and his words at the hearing. I found the photograph correcting the date in 2026. It was unavailable to me at the hearing. |
 | He drove off the road toward me at Breakers on June 9 and cut across my bicycle on July 24. | Both calls, the incident inventory and the July 24 email warning him I would tell the community. |
 | On September 12 he crossed the double yellow toward me and nearly ran me down. | The 911 call, my statement, entry 22-353421 and the card transcribed as 22-353654. What did HPD release in time for court? |
@@ -91,7 +93,7 @@ I came with a stack of documents. My [three-page hearing statement and handwritt
 | I changed routes on HPD advice and reported further encounters. | September 21–22 calls, the 22-367717 reference and the September 28 dispatch account. Which incidents did I get to finish describing? |
 | He overtook my bicycle on Haleʻiwa Road. His lawyer portrayed me as stalking him. | The separate post-service call, counsel’s exact argument, my opportunity to respond and Loo’s findings on each petition. |
 
-Judge Loo, you could have asked me to start with the most dangerous incident. You could have asked me for the July email. You could have asked which of us was ahead on the bicycle path. **Which of those questions did you answer before you denied me protection?**
+Judge Loo, **what act of mine did you find constituted harassment?** Identify it in your findings and point to the testimony or exhibit you relied on. Then identify where on the recording you let me answer Petricevic’s account of that ride.
 
 ### Nervousness Was No Reason to Cut Off the Case
 
@@ -109,7 +111,7 @@ The Judiciary's *Principles of Professionalism for Hawaiʻi Judges* are equally 
 
 Charles Gardner Geyh distinguishes three dimensions of judicial impartiality: procedural fairness to the parties, ethical standards governing the judge's conduct, and a political dimension concerning public confidence in the judiciary. A process adequate in one dimension may fail in another.[^11] The hearing record must therefore be examined for the fairness of Loo's conduct independently of the Commission's later disposition.
 
-The complete audio and court file should be reviewed together: my petition and declarations, the documents offered and received, the testimony Loo interrupted, any attempt to finish, and his findings. That review must account for the stalking, assault, and vehicle attacks for which I sought protection. The spoken record can establish the interruption and how Loo handled my presentation, independently of the visual signal.
+The audio can establish where Loo stopped me and what he allowed the other side to say. Those interruptions can be heard even though the recording cannot show his head movement.
 
 ## The Accountability Loophole: Judicial Review Foreclosed
 
@@ -197,7 +199,7 @@ Other articles in this series examine reversed officer discipline, criticism of 
 
 Before the December 2, 2022 hearing, an HPD desk sergeant came out and I explained my report. He said, in substance, that according to my report there was something there. I understood him to mean criminal conduct. Then he suggested there might be other information. When I asked what kind, he offered the example of someone having seen something differently. He identified no actual witness, report, or conflicting observation. I do not recall the precise date.
 
-I identified him to HPD when I reported the attack. I described how he accelerated from behind, crossed the double yellow toward me, narrowly missed me, and raced off. A hypothetical witness is no answer to the vehicle attack I reported. If HPD had contrary evidence, it needs to identify what that evidence was and how it investigated the attack.
+I identified him to HPD when I reported the attack. I described how he accelerated, crossed the double yellow toward me, narrowly missed me, and raced off. A hypothetical witness is no answer to the vehicle attack I reported. If HPD had contrary evidence, it needs to identify what that evidence was and how it investigated the attack.
 
 A witness disputing my account should be able to say where they were and what they saw: his path, speed, distance from me, and the near miss. Someone who did not see the incident cannot establish that it did not happen simply by saying they saw nothing.
 
@@ -222,7 +224,6 @@ I had gone to HPD because this man tried to run me down. The detective turned th
 The source of the detective’s claim is unknown. Records could establish whether it came from the work dispute, a misunderstanding, my [earlier tax-office case](https://gtcode.com/hawaii-courts/the-hypothetical-gun/), or another source. That earlier case ended in a hung jury, no retrial, and expungement; its existence does not establish that the detective accessed or used it.
 
 HRS § 831-3.2(b) requires a person with an expungement certificate to be treated as not having been arrested, subject to the statute's exceptions. Subsection (d)(3) permits disclosure to law enforcement acting within its duties, and subsection (i) preserves chapter 846 information. The law can leave earlier information accessible to police.[^10] Access to an old accusation is not proof of guilt, and that accusation supplies no evidence that I received the $200.
-
 
 The old tax-office accusation does not establish that I received $200 in this work dispute. I was never paid. If HPD relied on the old case to question my credibility, it needs to identify the facts it relied on, account for the hung jury and absence of a conviction, and explain how that history affected its response to my report.
 
@@ -279,17 +280,15 @@ vulnerabilities in Hawaii's judicial oversight system:
 
 Loo stopped my attempts to present evidence and preserve his signal. Several of my reports were dismissed or received no investigation; none produced a communicated merits resolution of the overall conduct I was reporting. HPD did investigate the Starbucks assault and refer it to prosecutors, as the [reporting chronology](https://gtcode.com/disclosures/prior-law-enforcement-contact/#additional-reported-events) records. The Commission later declined review on jurisdictional grounds. Those responses left my complaints unresolved. Intake files, review records, and written decisions could establish why each occurred.
 
-The report is testable. Review requires these steps: obtain the sealed audio; inspect the court file and text exhibit; reconstruct line of sight; ask the witness about the visual signal and the LSD question under appropriate authority; ask courtroom personnel what they observed; and produce written reasons for any declination. Those steps would allow investigators to compare the accounts with the records.
-
 ## Limits of the Public Record
 
-The public records cited here can test the surrounding sequence, but they do not independently establish or refute the visual signal. An authority with jurisdiction could compare other eyewitness accounts with the complete sealed record. What other participants knew, their motives, coordination, and legal consequences remain separate questions. The platform experiences also require evidence of a case-specific cause, and network overlap alone does not establish criminal conduct.
+I saw Loo move his head. Ask each person in the room where they sat, where they looked and what they saw. Compare those accounts with the courtroom layout. I want the same questions put to me.
 
-## What Would Falsify This
+## What the hearing record can settle {#what-would-falsify-this}
 
-Material weakening or falsification of the core report would require sealed-record review showing a materially different audio sequence; court-file review showing absence of the described exhibit or a materially different exhibit; production of a full record showing an uninterrupted attempted record statement; or contrary courtroom testimony contradicting the visual signal while remaining consistent with timing, layout, line of sight, sealed audio, and the documentary record. The weight of testimony, including a denial by an involved participant, depends on specificity, opportunity to observe and line of sight, consistency with the audio and court file, and independent support.
+Play the complete audio from my question through the witness’s answer and my attempt to say “Let the record show that the judge just—”. Listen for where Loo interrupted and whether I ever got to finish. Compare the text-message exhibit in the file with the clerk’s register, the exhibits received and the court’s findings.
 
-Separate institutional claims could be tested against Commission records showing substantive primary-record review, documented recusal and safeguard records, HPD intake and CAD records, written declination memos, or agency correspondence showing investigation and a decision on the evidence.
+For each complaint, identify the reviewer, the records they examined and the reason they gave for closing it. The Commission’s review file, HPD’s dispatch and intake records and the written decisions can answer those questions.
 
 ### Correction Policy
 

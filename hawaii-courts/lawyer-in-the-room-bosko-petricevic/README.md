@@ -68,17 +68,13 @@ For Rule 8.3(b), this is material. A lawyer in the room cannot dismiss judicial 
 
 ## Who approached whom? {#who-followed-whom}
 
-Mr. Petricevic, when you used my ride past Long Bridge against me, what evidence did you have that I was following your client? I was already on the path. He came from behind. I called 911.
+At [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) Petricevic’s client drove into the lot where I was walking and yelled “stop stalking me.” Months later Petricevic used [my ride past Long Bridge](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to make the same accusation in court. I was pedaling toward Kaiaka. His client caught up with me in a vehicle.
 
-Did you review the July 24 email in which I demanded that he leave me alone? Did you know I had changed my route on police advice? Which petition, incident report or witness placed me behind your client in pursuit of him?
-
-Identify the call you relied on, if any. On September 21 I was walking on Waialua Beach Road. On the [ride you used against me](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) I was cycling on Haleʻiwa Road. Compare the [dispatch records](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only) with the argument you made and the response I tried to give. What did you tell the court about who caught up with whom?
+The direction of travel matters. On September 21 I was walking on Waialua Beach Road and his client passed going the other way. The [911 call about the ride](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only) came after I confirmed service. Play that call alongside Petricevic’s argument. Then play the remainder of the hearing and identify where Loo permitted me to answer that accusation. [I’ve asked him what evidence he relied on.](https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom) Identify the road, our directions of travel and the act counsel called stalking.
 
 ## The Sealing Request Restricted Outside Review
 
-Petricevic requested sealing, and the court granted it. The resulting restriction limited outside access to the recorded proceedings. This section examines counsel’s request and its consequences for independent review; [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) holds the underlying courtroom account.
-
-Before the hearing, Petricevic urged a cross-injunction resolution that would have avoided live testimony. I declined. At the hearing, he cited the final Haleʻiwa Road encounter to portray me as stalking his client. I was cycling on the ocean-side public path when his client approached from behind in a vehicle, slowed beside me, and growled. I called 911. I did not get an opportunity to answer counsel’s portrayal at the hearing. The 911 and dispatch records can test the timing of my call. The hearing audio and file can test what counsel said and whether I was allowed to respond. The [complete account](https://gtcode.com/record/#account-14) separates that encounter from counsel’s later request to seal the record.
+Before the hearing, Petricevic urged me to accept cross-injunctions. I refused. I wanted to testify. Later, [Petricevic asked for sealing](https://gtcode.com/record/#account-14) and Loo granted it. That order restricted outside access to the recording of counsel’s argument and [Loo’s interruption](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence).
 
 The request and the court’s ruling raise separate questions: what did Petricevic ask to seal, and why? What did the judge authorize, and what authority and findings supported it? Was narrower protection considered for the question, answer, attempted statement for the record, and interruption? The written or recorded request, docket entries, order, and any findings could supply those answers.
 

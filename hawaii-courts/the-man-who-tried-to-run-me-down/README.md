@@ -4,23 +4,23 @@
 
 On September 12, 2022, a man I knew tried to run me down on PaaLaa Road.
 
-I was walking east on the left shoulder. I heard the engine redlining. He accelerated from behind, crossed the double yellow line toward me and missed me by about a foot. He got back in his lane and raced away.
+I was walking east on the left shoulder. I heard the engine redlining. He accelerated, crossed the double yellow line toward me and missed me by about a foot. He got back in his lane and raced away.
 
 I knew that car. I had ridden in it. I had driven it.
 
 I called 911. I identified him to the Honolulu Police Department. The entry I saw, **22-353421**, was marked **“MISC PUB.”** His name was missing. So was the entire account of the attack.
 
-By the time I stood in front of Judge Wilson M.N. Loo in December, I had to answer an accusation that *I* was stalking *him*.
+<span id="approach"></span>
 
-I want the people who put that accusation before the court to explain one thing. **How do you follow a man who comes up behind you?**
+I remember him coming from behind. In my earlier statement I wrote that he drove “in my direction from the east.” I want the recording of my 911 call at about 9:50 that morning. Listen to how I described his approach minutes after it happened.[^statement]
+
+A year after he first accused me of stalking him, I was defending myself against that accusation in Judge Wilson M.N. Loo’s courtroom.
 
 ## The $200 I never collected
 
 In September 2021 I spent about a week working for this man and socializing with him. I leveled his 40-foot containers. I ended the relationship. He owed me about $200.
 
 In November I tried to collect by text and email. He never paid me.
-
-That money came up again after he tried to run me down. An HPD detective questioned me about taxes on it. Somebody owes me an explanation for how an unpaid debt became income in a police detective’s account of my affairs. I want him to read the email in which I gave up trying to collect it. Then I want him to tell me where he got his information. [My account of the call](https://gtcode.com/record/#entry-18) gives the questions I have for him.
 
 ## “Stop stalking me” at Malama {#malama}
 
@@ -32,7 +32,7 @@ About an hour later we were both on foot. As he left Malama he said it again. I 
 
 I called 911. I was afraid of retaliation and I didn’t have the resources to fight him. I told the dispatcher I was afraid to report him. I didn’t file a report that day.[^statement]
 
-I want that first accusation dated. It came months before I posted a word about the PaaLaa Road attack. I was already in the parking lot. He turned off the highway and drove into it. Which one of us went out of his way to approach the other?
+He was already calling me a stalker months before I warned my neighbors about PaaLaa Road.
 
 ## He kicked me while I was sitting down {#starbucks}
 
@@ -40,7 +40,9 @@ In January 2022 I was sitting at an outside table at Starbucks in Haleʻiwa. He 
 
 Later that day I emailed him. I wrote off the $200. I told him I would stop trying to collect it and would have nothing further to do with him in person. Getting kicked again wasn’t worth $200.
 
-I thought that settled it. My subsequent emails told him to leave me alone and to contact HPD.
+After that email I never went looking for him or tried to intercept him. I wrote to him to tell him to leave me alone and to contact HPD.[^statement]
+
+[An HPD detective](https://gtcode.com/record/#entry-18) later questioned me about taxes on the money. [Who told him I got paid?](https://gtcode.com/hawaii-courts/the-report-numbers/#detective)
 
 **I got the date wrong in my first report. I never took back the kick.** My earlier account put it in November 2021. The July email described it as the fall of 2021. A photograph taken at the time, which I found in 2026, established January 2022. That puts the kick after the Malama encounter.
 
@@ -82,7 +84,7 @@ I was on foot again, near the Haleʻiwa Road end of PaaLaa Road. This time he wa
 
 The 911 dispatcher offered an ambulance. I declined. I was in shock for days. Weeks later I was still writing about the fear and pain.
 
-My earlier written statement says he drove “in my direction from the east.” I remember him coming from behind. Put the original 911 recording alongside those words. Listen to how I described his approach minutes after it happened, where I was walking and where he went after he crossed the line.[^statement]
+That was the fourth time he had driven at me or cut across my path. He had kicked me. I had already put my demand that he stop in writing.
 
 Officer Shatoo responded. He took no formal statement from me. I gave HPD the driver’s identity. **Where did HPD put it?**
 
@@ -92,35 +94,37 @@ My written account identifies **22-353421**. The September 12 verification card 
 
 I warned my neighbors. I wanted people to know what he had done and I wanted help getting HPD in touch with him.
 
-The next morning, as I recall it, the officer told me he was still trying to locate him and had no phone number for him on file. All I had for direct contact was an email address he hadn’t answered. I asked anyone with contact information to give it directly to HPD and refer to **22-353654**. I asked people who knew him to tell him to call the police.
+The next morning, as I recall it, the officer told me he was still trying to locate him and had no phone number for him on file. All I had for direct contact was an email address he hadn’t answered. I asked anyone with contact information to give it directly to HPD and refer to **22-353654**. I asked people who knew him to tell him to call the police. I told the community I wanted to pursue charges and get a restraining order.
 
 In North Shore Hub, a woman I knew as a friend of his family called my account “hearsay,” or words to that effect. I told her I was describing what I had seen and experienced myself. She answered, in substance, “You wouldn’t want no hearsay, would you?”
 
 I took that as an insinuation that somebody might spread damaging allegations about me. I had screenshots of that exchange. I lost them when my phone was taken by the ocean.
 
-I have a question for her. I was on the shoulder. I saw him cross the line. I heard the engine. **Which part did you think I had to hear from somebody else?**
+I was on the shoulder. I saw him cross the line. I heard the engine. **Which part did you think I had to hear from somebody else?**
 
 In a separate group, North Shore Crime Watch, my posts were removed or flagged. On September 14 I wrote about the removal. The group’s moderation history should identify who acted, which posts they acted on and what reason they gave. The Hub conversation is [the exchange I remember](https://gtcode.com/record/#entry-11). The Crime Watch moderation record concerns a different group.
 
 ## He went to court against me {#competing-orders}
 
-After my public warning he filed for a temporary restraining order against me. Someone else told me about his filing. I petitioned for protection myself. I understood his filing as a response to my posts. Put the timestamps on the posts alongside the filing stamps on both petitions and read what he asked the court to stop me from doing.
+After my public warning he filed for a temporary restraining order against me. Someone else told me about his filing. I petitioned for protection myself. I understood his filing as a response to my posts. Compare the dates of my warning and both filings. Read his petition alongside my emails and the dates of my 911 calls. What conduct did he ask the court to stop, and what evidence did he offer?
 
-The September 15 order, as transcribed in my records, bears Judge William M. Domingo’s signature. It records preliminary findings of probable cause concerning harassment and the danger of further harassment. It directed him to stay out of contact with me. The accompanying notice set a hearing for September 30 at 8:30 a.m. at 1111 Alakea Street.[^order]
+On September 15, Judge William M. Domingo signed a temporary order directing him to stay out of contact with me. My summary of the order records a preliminary finding of probable cause to believe harassment had occurred and further harassment might be imminent. It specified a term of 15 days from signing and filing unless the court extended or ended the order.[^order]
+
+The notice set September 30 at 8:30 a.m. at 1111 Alakea Street for a hearing. It said I could present evidence and call witnesses. I prepared a written account for court.
 
 On September 16 I took my paperwork to Wahiawā Police Station for service. The intake number was **22-359628**. His order against me was served on me. Getting a straight answer about service of mine proved considerably harder.
 
 ### September 19 outside Nalu
 
-At about 12:40 p.m. I saw him outside Nalu in Haleʻiwa. He appeared to be waiting for takeout. I started recording him. He said, “that’s not necessary,” then “stop harassing me, sir.” I understood he had yet to be served. I went inside, collected the electronics I had been charging and left.
+My electronics were charging inside Nalu in Haleʻiwa. At about 12:40 p.m. I saw him outside, apparently waiting for takeout. I started recording. He said, “that’s not necessary,” then “stop harassing me, sir.”
 
-I started the recording. I want the whole recording considered, including where each of us was and what I did next.
+I understood he hadn’t been served. I was afraid. I picked up my things and left. Play the whole recording, including where we were and what I did next.
 
 ### September 20 outside Breakers {#parents}
 
 At about eight that morning at North Shore Marketplace, Officer Shatoo told me the man had been served.
 
-At about four that afternoon I was walking outside the old Breakers. He pulled up and screamed through the passenger window, **“HOW’S YOUR PARENTS?”**
+At about four that afternoon I was walking outside the old Breakers. He pulled up and screamed through the passenger window. In my written account I put his words down as **“How’s your parents???”**[^statement]
 
 Both my parents were dead. I had told him that the year before. I had also told him I had no family in Hawaiʻi.
 
@@ -132,7 +136,7 @@ I remember Officer Brandt acknowledging service and telling me the man could sti
 
 At 7:18 a.m. I was walking east on the bicycle path. He drove west in the Fiat and yelled through the open driver’s window. I couldn’t make out the words. I called 911 and added the incident to the previous report.
 
-That day I was still asking people to direct him to HPD for service. I gave them the number for my order, **22-359628**. I was out asking the community for help reaching a man who kept finding me on the road.
+I wrote that just after I finished talking with the officers, another attempt to serve him failed. That day I was still asking people to direct him to HPD for service. I gave them the number for my order, **22-359628**. I was out asking the community for help reaching a man who kept finding me on the road.
 
 ### September 22 by the beach park
 
@@ -154,17 +158,17 @@ I eventually called HPD again and confirmed service. I remember the next day’s
 
 He came up behind me in his vehicle, slowed down beside me and growled.
 
-I called 911. Police wanted to know what words he had spoken. There were no intelligible words. I wanted them to deal with the fact that he was right alongside me again.
+I called 911. Police wanted to know what words he had spoken. There were no intelligible words. He was right alongside me again. **I wasn’t following him.**
 
-This is the last approach I reported in that sequence. I can identify the trip without supplying a calendar date I don’t have. On September 21 I was **walking** on Waialua Beach Road and he was going the other way. On this trip I was **cycling** on Haleʻiwa Road and he overtook me.
+I don’t remember the exact date of that last approach. On September 21 I was **walking** on Waialua Beach Road and he was going the other way. On this trip I was **cycling** on Haleʻiwa Road and he overtook me.
 
-Bosko Petricevic used that ride to portray me as stalking his client. Mr. Petricevic, show me where I turned to follow him. Where did I change speed to catch him? At what point did the man in front, pedaling toward the park, start pursuing the man who drove up behind him?
+He hired Bosko Petricevic. At [Malama](#malama), his client had driven toward me and accused me of stalking him. In court, Petricevic made the same accusation over a bicycle ride during which his client drove up behind me.
 
-I was there. I called the police. I wanted to answer you in court. I never got the chance. [My questions to counsel are here.](https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom)
+I never got to answer Petricevic in court. [So I’m asking him here.](https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom) **How did I follow a man who drove up behind me?**
 
 ## The stack of papers I brought to court {#court-papers}
 
-I had written out the incidents. I had a three-page statement headed *Police Report for TRO Hearing* and a handwritten inventory. The typed account numbers a conversation about service separately. The handwritten list counts the physical encounters. One version repeats an incident number. Match the events by place, time, conduct and call.
+My shorter police statement runs through September 22. My three-page statement headed *Police Report for TRO Hearing* includes September 28. It counts a conversation about service separately and repeats an incident number. My handwritten inventory counts the physical encounters. Match them by time, place and call. Which version reached the court?
 
 The heading on the statement gives September 29 and 1111 Bishop Street. The court notice gives September 30 and 1111 Alakea Street. Pull the minutes for both petitions. Which matters were called, which were continued and what happened to each temporary order between September and December?
 
@@ -176,15 +180,15 @@ He could have asked me for the short version. Here it is.
 
 **He kicked me. He drove at me. I told him in writing to stop. He tried to run me down. I went to the police. I asked the court to keep him away from me.**
 
-I submitted emails. The opposing witness submitted the text-message exhibit containing the message I wrote, “I took the acid.” [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives my account of what happened when I questioned him under oath. My [account of the wider hearing](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) identifies the evidence Loo stopped me from explaining.
+I submitted emails. The opposing witness submitted the text-message exhibit containing a message I wrote. I asked him under oath whether he had furnished me LSD at Stonefish Grill. I witnessed the transfer. He denied it. When I tried to describe [what I had just seen Judge Loo do](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence), Loo cut me off.
 
-I want the clerk’s exhibit list compared with the papers I prepared and the complete hearing audio. What did I get to offer? What did Loo receive? What did he cut off? What did he let the other side say after testimony ended, and when did he let me answer it?
+After testimony ended, Loo let the other man speak during final remarks and stopped me from answering. [Compare the full hearing audio with the clerk’s exhibit list.](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off)
 
-Loo denied my request. The man I had asked for protection from got his injunction against me. Petricevic asked for sealing. Loo granted it.
+Loo denied my petition and granted his. Petricevic asked Loo to seal the record. Loo agreed.
 
 ## When the encounters started again {#renewed-contact}
 
-The repeated approaches stopped after the injunction. In 2024 I reported renewed harassment.
+After the injunction he stopped approaching me the way he had in 2022. In 2024 I reported renewed harassment.
 
 On February 22 at about 9:25 a.m., I passed him on my bicycle as he walked east on Waialua Beach Road. He yelled “ASSHOLE!” I described that encounter in my May 26 supplement.
 
@@ -192,11 +196,17 @@ On May 14 I reported an encounter at the Haleʻiwa post office at about 9:50 a.m
 
 The new HPD number was [24-173698](https://gtcode.com/hawaii-courts/the-report-numbers/#may-14-2024). On May 26 I asked HPD to investigate the false testimony I had reported and the conduct that brought me to court. I wanted the injunction off my record.
 
-I wrote off the $200 years ago. I’m still waiting for an answer about the man who tried to run me down.
+I was trying to get out of homelessness. In that supplement I explained what the injunction and the accusations had done to my reputation and how much harder they made it to get back on my feet.
+
+I went to court to keep him away from me. He got an injunction against me.
+
+**Judge Loo, what act of mine did you rely on? Where in the recording did you let me answer what Petricevic said about that ride?**
 
 ## Sources and corrections
 
-I put the date I originally gave for the kick and the date I found in the photograph [side by side](https://gtcode.com/record/#entry-23). For the September 12 numbers, start with [the entry I saw and the card transcription](https://gtcode.com/hawaii-courts/the-report-numbers/#september-12-paalaa).
+I put the date I originally gave for the kick and the date I found in the photograph [side by side](https://gtcode.com/record/#entry-23). My earlier statement put the email writing off the $200 two months after I ended the relationship and counted the kick among the incidents after I gave up the money. I remember writing off the debt after he kicked me. Compare the sent timestamp with the original photograph and its metadata.
+
+For the September 12 numbers, start with [the entry I saw and the card transcription](https://gtcode.com/hawaii-courts/the-report-numbers/#september-12-paalaa).
 
 [^statement]: My written account for HPD, incidents 1–8, covers the work, kick, vehicle approaches, service dispute and change of route through September 22. The longer hearing statement includes September 28. The corrected date and the history of the referral appear in [The Record](https://gtcode.com/record/#entry-23).
 

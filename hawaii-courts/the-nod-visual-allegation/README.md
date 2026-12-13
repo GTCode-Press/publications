@@ -9,21 +9,17 @@
 
 The December 2, 2022 hearing in the First Circuit Court in Honolulu was recorded by audio only. I appeared pro se; Bosko Petricevic represented the redacted witness. The signal described below is my firsthand visual observation; the sealed audio can test the spoken sequence.
 
-The question before the sworn witness, (redacted), was whether he had furnished me LSD. I asked slowly and deliberately, using the full term lysergic acid diethylamide.
+I witnessed the transfer inside Stonefish Grill. In court, I asked the sworn witness whether he had furnished me LSD. I asked slowly and deliberately, using the full term lysergic acid diethylamide.
 
-The text-message exhibit was already in the court file. The witness submitted it. In the message, I told him, "I took the acid." I submitted emails. Authorized review of the sealed court file could independently confirm the exhibit and establish what documentary evidence was available to Loo. The message and surrounding evidence supplied the context for my question about whether the witness had furnished that acid to me.
+As I asked, I saw [Judge Loo](https://www.courts.state.hi.us/wp-content/uploads/2020/06/Loo-W-2019-FDS.pdf) turn from me toward the witness. He scrunched his nose, pursed his lips and moved his head broadly from side to side. The expression struck me as casual and familiar. Petricevic was seated facing the bench. I saw both him and the witness looking toward Loo.
 
-When the question was asked, I saw [Judge Loo](https://www.courts.state.hi.us/wp-content/uploads/2020/06/Loo-W-2019-FDS.pdf) turn from me toward the witness and signal with his head: *No*, with a nose-scrunching, lip-pursing expression. Petricevic was seated facing the bench. I saw both him and the witness looking toward Loo. What they perceived and understood remains unresolved.
-
-The expression struck me as casual and familiar, closer to *we’re in agreement* or *not you* than to a detached judicial reaction or sharp disbelief shake. I understood the signal as giving the answer for the witness. These are my interpretations of what I saw; they do not establish prior agreement or Loo’s intent.
-
-(Redacted) then denied furnishing LSD. Whether that denial constituted perjury is a question for investigation or adjudication.
+The witness answered “no.”
 
 I immediately tried to put the signal on the record: “Let the record show that the judge just—”. [Loo](https://disclosures.civilbeat.org/disclosures/wilson-loo-2-2/) cut me off, shouting, “Nah ah ah enough out of you!!”
 
-My allegation is judicial interference with sworn testimony and interruption of my contemporaneous attempt to preserve the record.
+I understood Loo to be giving the witness the answer. I want both men asked what they saw and understood. I accuse the witness of perjury because I saw him make the transfer he denied under oath.
 
-Motive is unresolved. My inference is that, in Hawaii's legal ecosystem, social position and credibility framing can affect who receives deference. 
+The witness had already submitted the text-message exhibit. I wrote the message, “I took the acid.” I submitted emails. Read the complete exchange in the sealed file alongside my question, his sworn denial and the interruption that followed.
 
 {{< evidence-callout tone="sealed" label="Sealed records" >}}
 The text-message exhibit and sworn denial remain in the sealed court record. Audio-only recording left the visual signal outside that recording, and the cutoff stopped my immediate description. Sealing restricted access to the aftermath. The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) holds the police responses, Commission dispositions, and Ethics Commission inquiry.
@@ -39,13 +35,13 @@ Loo also cut off my explanation of [the stalking, assault and vehicle attacks](h
 
 The sealed audio can establish when I began describing the signal, Loo’s response, and what was happening at that moment. Ask Loo why he stopped me before I could describe what he had done. Ask the people in the room where they were looking, what they saw, and how they understood the movement.
 
-Those accounts must be tested against the evidence. Intent and the legal requirements for any violation remain separate from whether the gesture occurred.
+I can tell you where the two men were looking. Each can answer for himself about what he saw.
 
 ## Records Needed {#limits-of-the-public-record}
 
 <span id="what-would-falsify-this"></span>
 
-The sealed audio and court file can test the question, answer, attempted record statement, cutoff, sealing sequence, and text-message exhibit. Eyewitness accounts and courtroom layout can test the signal and opportunity to see it. A materially different recording or exhibit, or credible contrary eyewitness evidence, would change the assessment. The weight of any account, including a participant’s denial, depends on specificity, line of sight, consistency with the audio and court file, and independent support. The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) holds the full hearing and reporting history; [The Two Questions](https://gtcode.com/hawaii-courts/two-questions-wilson-loo/) sets out the investigative steps.
+The sealed audio and court file can test the question, answer, attempted record statement, cutoff, sealing sequence, and text-message exhibit. Eyewitness accounts and courtroom layout can test the signal and opportunity to see it. Compare every account, including mine, with the timing of the exchange and the view from each seat. The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) holds the full hearing and reporting history; [The Two Questions](https://gtcode.com/hawaii-courts/two-questions-wilson-loo/) sets out the investigative steps.
 
 ## Further Analysis
 

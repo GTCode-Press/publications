@@ -4,77 +4,35 @@
 
 Mr. Petricevic,
 
-You were in the room on December 2, 2022.
+On December 2, 2022, you represented ████████████ before Judge Wilson M.N. Loo. I asked your client under oath whether he had furnished me LSD. I saw you looking toward Loo. I watched [Loo turn toward your client and signal “no”](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence). Your client answered “no.” I tried to put the gesture on the record. Loo stopped me.
 
-You represented ████████████ before Judge Wilson M.N. Loo. I saw Loo make a “no” head movement toward your sworn client before he answered. [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) gives the full account, including my interrupted attempt to put the movement on the record.
-
-I saw you looking toward Loo. That observation establishes an opportunity to perceive, not what you understood or concluded. This letter asks for your account; [The Lawyer in the Room](https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/) examines the reporting rule.
-
-What did you see, what did you understand, and what did Rule 8.3(b) require if you saw and understood the sequence?
-
-I have seen no report by you to the Commission on Judicial Conduct or another appropriate authority. If you reported the conduct, when and to whom did you report it, to the extent you can answer consistently with your confidentiality obligations?
-
-During final remarks, after testimony had ended, your client repeated a false claim as established fact. The court did not strike the statement or admonish your client. It did not permit me to answer before the record was sealed.
-
-You then requested sealing. The court granted your request.
-
-The issue now is what followed after you were present for that sequence.
-
-Hawaiʻi Rule of Professional Conduct 8.3(b) states that a lawyer who knows that a judge has committed a violation of applicable rules of judicial conduct raising a substantial question as to the judge’s fitness for office shall inform the appropriate authority.
-
-When the rule is triggered and Rule 8.3(c) does not exclude the information from required disclosure, the duty is mandatory. The operative word is “shall.” Rule 8.3(b) requires actual knowledge; it does not require an ulterior purpose, an agreement, or an intent to assist or conceal misconduct.[^hrpc]
-
-If a judge intentionally communicated a desired answer to a sworn witness on a material question, that conduct would implicate core duties of impartiality and fairness and would present a serious judicial-fitness question. Hawaiʻi's Revised Code of Judicial Conduct Rule 1.2 requires conduct promoting confidence in judicial independence, integrity, and impartiality; Rule 2.2 requires fair and impartial performance of judicial duties; and Rule 2.6 protects the right to be heard according to law. The interruption, the handling of the false claim during final remarks, and sealing matter insofar as the evidence connects them to the reported signaling; none establishes the Rule 8.3(b) predicate standing alone.[^rcjc]
-
-I am directing the question to you because I saw you looking toward the judge. Presence and line of sight establish an opportunity to perceive; they do not alone establish actual knowledge. The question is whether you perceived the gesture and understood it as communicating a desired answer to the witness, and whether the surrounding circumstances support actual knowledge of qualifying judicial misconduct.
-
-A contrary eyewitness account must be evaluated alongside mine for specificity, opportunity to observe, line of sight, timing, consistency with the audio and court file, and independent support.
-
-Rule 8.3(b) analysis permits disagreement, preserves client advocacy, and respects lawful client interests. It still asks whether the sequence created a reporting obligation for a Hawaiʻi lawyer and officer of the court.
-
-Subject to Rule 8.3(c), Rule 8.3(b) contains no exception for local professional risk, discomfort, or the institutional standing of a judge. Rule 1.6 may protect information about conduct observed in court if disclosure would reveal protected information relating to the representation. A confidential reporting channel does not itself authorize that disclosure. Hawaiʻi's Rule 8.3 comment encourages seeking client consent where reporting would not substantially prejudice the client's interests.[^hrpc]
-
-The questions are these:
-
-1. Where were you looking when the LSD question was asked?
-2. What did you see Judge Loo do before your client answered?
-3. What did you understand my attempted record statement to concern?
-4. Without disclosing protected information or private legal advice, was Rule 1.6 a barrier to any report otherwise required by Rule 8.3(b)?
-5. If you can answer consistently with your confidentiality obligations, was a report made, to whom, and when?
-
-These questions do not demand disclosure of protected information or private ethics advice. Failure to answer them publicly is not evidence of a violation.
-
-The seal's practical consequence was concrete. A sealed official record now contains the very exchange I tried to preserve and the false claim I was not permitted to answer. Institutional reviewers can encounter that sealed record before they encounter any public rebuttal, complaint, or investigative publication. Your sealing request restricted outside access to that record. What grounds did you give the court, and when did you first raise sealing?
-
-The Commission on Judicial Conduct later stated that Judge Loo had left per diem service as of July 2024 and that the jurisdictional window had closed. By the time the matter was presented again, the Commission's ordinary review pathway had been procedurally foreclosed.
-
-RSCH Rule 8.2(b) ties the Commission's jurisdictional endpoint to reporting no later than ninety days after a judge leaves office, not ninety days after the hearing. Rule 8.3 itself specifies no fixed number of days for a lawyer to report. Did you report the conduct before the Commission says its jurisdiction ended? The receiving authority’s records could answer that question.[^rsch82]
-
-This letter is public because the institutional record remains sealed, the Commission’s ordinary review window has closed, and the question of professional responsibility remains.
-
-The sealed audio exists. The court file exists. The audio-confirmable sequence can be reviewed by institutions with authority to retrieve the record.
-
-When they do, your role in the sequence can be evaluated through the same conditional structure that governs this letter: what you saw, what you understood, whether Rule 1.6 limited disclosure, and whether any reporting duty was triggered.
-
-Read [my account of Petricevic’s conduct and sealing request](https://gtcode.com/record/#entry-15).
+**What did you see? What did you understand? What did you do?**
 
 ## Who followed whom? {#who-followed-whom}
 
-You used [my ride on Haleʻiwa Road](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to portray me as stalking your client. I was riding toward the park. He came up behind me, slowed beside me and growled. I called 911. I didn’t get to answer you in court. Answer me here.
+Your client drove into the lot where I was walking [at Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) and yelled “stop stalking me.” You used [my ride on Haleʻiwa Road](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to make that accusation in court. I never got to answer you there.
 
-1. Which encounter did you put before Loo? Give the road, direction of travel and your source.
-2. Where did I turn, wait for your client or follow him? Who saw me do it?
-3. Did you listen to [my emergency call](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only) or read the dispatch entry?
-4. Had you read my July 24 demand that he leave me alone, the competing petitions and the service returns?
-5. What evidence did you have about his approaches after he filed against me? What did you tell the judge about them?
+1. Identify the encounter you described to Loo. Give the road, each person’s direction of travel and your source. Your client overtook me as I rode toward the park. **What did I do on that ride that you called stalking?**
+2. Did you listen to [my 911 call](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only)? Identify the [HPD records](https://gtcode.com/hawaii-courts/the-report-numbers/#police-records-in-court), testimony or exhibits you relied on and the passages you put before Loo.
+3. Had you read my July 24 demand that your client leave me alone? What did you tell Loo about your client continuing to approach me after he filed against me?
 
-## Scope Boundaries
+## What happened after testimony ended
 
-A reporting-duty finding requires evidence of qualifying judicial misconduct, your actual knowledge, a duty consistent with Rules 8.3(c) and 1.6, and failure to make the required report. The public record contains no adjudicated finding of a violation.
+During final remarks your client repeated a false claim. Loo let it stand and stopped me from answering. I want the full closing exchange played back, beginning with the end of testimony.
+
+You asked Loo to seal the record. He agreed. That restricted outside access to the recording of my interrupted statement, your argument and the final remarks. When did you first ask for sealing? What grounds did you give for restricting access to those exchanges?
+
+## What did you report?
+
+I have seen no report from you. Did you report what happened before the Commission on Judicial Conduct says its jurisdiction ended? Identify the receiving authority and the date so that office can check its intake records.[^rsch82]
+
+<span id="scope-boundaries"></span>
+
+[The Lawyer in the Room](https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/) examines the judicial duties at issue and the reporting rule.[^rcjc] Under Hawaiʻi Rule of Professional Conduct 8.3(b), a lawyer who knows of a judicial conduct violation raising a substantial question about the judge’s fitness for office must inform the appropriate authority. Rule 8.3(c) excludes information protected by Rule 1.6.[^hrpc] Answer with what you can disclose about [your conduct in court](https://gtcode.com/record/#entry-15).
 
 ## What Would Resolve This
 
-Review the sealed audio and text-message exhibit. Reconstruct the courtroom layout and ask the witness and Mr. Petricevic where they were looking, what they saw, and what they understood. Through authorized review, establish whether and when any report was made, who received it, and whether protected information affected what could be disclosed.
+Ask each of us where we sat, where we looked and what we saw. Compare our accounts with the court file, the text-message exhibit and the complete audio, including the interruption, your argument, the final remarks and your sealing request.
 
 ## Response and Corrections
 

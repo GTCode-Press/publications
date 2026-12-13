@@ -38,7 +38,7 @@ HPD personnel responded to reports about Judge Loo by calling him "honorable." T
 
 Police received my reports. The Commission received my complaint. Their responses are set out below.
 
-The cause of incomplete review or non-resolution remains unresolved. Intake and disposition records, jurisdictional decisions, sealed-file access records, and witness interviews could establish whether primary evidence was reviewed and why a matter was closed or left unresolved. No competing explanation receives automatic priority.
+Who closed each complaint, what evidence had they examined and what reason did they put in writing?
 
 ### Law Enforcement
 
@@ -54,23 +54,25 @@ I want HPD to account for each decision between my call and the copy it handed m
 | Charging | The prosecutor closed the assault referral after the hearing. | What did she review and why did she close it without asking me about the date? |
 | Follow-up | I supplied additional information on May 26, 2024, concerning **24-173698**. | Who got the supplement, what did they do with it and what decision did they communicate? |
 
-The Records counter matters because I went there **before** I stood in front of Loo. If a fuller account existed inside HPD, which version could I put in front of the judge? Compare the release log with the court’s exhibit list.
+I went to HPD Records before the hearing. HPD had advised me to avoid PaaLaa Road. I changed my route. When he overtook me on Haleʻiwa Road I called 911, and [his lawyer used the ride against me](https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#who-followed-whom).
 
-**Firsthand account and identified report files:** I filed multiple reports with the Honolulu Police Department regarding the defendant's conduct, including the physical assault, the attempt to run me down, and the stalking campaign. Officers referenced in my account include **Officer Brandt** and **Officer Shatoo**.
+Did anyone reviewing my complaints compare [HPD’s account of that call and its release history](https://gtcode.com/hawaii-courts/the-report-numbers/#police-records-in-court) with the exhibits and Petricevic’s argument on the hearing audio? Identify the reviewer and the comparison in the review file.
 
-My reporting covered the Starbucks assault and repeated vehicle threats between December 2021 and September 2022. I sent a cease-and-desist email on July 24 and submitted a TRO on September 16. The police records include reports 22-353421 and 22-365099. HPD advised me to avoid PaaLaa Road. I encountered the man while walking or cycling on main roads in Haleiwa; I was not seeking him out.
+Officer Shatoo responded to the September 12 attack. On the morning of September 20 he told me the man had been served with my protective order. I reported the Breakers encounter that afternoon under **22-365099**. I remember Officer Brandt telling me the man had been served but could still harass me because the return of service hadn’t been processed. I later called HPD and confirmed service.
 
-I identify Shatoo with the September 12, 2022 PaaLaa Road vehicle run-over attempt (report locator **22-353421**) and Brandt with the September 20, 2022 Breakers / North Shore Marketplace harassment and alleged service-status deception event (report locator **22-365099**). These are my officer identifications, to be checked against CAD/RMS and assignment records.
-
-Officer Shatoo told me the man had been served with my TRO. Officer Brandt acknowledged service but told me the man could still harass me because the return of service had not been processed. I called HPD again and confirmed service. What did Brandt know about the return, and what authority did he rely on when he told me that? HPD service records, CAD/RMS entries, officer notes, body-camera footage, and related records can establish what each officer knew and what was represented. After 2022, Officer Brandt prevented another HPD officer from receiving my report about the Hartmann threat. This later intake event is distinct from the September 20, 2022 response; the [later reporting account](https://gtcode.com/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record) identifies the records to retrieve.
-
-My earlier written account says I was told he had “not yet been served.” I remember Brandt distinguishing service from processing the return. The card names J. Torres as initial officer. Two officers responded. Identify both, recover their notes and [compare what they told me with the time of service](https://gtcode.com/hawaii-courts/the-report-numbers/#september-20-breakers).
+My earlier written account says I was told he had “not yet been served.” I also recorded a failed attempt just after my September 21 call. The card names J. Torres as initial officer. Two officers responded. Check the assignments, notes and any retained body-camera footage against the [service and filing times](https://gtcode.com/hawaii-courts/the-report-numbers/#september-20-breakers).
 
 **Report 22-353421 and the HPD Records office.** I identified the man who tried to run me down when I reported the September 12 attack. The entry I saw was labeled “MISC PUB.” It omitted his name and contained no narrative of the attack. Before the December 2 hearing, I brought the report numbers to the HPD Records office in downtown Honolulu. Staff initially told me, “There are no reports under these numbers.” After I showed them photos of the signed report cards, they returned about 20 minutes later with heavily redacted documents bearing different numbers. The officer’s name was also redacted. The CAD and RMS histories, report-number cross-references, and supervisory approvals could show whether “MISC PUB” was the dispatch or final classification and where HPD recorded the reported conduct. The [full account](https://gtcode.com/record/#v-police-reports-blocked-complaints-diverted-and-review-closed) records the questions about how HPD classified the report. The archived 2016 reporting requirements are set out in [HPD Policy 8.06, §§ V.A and V.B.3, 5](https://gtcode.com/sources/hpd-intake-and-record-framing/HPD_Policy_8_06_Police_Reports_20161101.pdf).
 
 **Starbucks assault referral and date correction.** HPD investigated the Starbucks assault and referred it to prosecutors, as the [reporting chronology](https://gtcode.com/disclosures/prior-law-enforcement-contact/#additional-reported-events) records. My original report gave November 2021. A contemporaneous photograph I found in 2026 established January 2022. The referral was still open at the December 2, 2022 hearing. The prosecutor closed it later that December without contacting me. In 2026 I sent her the photograph and corrected date and received no response. The [account of the referral](https://gtcode.com/record/#account-23) gives that sequence and identifies the outstanding questions.
 
-None of my reports resulted in a prosecution of the defendant. For the other reports, the files could distinguish a decision against investigation from difficulties with corroboration, jurisdiction, resources, or other failures. I received no communicated merits disposition of the overall conduct I was reporting.
+None of my reports resulted in a prosecution of the defendant. I never received an answer covering the full course of conduct I reported. Identify the officer or prosecutor who reviewed those incidents together and produce the decision.
+
+### Who reviewed both of Brandt’s encounters with me? {#brandt-review}
+
+After 2022, Brandt stopped another officer from taking my [report of the Hartmann death threat](https://gtcode.com/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record). Identify the officer he stopped. What did that officer hear Brandt say, and where did either officer record the decision?
+
+Did anyone review both the Breakers response and this later intervention? Identify the reviewer and produce the findings. Did the reviewer interview the officer Brandt stopped? Produce that officer’s account and identify any material differences between the two officers’ explanations. Compare [what Brandt knew about me](https://gtcode.com/hawaii-courts/the-report-numbers/#brandt-records) before each encounter with his account of why he acted.
 
 Hupe and Hill's account of frontline discretion places individual decisions within overlapping governance and accountability relationships.[^1] That framework makes the distinctions between intake, investigation, prosecutor referral, and charging consequential: a decision at one stage can determine what information reaches the next institution.
 
