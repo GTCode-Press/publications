@@ -1,5 +1,7 @@
 # The Record
 
+Published November 21, 2026 · Updated December 13, 2026
+
 **Death Threats, Assault, an Attempt to Run Me Down, Perjury, and Deprivation of Rights Under Color of Law (18 U.S.C. § 242)**
 
 *A firsthand account of death threats, assault, the September 12, 2022 attempt to run me down on PaaLaa Road, knowing perjury in court, Judge Wilson M.N. Loo's visual signal and suppression of the audio-only record, my 18 U.S.C. § 242 accusation, and blocked police reports.*
