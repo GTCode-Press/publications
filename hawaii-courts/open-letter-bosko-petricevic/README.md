@@ -4,23 +4,33 @@
 
 Mr. Petricevic,
 
-On December 2, 2022, you represented ████████████ before Judge Wilson M.N. Loo. I asked your client under oath whether he had furnished me LSD. I saw you looking toward Loo. I watched [Loo turn toward your client and signal “no”](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence). Your client answered “no.” I tried to put the gesture on the record. Loo stopped me.
+On December 2, 2022, you represented ████████████ before Judge Wilson M.N. Loo. While your client was testifying under oath, I asked him whether he had furnished me LSD. I saw you looking toward Loo. I watched [Loo turn toward your client and signal “no”](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence). Your client answered “no.” I tried to put the gesture on the record. Loo stopped me.
 
 **What did you see? What did you understand? What did you do?**
 
 ## Who followed whom? {#who-followed-whom}
 
-Your client drove into the lot where I was walking [at Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) and yelled “stop stalking me.” You used [my ride on Haleʻiwa Road](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to make that accusation in court. I never got to answer you there.
+Your client sped into the [Malama parking lot](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama), swung his truck at me and nearly hit me. He yelled “stop stalking me.”
 
-1. Identify the encounter you described to Loo. Give the road, each person’s direction of travel and your source. Your client overtook me as I rode toward the park. **What did I do on that ride that you called stalking?**
-2. Did you listen to [my 911 call](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only)? Identify the [HPD records](https://gtcode.com/hawaii-courts/the-report-numbers/#police-records-in-court), testimony or exhibits you relied on and the passages you put before Loo.
-3. Had you read my July 24 demand that your client leave me alone? What did you tell Loo about your client continuing to approach me after he filed against me?
+After he kicked me, I gave up collecting the money he owed me. I told him to leave me alone. I called the police repeatedly. I changed my walking route on their advice.
 
-## What happened after testimony ended
+On [Haleʻiwa Road](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) I was cycling toward the park to shower. Your client drove up behind me, slowed beside me and growled. I called 911. You used that ride to portray me as stalking him.
 
-During final remarks your client repeated a false claim. Loo let it stand and stopped me from answering. I want the full closing exchange played back, beginning with the end of testimony.
+**What did I do on that ride that you called stalking?**
+
+Identify the act. Identify the evidence. Then point to where on the recording Loo let me answer you.
+
+Did you listen to [my 911 call](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only)? Identify the [HPD records](https://gtcode.com/hawaii-courts/the-report-numbers/#police-records-in-court), testimony or exhibits you relied on and the passages you put before Loo.
+
+Did you read [my July 24 email](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#july-email) before making that accusation? Did you tell Loo I had already demanded that your client leave me alone? Did you tell him your client subsequently crossed the double yellow line and nearly ran me down on PaaLaa Road? Which part of my correspondence supported your argument?
+
+Did you tell Loo your client kept coming up to me after he petitioned the court to keep me away from him? What did you tell Loo about September 20, when your client screamed at me about my dead parents outside Breakers, and the calls I made to HPD afterward?
+
+After testimony ended, Loo let your client address the court again and stopped me from answering. Play the complete exchange from the end of testimony through the ruling. What did Loo let your client say, and where did he give me the same opportunity?
 
 You asked Loo to seal the record. He agreed. That restricted outside access to the recording of my interrupted statement, your argument and the final remarks. When did you first ask for sealing? What grounds did you give for restricting access to those exchanges?
+
+When you asked for sealing, did you tell Loo he had stopped me from describing his gesture on the record? Did you address how sealing would affect anyone trying to hear your stalking argument and check whether I ever got to answer it?
 
 ## What did you report?
 

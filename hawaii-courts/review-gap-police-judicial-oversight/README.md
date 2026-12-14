@@ -22,7 +22,7 @@ The account below draws on police reports and my firsthand observations.
 
 The later reporting history includes an online FBI report in spring 2021 and subsequent in-person FBI contact in Mokuleia, as described in the [reporting chronology](https://gtcode.com/disclosures/prior-law-enforcement-contact/#additional-reported-events). I received no communicated investigative disposition, protective action, or merits resolution specifically addressing the Hartmann threat. Agency records could establish what followed those contacts. The separate post-2022 HPD reporting attempt is addressed under [Law Enforcement](#law-enforcement). [The Threat Report](https://gtcode.com/hawaii-courts/the-threat-report/#the-legal-questions) examines the original threat and the legal questions it raises.
 
-**Firsthand testimony (my account):** Days before the December 2022 hearing, I overheard the defendant refer to a "federal buddy." The meaning of the statement is unresolved. Witness testimony and communications records could establish whether it referred to an actual relationship and, if so, whether that relationship had any relevance to later events. Other people who heard the statement could establish its context. Federal protection would require testimony, communications records, or other direct evidence.
+Days before the hearing I overheard the defendant say, “I have another buddy who is federal.” [I want him to identify the person](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-federal-connection-statement) and say whether he discussed my complaints with that person.
 
 ---
 
@@ -38,7 +38,7 @@ HPD personnel responded to reports about Judge Loo by calling him "honorable." T
 
 Police received my reports. The Commission received my complaint. Their responses are set out below.
 
-Who closed each complaint, what evidence had they examined and what reason did they put in writing?
+Who received each complaint? For every complaint closed, who closed it, what evidence had they examined and what reason did they put in writing?
 
 ### Law Enforcement
 
@@ -48,7 +48,7 @@ I want HPD to account for each decision between my call and the copy it handed m
 | --- | --- | --- |
 | Intake | I called 911 after he crossed the double yellow and identified him to police. | Which dispatch event and officer assignment correspond to the call at about 9:50 a.m.? |
 | Documentation | The entry I saw was **22-353421**. The September 12 card transcription gives **22-353654**. | What did each file contain before redaction? Who approved “MISC PUB”? |
-| Investigation | I had already called about his truck in June and July. | Who compared those reports with the September attack and the July 24 demand to leave me alone? |
+| Investigation | In June he accelerated his truck at me and skidded to a stop just short of me. In July he sped past within a foot and cut across my bicycle’s path. | Who compared my calls with the July 24 demand to leave me alone and the September attack? |
 | Service | I delivered the order on September 16 under **22-359628**. I called again on September 20 under **22-365099**. | What did the station ledger show at eight that morning and four that afternoon? |
 | Referral | HPD sent the Starbucks assault to prosecutors. | Which other incidents went with it? Who decided what the prosecutor would see? |
 | Charging | The prosecutor closed the assault referral after the hearing. | What did she review and why did she close it without asking me about the date? |
@@ -70,7 +70,9 @@ None of my reports resulted in a prosecution of the defendant. I never received 
 
 ### Who reviewed both of Brandt’s encounters with me? {#brandt-review}
 
-After 2022, Brandt stopped another officer from taking my [report of the Hartmann death threat](https://gtcode.com/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record). Identify the officer he stopped. What did that officer hear Brandt say, and where did either officer record the decision?
+After 2022, Brandt stopped another officer from taking my [report of the Hartmann death threat](https://gtcode.com/disclosures/before-the-tax-office/#years-later-trying-to-put-the-threat-into-a-police-record). Identify the officer he stopped. What had I already told that officer? What did he hear Brandt say? Had he taken notes, contacted Communications or begun entering the complaint? Account for any record he started and what became of it.
+
+Once Brandt stopped him, who took responsibility for my complaint? Did anyone assign another officer, create a report, notify a supervisor or contact me afterward? Did a supervisor review Brandt’s decision before learning I was challenging it? Give the dates of the intervention, the first notice to a supervisor and the first review.
 
 Did anyone review both the Breakers response and this later intervention? Identify the reviewer and produce the findings. Did the reviewer interview the officer Brandt stopped? Produce that officer’s account and identify any material differences between the two officers’ explanations. Compare [what Brandt knew about me](https://gtcode.com/hawaii-courts/the-report-numbers/#brandt-records) before each encounter with his account of why he acted.
 
@@ -114,10 +116,10 @@ My complaints entered official channels. The Commission reported a 2023 insuffic
 
 **Dependent on firsthand testimony:**
 - The non-verbal judicial signal to the defendant before the sworn denial I say was false
-- The attempted vehicular assault
+- The September 12, 2022 attempt to run me down on PaaLaa Road
 - The broader 2021-2022 HPD report and TRO-service sequence involving the redacted witness; no prosecution resulted, and internal handling remains a records question
 - The Hartmann threat
-- The "federal buddy" statement
+- The defendant’s statement, “I have another buddy who is federal.”
 
 This matter has been referred to the **DOJ Public Integrity Section**, which acknowledged receipt of the complaint.
 

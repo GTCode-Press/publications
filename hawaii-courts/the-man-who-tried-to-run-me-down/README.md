@@ -4,17 +4,13 @@
 
 On September 12, 2022, a man I knew tried to run me down on PaaLaa Road.
 
-I was walking east on the left shoulder. I heard the engine redlining. He accelerated, crossed the double yellow line toward me and missed me by about a foot. He got back in his lane and raced away.
+I was walking east on the left shoulder. I heard his engine redlining. I remember him accelerating from behind, crossing the double yellow line at me and missing me by about a foot. He got back in his lane and raced away.
 
 I knew that car. I had ridden in it. I had driven it.
 
 I called 911. I identified him to the Honolulu Police Department. The entry I saw, **22-353421**, was marked **“MISC PUB.”** His name was missing. So was the entire account of the attack.
 
-<span id="approach"></span>
-
-I remember him coming from behind. In my earlier statement I wrote that he drove “in my direction from the east.” I want the recording of my 911 call at about 9:50 that morning. Listen to how I described his approach minutes after it happened.[^statement]
-
-A year after he first accused me of stalking him, I was defending myself against that accusation in Judge Wilson M.N. Loo’s courtroom.
+Less than three months later, the man I had asked the police to protect me from obtained an injunction against me.
 
 ## The $200 I never collected
 
@@ -24,25 +20,25 @@ In November I tried to collect by text and email. He never paid me.
 
 ## “Stop stalking me” at Malama {#malama}
 
-In December 2021 I was walking south through the parking lot beside Malama Marketplace in Haleʻiwa. He was driving north on Kamehameha Highway. He sped into the lot, swung his Nissan Frontier toward me and came within about two feet of hitting me.
+In December 2021 I was walking south through the parking lot beside Malama Marketplace in Haleʻiwa. He was driving north on Kamehameha Highway. He sped into the lot, accelerated his Nissan Frontier at me and swung it in an arc that brought him within about two feet of hitting me.
 
 He yelled, “stop stalking me,” and sped away.
+
+I was on foot. He had just driven his truck at me. **He was accusing me of stalking him.**
 
 About an hour later we were both on foot. As he left Malama he said it again. I answered, “You’re paranoid.”
 
 I called 911. I was afraid of retaliation and I didn’t have the resources to fight him. I told the dispatcher I was afraid to report him. I didn’t file a report that day.[^statement]
 
-He was already calling me a stalker months before I warned my neighbors about PaaLaa Road.
-
 ## He kicked me while I was sitting down {#starbucks}
 
 In January 2022 I was sitting at an outside table at Starbucks in Haleʻiwa. He walked out and kicked me in the leg. As he went to his truck, I told him to get treatment for addiction. My leg hurt for a day.
 
-Later that day I emailed him. I wrote off the $200. I told him I would stop trying to collect it and would have nothing further to do with him in person. Getting kicked again wasn’t worth $200.
+Later that day I emailed him. I told him I would have nothing further to do with him in person. I gave up collecting the $200 he owed me because I was afraid he would assault me again. Getting kicked again wasn’t worth $200.
 
-After that email I never went looking for him or tried to intercept him. I wrote to him to tell him to leave me alone and to contact HPD.[^statement]
+After that email I never went looking for him or tried to intercept him. My later emails told him to leave me alone and contact HPD.[^statement]
 
-[An HPD detective](https://gtcode.com/record/#entry-18) later questioned me about taxes on the money. [Who told him I got paid?](https://gtcode.com/hawaii-courts/the-report-numbers/#detective)
+[An HPD detective](https://gtcode.com/record/#entry-18) later told me, in substance, that I’d been paid under the table and wouldn’t pay taxes. [Who told him I got paid?](https://gtcode.com/hawaii-courts/the-report-numbers/#detective)
 
 **I got the date wrong in my first report. I never took back the kick.** My earlier account put it in November 2021. The July email described it as the fall of 2021. A photograph taken at the time, which I found in 2026, established January 2022. That puts the kick after the Malama encounter.
 
@@ -72,17 +68,21 @@ At Breakers I had been well off the road. On Waialua Beach Road I was already on
 
 ### The warning I put in writing {#july-email}
 
-That day I sent him an email with the subject “Cease and Desist - ongoing criminal harassment.” I described the kick at Starbucks, the truck outside Breakers and what he had just done to me on my bicycle. I included two police report numbers. I demanded that he stop. I told him I feared for my safety and would go to court if I had to. I also told him I would take what was happening to the North Shore community.[^email]
+On July 24 I sent him an email with the subject “Cease and Desist - ongoing criminal harassment.” I described the kick at Starbucks, the truck outside Breakers and what he had just done to me on my bicycle. I included two police report numbers. I demanded that he stop. I told him I feared for my safety and would go to court if I had to. I also told him I would take what was happening to the North Shore community.[^email]
 
 He didn’t answer.
 
-Anyone evaluating my decision to warn my neighbors in September should start with that July email. Read what I asked him to do. Read what I told him I would do if he kept it up. Then look at what happened on PaaLaa Road.
+Fifty days after I sent that email, he tried to run me down.
 
 ## September 12 at 9:50 a.m. {#paalaa-road}
 
 I was on foot again, near the Haleʻiwa Road end of PaaLaa Road. This time he was driving the stick-shift Fiat. I was turning my head to the right as he came across the double yellow. I thought he was going to kill me. He turned away at the last moment and continued briefly in the wrong lane before getting back into his own.
 
-The 911 dispatcher offered an ambulance. I declined. I was in shock for days. Weeks later I was still writing about the fear and pain.
+<span id="approach"></span>
+
+I remember him coming from behind. In my earlier statement I wrote that he drove “in my direction from the east.” Retrieve my 911 call from about 9:50 that morning. Listen to how I described his approach minutes after it happened.[^statement]
+
+The 911 dispatcher offered an ambulance. I declined. I was in shock for days. Weeks later I wrote that I still hadn’t recovered. I described the pain and the fear that he would kill me.
 
 That was the fourth time he had driven at me or cut across my path. He had kicked me. I had already put my demand that he stop in writing.
 
@@ -144,7 +144,9 @@ HPD told me to avoid PaaLaa Road. I did. I changed my route and walked by Haleʻ
 
 At about 1:29 p.m., just before the main entrance, he drove up going north in the same direction I was walking. He yelled, “Stop harassing me.” I called 911 again.
 
-I had changed my walking route on police advice. What did HPD ask *him* to change?
+**I changed my route. What did HPD ask him to change?**
+
+I was afraid he was going to kill me. Each time he came at me I was on foot or on my bicycle. He had a pickup and a car. He had already kicked me, driven at me and nearly run me down. Even after I called the police, obtained a temporary order and changed my route, he kept finding me. I was still in shock, still in pain and praying for guidance and protection.
 
 ### September 28 at Aweoweo Street
 
@@ -162,7 +164,11 @@ I called 911. Police wanted to know what words he had spoken. There were no inte
 
 I don’t remember the exact date of that last approach. On September 21 I was **walking** on Waialua Beach Road and he was going the other way. On this trip I was **cycling** on Haleʻiwa Road and he overtook me.
 
-He hired Bosko Petricevic. At [Malama](#malama), his client had driven toward me and accused me of stalking him. In court, Petricevic made the same accusation over a bicycle ride during which his client drove up behind me.
+At [Malama](#malama) he drove his truck at me, nearly hit me and accused me of stalking him.
+
+He hired Bosko Petricevic.
+
+In court, Petricevic made the same accusation over the ride when his client drove up behind me, slowed alongside me and growled.
 
 I never got to answer Petricevic in court. [So I’m asking him here.](https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom) **How did I follow a man who drove up behind me?**
 
@@ -180,7 +186,7 @@ He could have asked me for the short version. Here it is.
 
 **He kicked me. He drove at me. I told him in writing to stop. He tried to run me down. I went to the police. I asked the court to keep him away from me.**
 
-I submitted emails. The opposing witness submitted the text-message exhibit containing a message I wrote. I asked him under oath whether he had furnished me LSD at Stonefish Grill. I witnessed the transfer. He denied it. When I tried to describe [what I had just seen Judge Loo do](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence), Loo cut me off.
+I submitted emails. The opposing witness submitted the text-message exhibit containing a message I wrote. While he was testifying under oath, I asked him whether he had furnished me LSD at Stonefish Grill. I witnessed the transfer. He denied it. When I tried to describe [what I had just seen Judge Loo do](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence), Loo cut me off.
 
 After testimony ended, Loo let the other man speak during final remarks and stopped me from answering. [Compare the full hearing audio with the clerk’s exhibit list.](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off)
 
@@ -196,11 +202,11 @@ On May 14 I reported an encounter at the Haleʻiwa post office at about 9:50 a.m
 
 The new HPD number was [24-173698](https://gtcode.com/hawaii-courts/the-report-numbers/#may-14-2024). On May 26 I asked HPD to investigate the false testimony I had reported and the conduct that brought me to court. I wanted the injunction off my record.
 
-I was trying to get out of homelessness. In that supplement I explained what the injunction and the accusations had done to my reputation and how much harder they made it to get back on my feet.
+I was trying to get out of homelessness. I got around on foot and by bicycle. I’d given up collecting the $200 and changed my route on police advice. He still drove up alongside me. In that supplement I explained what the injunction and the accusations had done to my reputation and how much harder they made it to get back on my feet.
 
 I went to court to keep him away from me. He got an injunction against me.
 
-**Judge Loo, what act of mine did you rely on? Where in the recording did you let me answer what Petricevic said about that ride?**
+**Judge Loo, identify the act of mine that justified that result. Identify the evidence you relied on. Then point to where in the recording you let me answer what Petricevic said about that ride.**
 
 ## Sources and corrections
 
@@ -208,7 +214,7 @@ I put the date I originally gave for the kick and the date I found in the photog
 
 For the September 12 numbers, start with [the entry I saw and the card transcription](https://gtcode.com/hawaii-courts/the-report-numbers/#september-12-paalaa).
 
-[^statement]: My written account for HPD, incidents 1–8, covers the work, kick, vehicle approaches, service dispute and change of route through September 22. The longer hearing statement includes September 28. The corrected date and the history of the referral appear in [The Record](https://gtcode.com/record/#entry-23).
+[^statement]: My written account for HPD, incidents 1–8, covers the work, kick, vehicle attacks, service dispute and change of route through September 22. The longer hearing statement includes September 28. The corrected date and the history of the referral appear in [The Record](https://gtcode.com/record/#entry-23).
 
 [^email]: July 24, 2022 cease-and-desist correspondence, summarized here from my records. [The report register](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) distinguishes the numbers attributed to that email from the incident inventory and verification cards.
 

@@ -68,9 +68,15 @@ For Rule 8.3(b), this is material. A lawyer in the room cannot dismiss judicial 
 
 ## Who approached whom? {#who-followed-whom}
 
-At [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) Petricevic’s client drove into the lot where I was walking and yelled “stop stalking me.” Months later Petricevic used [my ride past Long Bridge](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to make the same accusation in court. I was pedaling toward Kaiaka. His client caught up with me in a vehicle.
+At [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama), Petricevic’s client sped into the parking lot, swung his truck at me and nearly hit me. He yelled “stop stalking me.”
 
-The direction of travel matters. On September 21 I was walking on Waialua Beach Road and his client passed going the other way. The [911 call about the ride](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only) came after I confirmed service. Play that call alongside Petricevic’s argument. Then play the remainder of the hearing and identify where Loo permitted me to answer that accusation. [I’ve asked him what evidence he relied on.](https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom) Identify the road, our directions of travel and the act counsel called stalking.
+After the kick at Starbucks I wrote off the $200. On July 24 I demanded in writing that he leave me alone. After he tried to run me down on September 12, I sought protection. HPD advised me to change my route. I did.
+
+Petricevic used [my ride past Long Bridge](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#haleiwa-road) to make the same accusation in court. I was already on the path, pedaling toward Kaiaka. His client overtook me, slowed alongside me and growled. I called 911. I never got to answer Petricevic in court.
+
+Mr. Petricevic, where did I turn to follow your client? Where did I wait for him or change my speed or direction to pursue him? Name the witness or play the recording that shows me doing it.
+
+On September 21 I was walking on Waialua Beach Road and his client passed going the other way. The [911 call about the ride](https://gtcode.com/hawaii-courts/the-report-numbers/#dispatch-only) came after I confirmed service. Play that call alongside Petricevic’s argument. Then play the remainder of the hearing and identify where Loo permitted me to answer that accusation. [I’ve asked him what evidence he relied on.](https://gtcode.com/hawaii-courts/open-letter-bosko-petricevic/#who-followed-whom)
 
 ## The Sealing Request Restricted Outside Review
 

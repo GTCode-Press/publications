@@ -7,17 +7,23 @@
 
 ## The Courtroom Sequence {#the-courtroom-sequence}
 
-The December 2, 2022 hearing in the First Circuit Court in Honolulu was recorded by audio only. I appeared pro se; Bosko Petricevic represented the redacted witness. The signal described below is my firsthand visual observation; the sealed audio can test the spoken sequence.
+The December 2, 2022 injunction hearing before Judge Wilson M.N. Loo in Honolulu was recorded by audio only. I appeared pro se; Bosko Petricevic represented the redacted witness. The signal described below is my firsthand visual observation; the sealed audio can test the spoken sequence.
 
 I witnessed the transfer inside Stonefish Grill. In court, I asked the sworn witness whether he had furnished me LSD. I asked slowly and deliberately, using the full term lysergic acid diethylamide.
 
 As I asked, I saw [Judge Loo](https://www.courts.state.hi.us/wp-content/uploads/2020/06/Loo-W-2019-FDS.pdf) turn from me toward the witness. He scrunched his nose, pursed his lips and moved his head broadly from side to side. The expression struck me as casual and familiar. Petricevic was seated facing the bench. I saw both him and the witness looking toward Loo.
 
-The witness answered “no.”
+The witness answered “no.” Under oath, he denied furnishing me the LSD.
 
 I immediately tried to put the signal on the record: “Let the record show that the judge just—”. [Loo](https://disclosures.civilbeat.org/disclosures/wilson-loo-2-2/) cut me off, shouting, “Nah ah ah enough out of you!!”
 
-I understood Loo to be giving the witness the answer. I want both men asked what they saw and understood. I accuse the witness of perjury because I saw him make the transfer he denied under oath.
+I understood Loo to be giving the witness the answer. **I accuse Judge Loo of interfering with sworn testimony and stopping me from putting his conduct on the record as it happened.**
+
+I accuse the witness of perjury because I saw him make the transfer he denied under oath.
+
+I saw you both looking toward Judge Loo. My questions for the witness and Mr. Petricevic are the same. What did you see him do? What did you understand that movement to mean?
+
+Mr. Petricevic, what did you do when Loo stopped me from describing it?
 
 The witness had already submitted the text-message exhibit. I wrote the message, “I took the acid.” I submitted emails. Read the complete exchange in the sealed file alongside my question, his sworn denial and the interruption that followed.
 

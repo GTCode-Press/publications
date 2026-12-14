@@ -1,6 +1,6 @@
 # The Report Numbers
 
-## I showed HPD the signed cards. The papers they handed back had different numbers.
+## I showed HPD photographs of the signed report cards. They handed me papers bearing different numbers.
 
 Before the December 2, 2022 injunction hearing, I walked into the Honolulu Police Department Records office downtown. I gave the staff the numbers HPD had issued me.
 
@@ -8,7 +8,7 @@ Before the December 2, 2022 injunction hearing, I walked into the Honolulu Polic
 
 I showed them photographs of the cards bearing the officers’ signatures. They asked me to wait. About twenty minutes later they handed me heavily redacted papers bearing **different numbers**. Even the officer’s name was blacked out.
 
-I went to Records because I needed the police accounts of the attacks in court. The man I had identified to HPD was asking the judge for an injunction against me. I couldn’t match the pages HPD handed me to the signed cards I brought in.
+I needed those reports in court. The man I had identified to HPD was asking the judge for an injunction against me. I couldn’t match the pages Records gave me to the numbers in my photographs.
 
 **I want three answers from HPD.**
 
@@ -39,6 +39,8 @@ The card transcription reads “D. Shatto.” I remember Officer Shatoo respondi
 
 Start with the 911 recording. Follow the call into computer-aided dispatch (CAD). Take the event number into the records management system (RMS). Show the initial entry, the report assigned to the responding officer, any linked entry, each change of classification and the supervisor’s review.
 
+Who first received the name I gave HPD? Who was responsible for taking my statement and entering his name? Show me where it appears in the dispatch log, the officer’s notes, a supplement or another file. If nobody recorded it, who let it drop?
+
 Trace “MISC PUB” from dispatch through the final classification. Identify who approved it and any changes. If another report contains his name and the attack, give me its number and explain why the entry I saw left both out.
 
 Put the original entry **before redaction** beside the copy I received. That comparison can distinguish what the officer recorded from what Records released.
@@ -67,7 +69,7 @@ I’ve kept each number with the document that supplies it. Where the numbers di
 
 The numbers **22-372550** and **22-372530** differ by one digit. Match the handwritten sheet to HPD’s index and the prosecutor’s intake stamp. Identify the number for Starbucks and any later account of Malama filed under it.
 
-I called 911 from Malama in December 2021. I didn’t file a report that day. The date on which HPD later opened a file is a separate question from the date he drove his truck at me.
+I called 911 from Malama in December 2021. I didn’t file a report that day. He drove his truck at me and nearly hit me. When did HPD first put that attack in writing?
 
 The distinction matters at Starbucks too. The first date I supplied was November 2021. A photograph I found in 2026 dates the kick to January 2022. Preserve the date I originally gave, the date HPD entered the case, the date it referred the case and the date I sent the correction. I want to know exactly what the prosecutor had when she closed it.
 
@@ -75,13 +77,13 @@ The distinction matters at Starbucks too. The first date I supplied was November
 
 The July 24 email lists **22-213517** and **22-285786** together. The detailed account and handwritten inventory put **22-223517** against the June incident. That leaves the June number in dispute.
 
-I called from outside Breakers at North Shore Marketplace between about 12:30 and 12:50 p.m. I was on the mauka shoulder. He drove off the road at me and slammed on the brakes. Search by time and location. Read the number back from dispatch and identify the responding unit.
+I called 911 from outside Breakers at North Shore Marketplace between about 12:30 and 12:50 p.m. I was ten feet onto the mauka shoulder when he pulled off the road, pointed his truck at me and accelerated. He slammed on the brakes and skidded to a stop just short of hitting me. Search by time and location. Identify the dispatch number and the responding unit.
 
 ### July 24 at Kaimanu Place {#july-24-waialua}
 
-**22-285786** appears in the July correspondence and the account of the bicycle incident. At about 7 a.m. he passed me from behind and cut across my path onto the shoulder of Waialua Beach Road. I called 911.
+**22-285786** appears in my July email and my account of the attack on Waialua Beach Road. At about 7 a.m. he sped past me within about a foot, then cut his truck across my path and onto the shoulder directly in front of my bicycle. I called 911.
 
-That day I wrote to him about the kick, the June incident and the close pass. Show me the first report in which an officer considered the July 24 email and the June, July and September calls together.
+That day I wrote to him about the kick, the truck attack at Breakers and what he had just done to me on my bicycle. I demanded that he stop. He never answered.
 
 ## When was my order served? {#september-16-service}
 
@@ -96,20 +98,24 @@ He had me served with his order. I needed to know when he was served with mine. 
 | I took my order to Wahiawā | Intake entry for 22-359628 and station protection-order ledger |
 | HPD tried to reach him | Attempts, dates, phone contacts and assigned officers |
 | An officer served him | Date, time, location, serving officer and signed return |
-| HPD and the court processed the return | Timestamp of each database update and clerk’s filing stamp |
-| Officers advised me about service | Entries they consulted, radio traffic, notes and any retained body-camera recordings |
+| HPD received the return | Time of receipt, receiving officer and station log |
+| HPD entered the return | Time, author and content of each database update |
+| The return reached the court | Clerk’s filing date and time for each petition |
+| Officers advised me about service | What each officer consulted and when, checked against access logs, radio traffic, notes and any retained body-camera recordings |
 
 ### Eight in the morning and four in the afternoon {#september-20-breakers}
 
 At about eight on September 20, Officer Shatoo told me the man had been served. At about four, outside Breakers, the man screamed at me through the passenger window. I wrote down “How’s your parents???” He knew both my parents were dead. I called 911.
 
-Two officers came. I remember Brandt. The verification card for **22-365099** names J. Torres as initial officer. Match both assignments and their notes to the dispatch traffic and any calls to Shatoo and Wahiawā.
+I remember Officer Brandt acknowledging service and telling me the man could still harass me because the return hadn’t been processed.
 
-I remember Brandt acknowledging service but telling me the man could still harass me because the return hadn’t been processed. My earlier statement describes a mix-up and says he had “not yet been served.” I wrote that HPD kept trying to reach him by phone.
+**Officer Brandt, what authority did you have to tell me that?**
+
+My earlier statement describes a mix-up and says he had “not yet been served.” I wrote that HPD kept trying to reach him by phone. Two officers responded. The verification card for **22-365099** names J. Torres as initial officer. Match both officers’ assignments and notes to dispatch traffic and calls to Shatoo and Wahiawā.
 
 **Had an officer served him by four that afternoon?** Put the signed return beside the station ledger. Give me the time of service and the time HPD entered it.
 
-Officer Brandt, what did you check before you answered me? Identify the entry you relied on and the authority for telling me he could still harass me.
+Identify the entry Brandt consulted, when he read it and what it showed at the time.
 
 [HPD Policy 7.09](https://www.honolulupd.org/wp-content/uploads/2020/01/CourtOrdersforProtection-11-13-2019-09-22-53.pdf) identifies the station ledger and reporting procedures. Where is the code 260 report for the alleged violation, any matter-of-record closure, or the detailed incident report if officers couldn’t establish service? What accounts for the apparent “Misc Pub” on the card?[^service]
 
@@ -117,7 +123,7 @@ At 7:18 the next morning I called about the man yelling at me on Waialua Beach R
 
 Show me the supplement and the attempt log. Officer Lopez called at about 9:07 a.m. to ask what was said. I need his call log to establish the day and the case.
 
-### I changed routes. He approached me again. {#september-22-haleiwa}
+### I changed routes. He drove past and yelled at me. {#september-22-haleiwa}
 
 HPD advised me to avoid PaaLaa Road. I took the route by Haleʻiwa Aliʻi Beach Park. On September 22 at about 1:29 p.m., he drove past and yelled, “Stop harassing me.”
 
@@ -133,13 +139,17 @@ Search the dispatch log for my calls after service near Long Bridge toward Kaiak
 
 ## What did HPD write about me? {#police-records-in-court}
 
-I called 911 after he drove at me and yelled “stop stalking me” at [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama). I made no formal report that day. Start with the dispatcher’s record of that call and the call I made from Haleʻiwa Road.
+I called 911 after he drove his truck at me, nearly hit me and yelled “stop stalking me” at [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama). I made no formal report that day. Start with the dispatcher’s record of that call and the call I made from Haleʻiwa Road.
 
-Put the recordings beside the dispatch notes, officer narratives and supplements. For each incident, separate what the officer saw from what each of us reported. Who approached whom? If an officer recorded his accusation, give me the source, date and exact words. For every conclusion about my conduct, identify the evidence the officer obtained and the supervisor who reviewed it.
+Put the recordings beside the dispatch notes, officer narratives and supplements. For each incident, separate what the officer saw from what each of us reported. Who approached whom? If an officer recorded his accusation, give me the source, date and exact words. For every conclusion about my conduct, identify the observation, statement or evidence supporting it, the officer who entered it and the supervisor who reviewed it.
+
+If you recorded an accusation against me, did you ask me whether it was true? Where is my answer? What did you verify before passing that accusation to another officer or agency?
 
 Show me what HPD had on file before the September 12 attack, my public warning, each petition and the December 2 hearing. For each entry and revision, identify the author, timestamp and source of the information added.
 
-**Which of those accounts could I put before Judge Loo?** Match HPD’s release logs to the pages it gave me and any copies it gave him or Petricevic. Give the date of each release. Compare both petitions, the clerk’s exhibit list and the [hearing audio](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) with the judge’s findings on each petition.
+**Which of those accounts could I put before Judge Loo?** Produce every account of these incidents HPD held on December 2, 2022. Match the release logs to the pages you gave me and any copies you gave him or Petricevic. Give the date of each release. Did either of them get information HPD withheld from my copies? Lay the versions side by side and identify every difference and the authority for it.
+
+Compare both petitions, the clerk’s exhibit list and the [hearing audio](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-case-loo-cut-off) with the judge’s findings on each petition.
 
 ## What did Brandt know? {#brandt-records}
 
@@ -157,13 +167,13 @@ Put the version the sergeant could see on the day of our conversation beside the
 
 ## Who told the detective I got paid? {#detective}
 
-An HPD detective told me, in substance, that I’d been paid under the table and wouldn’t pay tax on it. I remember the call as coming after the September 12 attack. I don’t have his name or the date.
+I went to HPD because a man had tried to run me down. An HPD detective told me, in substance, that I’d been paid under the table and wouldn’t pay tax on it. I remember the call as coming after the September 12 attack. I don’t have the detective’s name or the date.
 
-I never got the $200. I gave up collecting it after the man kicked me. I put that in writing.
+The man never paid me the $200. Detective, who told you he had? What evidence did you have? Did you read the email in which I gave up collecting the debt?
 
 Start with the assignments for 22-353421 and the related files. Match the detective’s notes and call log to my emails. Identify the source and date of the claim that I got paid. If he consulted my earlier tax-office case, identify when he pulled it and what he used. [That prosecution ended in a hung jury, no retrial and expungement.](https://gtcode.com/hawaii-courts/the-hypothetical-gun/)
 
-Then answer the question I went to the police about. **What did the detective do about the attempt to run me down?**
+**What did you do about the man who tried to run me down?**
 
 ## One referral I can follow to the prosecutor {#assault-referral}
 
@@ -183,17 +193,17 @@ One reference in the May correspondence reads **23-173698**. The card and repeat
 
 Trace the supplement to the receiving officer and any request for the hearing record or referral of the perjury complaint. I wrote that I intended to update the FBI. A receipt would establish what reached that office. My June 14 notation names Officer A. Ramos, 2538, in connection with what I described as an obstruction investigation. Identify any assignment and its disposition.
 
-## Who closed each file? {#dispositions}
+## Who received each complaint, and what became of it? {#dispositions}
 
-None of my reports led to prosecution of this man. I want the name of the person who made each decision and the date they made it.
+None of my reports led to prosecution of this man. I want the name of the person who made each decision and the date they made it. Identify any complaint that never got a report number and any numbered report that left out what I told you. For each assignment, referral or closure, produce the dated entry. When did you tell me the outcome? Identify any decision you never communicated to me.
 
 | Complaint | Last step I can identify | Answer still owed |
 | --- | --- | --- |
 | Malama | 911 call and later written account | Who received the later account? |
 | Starbucks | Prosecutor closed the referral | Why close it without asking me about the date? |
-| June and July | Calls, reports and written demand | Who considered the two vehicle approaches together? |
+| June 9 and July 24 | 911 calls and written demand | Who compared the attack at Breakers and the truck cutting across my bicycle’s path with the July email and the September 12 attempt to run me down? |
 | PaaLaa Road | An entry without his name or the attack | Who reviewed the original narrative, and where is it? |
-| September 20–22 | Officers responded and I reported further encounters | What did the officers establish about service and enforcement? |
+| September 20–22 | I reported him screaming about my deceased parents and yelling from his car twice more | What did the officers establish about service and enforcement? |
 | September 28 and the separate bicycle ride | Emergency calls | Which officers handled them and what did each record? |
 | May 2024 | Report and supplemental complaint | Who received the supplement, and what action followed? |
 

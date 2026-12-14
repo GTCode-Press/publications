@@ -19,7 +19,7 @@ I saw Judge Loo signal “no” to the sworn witness. Loo shouted me down when I
 
 ## Events Before the Hearing {#reported-pre-hearing-events}
 
-[The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) gives my full account. [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) follows my calls, the signed cards and the records I requested before the hearing.
+[The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) gives my full account. [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) follows my calls, the photographs of the signed cards and the records I requested before the hearing.
 
 Before the hearing, the defendant stalked me, assaulted me, and threatened me with his vehicle. The timeline below also identifies my earlier reports to federal authorities.
 
@@ -40,7 +40,7 @@ I disclosed details of the prior federal incidents.
 
 **Police Reports Filed:** I filed multiple reports with HPD. No arrests were made. HPD investigated the Starbucks assault and referred it to prosecutors, but none of my reports resulted in a prosecution of the defendant. Intake, investigation, and disposition records are needed to establish what happened to each report.
 
-**"Federal Buddy" Statement:** Days before the hearing, I overheard the defendant say, "I have another buddy who is federal." The meaning of the statement is unresolved. Witness testimony and communications records could establish whether it referred to an actual relationship and, if so, whether that relationship had any relevance to later events. The words alone do not establish federal influence.
+**The phone conversation.** [What I overheard days before the hearing and whom I’m asking him to identify](#the-federal-connection-statement).
 
 This chronology presents firsthand events and institutional outcomes. Intake notes, disposition records, sealed-file access records, and witness interviews could establish what was reviewed and why a matter was closed or left unresolved.
 
@@ -72,7 +72,11 @@ I came to court to explain a year of stalking, the kick at Starbucks and the veh
 
 Petricevic used [the ride on which his client overtook me](https://gtcode.com/hawaii-courts/lawyer-in-the-room-bosko-petricevic/#who-followed-whom) to portray me as stalking him. I never got to answer that accusation.
 
-After testimony ended, Loo let the opposing party repeat a false claim during final remarks and stopped me from responding. Play the complete exchange from the end of testimony through the ruling. Loo denied my petition and granted the other man’s.
+After testimony ended, Loo let the other man address the court again and stopped me from answering. Play the complete exchange from the end of testimony through the ruling.
+
+On September 15, Judge William M. Domingo signed a temporary order directing him to stay out of contact with me. [My summary of that order](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#competing-orders) records a preliminary finding of probable cause to believe harassment had occurred and further harassment might be imminent. On December 2, Loo denied my petition for an injunction and granted his.
+
+Judge Loo, what evidence did you hear about the conduct in my petition? Which allegations did you reject? What did you find about the kick, the truck attacks at Malama and Breakers, the cut across my bicycle’s path and the attempt to run me down on PaaLaa Road? Identify the findings that led you to deny my petition and grant his.
 
 ### The Court Had to Hear the Evidence
 
@@ -80,20 +84,21 @@ HRS § 604-10.5(g) directs that the court “shall receive all evidence that is 
 
 The statute calls the prohibited conduct “harassment,” but its definition expressly includes physical harm, assault, and threats of imminent physical harm under subsection (a)(1). Subsection (a)(2) separately addresses an intentional or knowing course of conduct, continuity of purpose, lack of a legitimate purpose, and emotional distress. My account included an assault, repeated vehicle threats, and an attempt to run me down. Those acts went directly to the statutory grounds for protection.[^2]
 
-I came with a stack of documents. My [three-page hearing statement and handwritten inventory](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#court-papers) show how I organized the incidents. I submitted emails. I want the clerk’s list of exhibits and the complete audio compared with what I prepared, item by item. Which documents did I get to offer? Which did the court receive? Where did Loo stop me?
+I used my [three-page hearing statement and handwritten inventory](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#court-papers) to organize the incidents. I submitted emails. Compare the papers I prepared with the clerk’s exhibit register, the exhibits the court received and the complete audio. Which emails did Loo read? Which incidents did he stop me from explaining?
 
 | What I was trying to establish | Evidence to compare with the hearing |
 | --- | --- |
 | I gave up collecting the $200 and told him to leave me alone. | My payment requests, email after the kick and later demands to stop. Which did Loo read? |
-| He drove at me at [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) in December 2021 and accused me of stalking him. | My written statement and the first 911 call. Compare my position in the lot with the path of his truck. |
+| He swung his truck at me and nearly hit me at [Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) in December 2021 and accused me of stalking him. | My written statement and the first 911 call. Compare my position in the lot with the path of his truck. |
 | He kicked me at Starbucks in January 2022. | The original November date, HPD referral and his words at the hearing. I found the photograph correcting the date in 2026. It was unavailable to me at the hearing. |
-| He drove off the road toward me at Breakers on June 9 and cut across my bicycle on July 24. | Both calls, the incident inventory and the July 24 email warning him I would tell the community. |
+| On June 9 I was ten feet onto the shoulder outside Breakers. He pointed his truck at me and accelerated. I froze. He skidded to a stop just short of hitting me. | My emergency call, the dispatch record and my written account of him playing “chicken” with a pedestrian. |
+| On July 24 he sped past me within about a foot and cut across my bicycle’s path onto the shoulder. | The call, report **22-285786** and my email demanding he stop. Does the exhibit register list that email? |
 | On September 12 he crossed the double yellow toward me and nearly ran me down. | The 911 call, my statement, entry 22-353421 and the card transcribed as 22-353654. What did HPD release in time for court? |
-| He kept approaching me during the competing proceedings. | Both petitions, the September 15 temporary order, September 16 intake 22-359628, service returns, hearing minutes and September 20 report 22-365099. |
-| I changed routes on HPD advice and reported further encounters. | September 21–22 calls, the 22-367717 reference and the September 28 dispatch account. Which incidents did I get to finish describing? |
-| He overtook my bicycle on Haleʻiwa Road. His lawyer portrayed me as stalking him. | The separate post-service call, counsel’s exact argument, my opportunity to respond and Loo’s findings on each petition. |
+| After he filed against me he pulled up beside me at Breakers and screamed about my deceased parents. | Both petitions, the September 15 temporary order, September 16 intake 22-359628, service returns, hearing minutes and September 20 report 22-365099. |
+| I changed routes on HPD advice. He drove past me on September 22 and yelled “Stop harassing me.” | September 21–22 calls, the 22-367717 reference and the September 28 dispatch account. Which incidents did I get to finish describing? |
+| He overtook me on Haleʻiwa Road, slowed beside me and growled. His lawyer portrayed me as stalking him. | The separate post-service call, counsel’s exact argument, my opportunity to respond and Loo’s findings on each petition. |
 
-Judge Loo, **what act of mine did you find constituted harassment?** Identify it in your findings and point to the testimony or exhibit you relied on. Then identify where on the recording you let me answer Petricevic’s account of that ride.
+Judge Loo, which of my reports did you examine? **What act of mine did you find constituted harassment?** Identify the evidence and findings supporting each ruling. Then point to where on the recording you let me answer Petricevic’s account of that ride.
 
 ### Nervousness Was No Reason to Cut Off the Case
 
@@ -238,7 +243,9 @@ Report **22-353421** is the place to start because of when I recall the call occ
 
 ### The "Federal Connection" Statement
 
-Days before the hearing, I overheard the defendant say in a phone conversation, "I have another buddy who is federal." The meaning of the statement is unresolved. Witness testimony and communications records could establish whether it referred to an actual relationship and, if so, whether that relationship had any relevance to later events. The words alone do not establish federal influence.
+Days before the hearing, I overheard the defendant say on the phone, “I have another buddy who is federal.”
+
+Who was the person you referred to on that call? Had you discussed me, my police reports or the upcoming hearing with that person? Identify the dates and any messages or call records that document those conversations.
 
 ## Post-Trial Context Kept Separate
 

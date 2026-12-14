@@ -17,7 +17,7 @@ Read [The Record’s 25 firsthand entries and complaint outcomes](https://gtcode
 | Kwak’s testimony, booth diagram, and mock-pistol closing | [The Hypothetical Gun](https://gtcode.com/hawaii-courts/the-hypothetical-gun/) | Grand-jury and trial records, prior statements, scene measurements, and witness preparation |
 | Retained counsel, chambers, and plea pressure | [The Defense Table Went Quiet](https://gtcode.com/hawaii-courts/the-defense-table-went-quiet/) | Counsel’s file, plea communications, trial transcript, and chambers accounts |
 | Vehicle attacks, competing orders and the stalking accusation | [The Man Who Tried to Run Me Down](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/) | July 24 demand, competing petitions, hearing statement and 911 calls |
-| HPD report numbers, service and dispositions | [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) | Signed cards, dispatch entries, released copies and service returns |
+| HPD report numbers, service and dispositions | [The Report Numbers](https://gtcode.com/hawaii-courts/the-report-numbers/#report-register) | Photographs of signed cards, dispatch entries, released copies and service returns |
 | December 2, 2022 courtroom sequence | [The Nod](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence) | Sealed audio, the exhibit, courtroom layout, and testimony from people present |
 | Wider hearing and subsequent reporting | [Wilson Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) | Complete hearing record, submissions, police records, and oversight correspondence |
 
@@ -45,7 +45,7 @@ The three accountability articles divide the questions by participant: *The Thre
 
 <span id="reported-federal-buddy-statement"></span>
 
-The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/) holds the “federal buddy” statement and the questions about its meaning.
+The [Loo overview](https://gtcode.com/hawaii-courts/wilson-loo-judicial-signaling/#the-federal-connection-statement) gives the defendant’s words on the phone and asks whom he meant.
 
 ## Judicial Oversight
 

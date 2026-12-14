@@ -334,7 +334,7 @@ UIPA provides a route to seek government-held records, but HRS §92F-13 permits 
 
 ### 9. HPD Service, Intake, and Alleged Contrary Information
 
-At Malama in December 2021, he drove into the lot where I was walking and accused me of stalking him. That gives us a specific claim to trace. Compare [the Malama account](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama), the first dispatch notes, his petition, the police narratives and counsel’s argument. When did each person first receive that accusation? Did the version they received include who drove toward whom?
+At Malama in December 2021, he sped into the parking lot, drove his truck at me and nearly hit me. He accused me of stalking him. I called 911. What did HPD record about that accusation and what he did with the truck? Compare [my account of Malama](https://gtcode.com/hawaii-courts/the-man-who-tried-to-run-me-down/#malama) with the dispatch notes, his petition, the police narratives and counsel’s argument. Identify who received each account and when. Which versions identify who drove at whom?
 
 Run the same comparison for the money. My collection messages and the email writing off the debt give dates. Who first described the debt as a payment? Did that description precede the detective’s call? Identify the first document or person supplying it.
 
