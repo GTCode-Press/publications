@@ -2,6 +2,8 @@
 
 ## An Open Investigation into the 2015–2022 Sequence
 
+Published October 3, 2026 · Updated December 13, 2026
+
 > **Open Investigation / Working Theories**  
 > This investigation brings together my account of the 2015–2022 events and the available records. It asks what each person knew, where they learned it, and which records could distinguish the possible explanations.
 

@@ -2,6 +2,8 @@
 
 ## I told him to leave me alone. I called the police. I warned my neighbors. He got an injunction against me.
 
+Published December 13, 2026 · Updated December 13, 2026
+
 On September 12, 2022, a man I knew tried to run me down on PaaLaa Road.
 
 I was walking east on the left shoulder. I heard his engine redlining. I remember him accelerating from behind, crossing the double yellow line at me and missing me by about a foot. He got back in his lane and raced away.

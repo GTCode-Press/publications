@@ -2,6 +2,8 @@
 
 ## A guide to the event accounts and the records needed to review them
 
+Published August 13, 2025 · Updated December 13, 2026
+
 ### Sources and Scope {#methodology--editorial-standards}
 
 This page is a guide to the case files. Each event has a primary article with its account, sources, and unanswered questions. The legal and theory articles use those accounts for specific questions; repeating an event elsewhere does not add corroboration.

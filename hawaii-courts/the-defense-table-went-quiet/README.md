@@ -2,6 +2,8 @@
 
 ## Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal.
 
+Published October 3, 2026 · Updated December 13, 2026
+
 The State built its record through witness testimony, numbered exhibits, and arguments in court. Defense counsel had to respond through cross-examination, objections, offers of proof, motions, testimony, consultation, and preservation of issues for review.
 
 Privately retained counsel represented me in a felony jury trial. I paid the additional trial fee because I wanted the case tried and repeatedly rejected a plea.

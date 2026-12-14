@@ -2,6 +2,8 @@
 
 ## You Were in the Room
 
+Published May 6, 2026 · Updated December 14, 2026
+
 Mr. Petricevic,
 
 On December 2, 2022, you represented ████████████ before Judge Wilson M.N. Loo. While your client was testifying under oath, I asked him whether he had furnished me LSD. I saw you looking toward Loo. I watched [Loo turn toward your client and signal “no”](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/#the-courtroom-sequence). Your client answered “no.” I tried to put the gesture on the record. Loo stopped me.
@@ -46,7 +48,7 @@ Ask each of us where we sat, where we looked and what we saw. Compare our accoun
 
 ## Response and Corrections
 
-Mr. Petricevic and anyone with relevant records may respond through the site’s [Corrections Policy](https://gtcode.com/policies/corrections-policy/).
+Mr. Petricevic and anyone with relevant records may respond through the site’s [Corrections Policy](https://gtcode.com/policies/corrections-policy/). [The Record](https://gtcode.com/record/#questions-petricevic) collects my questions about counsel’s conduct and links to [responses and corrections](https://gtcode.com/record/#responses-and-corrections).
 
 ## Sources and Notes
 

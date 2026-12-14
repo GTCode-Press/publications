@@ -2,6 +2,8 @@
 
 ## I showed HPD photographs of the signed report cards. They handed me papers bearing different numbers.
 
+Published December 13, 2026 · Updated December 13, 2026
+
 Before the December 2, 2022 injunction hearing, I walked into the Honolulu Police Department Records office downtown. I gave the staff the numbers HPD had issued me.
 
 > “There are no reports under these numbers.”

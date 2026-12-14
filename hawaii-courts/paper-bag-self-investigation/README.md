@@ -2,6 +2,8 @@
 
 ## Closed Loop Part II on special counsel authority and executive self-investigation limits
 
+Published February 20, 2026 · Updated December 14, 2026
+
 In January 2024, [Senate Bill 2107](https://data.capitol.hawaii.gov/sessions/session2024/bills/SB2107_.HTM) reached the Senate Judiciary Committee. It proposed a new section in HRS Chapter 28 allowing the Attorney General to select outside special counsel for investigations that might present a departmental conflict. The proposed counsel would still be subject to the Attorney General’s oversight.
 
 The Attorney General’s office submitted [written testimony](https://www.capitol.hawaii.gov/sessions/Session2024/Testimony/SB2107_TESTIMONY_JDC_01-25-24_.PDF) opposing SB2107 as unnecessary. The office argued that existing authority to appoint special deputy attorneys general, seek help from county prosecutors, or enlist the Department of Law Enforcement already provided ways to handle such investigations.
@@ -42,7 +44,7 @@ This article draws on public records, federal filings, official statements, legi
 
 ### I. The Process Design
 
-This is Part II of The Closed Loop. [Part I](https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/) examined the judicial branch, where the Supreme Court appoints all seven Commission on Judicial Conduct members. From FY 2018–2019 through FY 2023–2024, the annual reports listed every processed complaint as dismissed; FY 2022–2023 reported zero processed complaints. The [FY 2024–2025 report](https://www.courts.state.hi.us/wp-content/uploads/2026/04/AR-24-25.pdf) listed 11 complaints processed, 6 dismissed, and 5 pending at year-end.
+This is Part II of The Closed Loop. [Part I](https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/) examines the judicial branch, where the Supreme Court appoints all seven members of the Commission on Judicial Conduct. From FY 2018–2019 through FY 2023–2024 the [Commission’s tables](https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/#exhibit-commission-on-judicial-conduct--complaint-data-fy-20172025) list 40 complaints processed and 40 dismissed. The [FY 2024–2025 report](https://www.courts.state.hi.us/wp-content/uploads/2026/04/AR-24-25.pdf#page=2) listed 11 complaints processed, 6 dismissed and 5 pending at year-end. The [FY 2025–2026 report](https://www.courts.state.hi.us/wp-content/uploads/2026/11/AR-25-26.pdf#page=2) says the Commission disposed of all five carryovers. Neither table tells a complainant who examined the evidence or why a particular file was closed.
 
 [Rule 8.4](https://www.courts.state.hi.us/wp-content/uploads/2025/10/rsch.htm) keeps complaint-stage proceedings and records confidential, subject to specified disclosures if formal discipline begins. [OIP Opinion F22-02](https://ags.hawaii.gov/oip/f22-02/) upheld denial of a date-stamped complaint copy under UIPA in that case. Part I also examines appointments, disclosure of conflicts, and complaint outcomes.
 

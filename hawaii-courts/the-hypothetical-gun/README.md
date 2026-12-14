@@ -2,6 +2,8 @@
 
 ## Kwak’s charging and trial accounts, the booth diagram, and Kanemoto’s mock-pistol closing
 
+Published October 1, 2026 · Updated December 10, 2026
+
 *A public accountability letter by Ekewaka Lono.*
 
 > **Related reading:** [The Information Trail: Open Questions from 2015–2022]({{< relref "hawaii-courts/information-trail-2015-2022/index.md" >}}) lists participant-knowledge questions and records that could test possible connections.

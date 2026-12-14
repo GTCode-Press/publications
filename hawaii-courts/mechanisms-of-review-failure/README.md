@@ -2,6 +2,8 @@
 
 ## A mechanism library for sealed records, stigma, routing, and oversight closure
 
+Published February 24, 2026 · Updated November 21, 2026
+
 When a complainant moves through multiple institutions and every channel closes, the most testable issues are procedural: what each institution did, what record it created, what it failed to review, and whether any information passed to another institution.
 
 This piece describes a structural model assembled from public cases, litigation, oversight records, and reform debates. It describes how review failure can accumulate without proving that every actor decided to produce a shared outcome.
