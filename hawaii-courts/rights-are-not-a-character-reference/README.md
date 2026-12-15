@@ -2,7 +2,7 @@
 
 ## Criminal-association stigma, official misconduct, and the law that binds the officials
 
-Published December 14, 2026 · Updated December 14, 2026
+Published December 14, 2026 · Updated December 15, 2026
 
 *An investigation and public accountability letter by Ekewaka Lono.*
 
@@ -26,9 +26,9 @@ Honolulu has already supplied a federal criminal case in which police intelligen
 
 ## I. What did the investigator know? {#what-the-investigator-knew}
 
-The investigator was referring to real people. I knew <span class="ou-redaction">[REDACTED]</span> when he <span class="ou-redaction">[REDACTED]</span>. During the winter of 19<span class="ou-redaction">[REDACTED]</span>, I spent much of my time with him and <span class="ou-redaction">[REDACTED]</span> through <span class="ou-redaction">[REDACTED]</span> in <span class="ou-redaction">[REDACTED]</span>, New Jersey. The relationships included ordinary social contact and visits with people I knew through that circle. I also had longstanding friendships in the area in which I grew up. Some of those men subsequently appeared in organized-crime cases.
+The investigator was referring to real people. I knew ███████████████ when he ██████████████████████. During the winter of 19█████, I spent much of my time with him and ████████████ through █████████████████ in ███████████, New Jersey. The relationships included ordinary social contact and visits with people I knew through that circle. I also had longstanding friendships in the area in which I grew up. Some of those men subsequently appeared in organized-crime cases.
 
-The federal court records identify that business. In <span class="ou-redaction">[REDACTED]</span> 19<span class="ou-redaction">[REDACTED]</span>, the FBI conducted a search involving <span class="ou-redaction">[REDACTED]</span>. The resulting litigation involving <span class="ou-redaction">[REDACTED]</span> and <span class="ou-redaction">[REDACTED]</span> produced a much-discussed <span class="ou-redaction">[REDACTED]</span> opinion on <span class="ou-redaction">[REDACTED]</span>. A separate federal racketeering prosecution ended in <span class="ou-redaction">[REDACTED]</span>'s sentence of <span class="ou-redaction">[REDACTED]</span> years.[^2][^3] The <span class="ou-redaction">[REDACTED]</span> investigation involved the FBI and New Jersey State Police. It provides an identifiable set of agencies and files against which my account can be checked.[^4]
+The federal court records identify that business. In ██████████ 19█████, the FBI conducted a search involving █████████████████████. The resulting litigation involving ██████████████████ and ██████████████████████ produced a much-discussed ████████████ opinion on █████████████████. A separate federal racketeering prosecution ended in ███████████████'s sentence of ████ years.[^2][^3] The ███████████████████████ investigation involved the FBI and New Jersey State Police. It provides an identifiable set of agencies and files against which my account can be checked.[^4]
 
 I knew the men; I did not participate in their crimes. Nothing in those cases establishes otherwise. Nor have I found an intelligence entry identifying me as a suspect or an associate. The fact that some of the information the investigator invoked was accurate is precisely why I want to know how he obtained it.
 
@@ -313,11 +313,11 @@ The named officials and institutions are invited to respond through the site's [
 
 [^1]: [18 U.S.C. §§ 241](https://www.law.cornell.edu/uscode/text/18/241) and [242](https://www.law.cornell.edu/uscode/text/18/242); U.S. Department of Justice, Civil Rights Division, [Deprivation of Rights Under Color of Law](https://www.justice.gov/crt/deprivation-rights-under-color-law) and [Statutes Enforced by the Criminal Section](https://www.justice.gov/crt/statutes-enforced-criminal-section). See *Screws v. United States*, 325 U.S. 91, 101-07 (1945), [opinion](https://www.law.cornell.edu/supremecourt/text/325/91) (willfulness); *United States v. Lanier*, 520 U.S. 259, 264-72 (1997), [opinion](https://www.law.cornell.edu/supremecourt/text/520/259) (fair warning). The criminal statutes are enforced by the government and do not create a private criminal prosecution. Section 241 requires proof of a conspiracy; Section 242 does not.
 
-[^2]: <span class="ou-redaction">[REDACTED]</span>
+[^2]: ██████████████████████████████████████████████████████████
 
-[^3]: <span class="ou-redaction">[REDACTED]</span>
+[^3]: ██████████████████████████████████████████████████████
 
-[^4]: <span class="ou-redaction">[REDACTED]</span>
+[^4]: ████████████████████████████████████████████████████
 
 [^5]: U.S. Government Accountability Office, [The Interstate Organized Crime Index](https://www.gao.gov/products/ggd-79-37), GGD-79-37 (1979). Historical oversight of an interstate intelligence system; it does not establish that information about any person in the present investigation was held or exchanged.
 
