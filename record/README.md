@@ -1,6 +1,6 @@
 # The Record
 
-Published November 21, 2026 · Updated December 14, 2026
+Published November 21, 2026 · Updated December 15, 2026
 
 **Death Threats, Assault, an Attempt to Run Me Down, Perjury, and Deprivation of Rights Under Color of Law (18 U.S.C. § 242)**
 
@@ -112,7 +112,7 @@ The 2015–2017 case began with the November 2015 tax-office encounter and was p
 
 5. <span id="account-2" class="home-account-anchor"></span><span id="entry-5" class="home-account-anchor"></span>**[A man introduced to me as a New Jersey State Police investigator](https://www.njsp.gov/) — The “colonoscopy” warning.** In an encounter I place in November 2015, after the tax-office dispute, a man introduced to me as a New Jersey State Police organized-crime-task-force investigator demonstrated knowledge of people I had known growing up and invoked what he described as their organized-crime associations. He told me he would give me a “colonoscopy.” James Yuen stood beside him.
 
-   He [invoked](https://en.wikipedia.org/wiki/Goethals_Bridge) my personal history while delivering that warning during questioning about the tax-office matter.
+   He invoked my personal history while delivering that warning during questioning about the tax-office matter.
 
 6. <span id="account-9" class="home-account-anchor"></span><span id="entry-6" class="home-account-anchor"></span>**[James Yuen](https://openpayrolls.com/employee/james-yuen-9557) — Beside the investigator during the threat, then preparing the case with Kanemoto.** Yuen stood beside the man who invoked my childhood associates and delivered the “colonoscopy” warning. Yuen handled the tax investigation. I later personally observed him working directly with prosecutor Vincent Kanemoto in trial preparation; that preparation also involved Kwak.
 
