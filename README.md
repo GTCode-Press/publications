@@ -12,6 +12,7 @@ Current publications exposed by the Hugo publish configuration, with citation me
 - [The Paper Bag and the Architecture of Self-Investigation](hawaii-courts/paper-bag-self-investigation/)
 - [The Reporting Duty](hawaii-courts/reporting-duty-hrpc-8-3b/)
 - [The Review Gap](hawaii-courts/review-gap-police-judicial-oversight/)
+- [Rights Are Not a Character Reference](hawaii-courts/rights-are-not-a-character-reference/)
 - [The Defense Table Went Quiet](hawaii-courts/the-defense-table-went-quiet/)
 - [The Hypothetical Gun: The Closing-Argument Record](hawaii-courts/the-hypothetical-gun/)
 - [The Man Who Tried to Run Me Down](hawaii-courts/the-man-who-tried-to-run-me-down/)

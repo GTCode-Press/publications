@@ -14,4 +14,4 @@
 
 **Reporter background — Disclosures:** [Before the Tax Office](https://gtcode.com/disclosures/before-the-tax-office/) supplies the pre-prosecution chronology and Hartmann-threat background. It is not evidence for the December 2, 2022 courtroom sequence.
 
-[The Information Trail](https://gtcode.com/hawaii-courts/information-trail-2015-2022/) examines possible relationships among these events. [Mechanisms of Review Failure](https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/) supplies general comparisons. The event files remain the sources for what happened; other portfolios require their own evidence.
+[Rights Are Not a Character Reference](https://gtcode.com/hawaii-courts/rights-are-not-a-character-reference/) asks what officials believed my past authorized them to do. [The Information Trail](https://gtcode.com/hawaii-courts/information-trail-2015-2022/) examines possible relationships among these events. [Mechanisms of Review Failure](https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/) supplies general comparisons. The event files remain the sources for what happened; other portfolios require their own evidence.
