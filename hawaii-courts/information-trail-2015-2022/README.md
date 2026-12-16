@@ -2,7 +2,7 @@
 
 ## An Open Investigation into the 2015–2022 Sequence
 
-Published October 3, 2026 · Updated December 13, 2026
+Published October 3, 2026 · Updated December 15, 2026
 
 > **Open Investigation / Working Theories**  
 > This investigation brings together my account of the 2015–2022 events and the available records. It asks what each person knew, where they learned it, and which records could distinguish the possible explanations.
@@ -211,6 +211,8 @@ A job title or professional history can suggest where to look for information. E
 ---
 
 ## Part IV — Later Events: H0–H4
+
+*Related analysis · [The Favors Nobody Has to Ask For](https://gtcode.com/hawaii-courts/the-favors-nobody-has-to-ask-for/) asks how an event can change the interests of the people who witness it, whatever their earlier relationship.*
 
 The later events include assault complaints, TRO handling, HPD report numbers 22-353421 and 22-365099, the desk-sergeant exchange, an undated detective call I recall as after the PaaLaa Road incident, the December 2, 2022 Wilson Loo hearing, and the later attempt to put the Hartmann threat into an HPD record.
 

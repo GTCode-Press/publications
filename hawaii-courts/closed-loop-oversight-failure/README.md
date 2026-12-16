@@ -2,7 +2,7 @@
 
 ## A series on the Hawaii Commission on Judicial Conduct, Attorney General, SIPD, and gaps in public oversight
 
-Published February 15, 2026 · Updated December 14, 2026
+Published February 15, 2026 · Updated December 15, 2026
 
 Hawaii's oversight bodies are often appointed by or work through the institutions they review. In this series, a "closed loop" means that appointments, information, and decisions remain close to the institution under scrutiny. Proceedings are often confidential, and reform bills can fail before changing the process.
 
@@ -12,6 +12,7 @@ The series compares judicial, executive, and police oversight. Records must esta
 
 ## Read Next
 
+- [Three Favors and a Government](https://gtcode.com/hawaii-courts/three-favors-and-a-government/) asks when independent review makes private influence too expensive to pursue.
 - [Part I: The Zero Commission and the Hawaii Commission on Judicial Conduct](https://gtcode.com/hawaii-courts/zero-commission-judicial-conduct/)
 - [Part II: The Paper Bag and the Architecture of Self-Investigation](https://gtcode.com/hawaii-courts/paper-bag-self-investigation/)
 - [The Two Questions: investigative triage in the Wilson M.N. Loo matter](https://gtcode.com/hawaii-courts/two-questions-wilson-loo/)

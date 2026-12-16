@@ -2,7 +2,7 @@
 
 ## Counsel’s preparation, the information I needed after chambers, and the plea he kept pressing despite my refusal.
 
-Published October 3, 2026 · Updated December 13, 2026
+Published October 3, 2026 · Updated December 15, 2026
 
 The State built its record through witness testimony, numbered exhibits, and arguments in court. Defense counsel had to respond through cross-examination, objections, offers of proof, motions, testimony, consultation, and preservation of issues for review.
 
@@ -384,6 +384,8 @@ Primary records control the sequence. The most consequential findings would be:
 - records tying the petty-misdemeanor concession directly to the chambers conference.
 
 Those records could distinguish informed advice in my interest from decisions affected by counsel’s own interests.
+
+*Related analysis · [Your Lawyer Has Other Customers](https://gtcode.com/hawaii-courts/your-lawyer-has-other-customers/) asks how to tell whether changing lawyers bought an independent investigation.*
 
 ## Source and Response Note
 
