@@ -2,7 +2,7 @@
 
 ## How much independence comes with a good local lawyer?
 
-Published December 15, 2026 · Updated December 15, 2026
+Published December 15, 2026 · Updated December 16, 2026
 
 Ask around for a good criminal lawyer. Sooner or later somebody will recommend a man on the strength of his relationships with the people you're afraid of.
 
@@ -24,7 +24,7 @@ The defense lawyer is the hero of this little economics lesson. He identified so
 
 Notice the subject of the difficult questions. What did you see? Why didn't you intervene? You can have an excellent relationship with an honest man and be particularly ill-equipped to make a public record of the worst ten minutes of his professional life.
 
-A substitution worked because there was somebody qualified to take the case. That fact deserves as much attention as the friendship. A rule letting a client change lawyers is worth roughly the distance between the first lawyer's dependencies and the second's.
+Qualified replacement counsel stood ready to take over, early enough in the case to make the change practical. That's a considerable piece of good fortune to find tucked away in a discussion of professional ethics. Permission to withdraw settles the first lawyer's problem. Who's going to question the detective?
 
 ## Two outsiders, one of them wearing a suit
 
@@ -53,7 +53,7 @@ These mechanisms have different signatures.
 | Where would a change be visible? | Terms offered to later clients in comparable cases | A gap between vigorous private objection and willingness to document the same objection |
 | What could limit the cost? | Reassignment to an independent negotiating office | Access to witnesses and colleagues outside the affected circle |
 
-The second column is a mechanism documented in other settings. The third is my hypothesis about the market for professional trust.
+Prosecutors have used leverage over other cases in the settings Gerstein describes. The price a lawyer might pay across a wider circle for making a record is my hypothesis. A client may have excellent reasons of his own to insist that a dispute stay private. I'd want his instructions before I tried to explain his lawyer's discretion.
 
 ## The contract nobody signs
 
@@ -61,7 +61,7 @@ George Baker, Robert Gibbons and Kevin Murphy studied informal agreements sustai
 
 Consider the peculiar ownership arrangements at a public courthouse. The taxpayer buys the building, the records system and the time of the prosecutor. The prosecutor can develop a reputation for making practical accommodations. A defense lawyer can develop a reputation for being someone with whom practical accommodations are possible. Both can take a good deal of that value with them when they change jobs.
 
-The defendant finances part of the relationship every time he pays for a lawyer who knows how to get something done. He has no transferable share in it. Fire the lawyer and see how much of the prosecutor's trust in him comes with your file.
+The defendant finances part of the relationship every time he pays for a lawyer who knows how to get something done. A useful introduction may survive a change of counsel. How much of the prosecutor's trust in the first lawyer comes across the street with the file?
 
 The theory of a continuing bargain has a limit here. The parties who sustain a valuable working arrangement can do so in perfect good faith. A prosecutor takes counsel's word that a sick client needs a continuance. Counsel returns calls promptly and gives reliable estimates of trial length. Everyone benefits. The difficulty starts when someone must decide which challenges are compatible with remaining a trusted participant. That boundary can be learned by watching who gets believed. It need never be negotiated.
 
@@ -75,7 +75,7 @@ Suppose the lawyer who made a public record of an official's misconduct wins. Hi
 
 He may decide to handle the next such matter quietly. That's adaptation. He may keep doing exactly what he did, make a perfectly good living in another line of work and leave criminal practice to the people still getting the calls. That's selection. On Monday morning the courthouse has become a more accommodating place without a single lawyer in it having changed his mind.
 
-Run it the other way. A lawyer earns a reputation for making an accurate record even when it hurts somebody important. Colleagues send him cases they can't touch. His practice grows large enough to pay an investigator on salary. The next young lawyer deciding where to work can see a career in asking difficult questions.
+Another lawyer earns a reputation for making an accurate record even when it hurts somebody important. Colleagues send him cases they can't touch. His practice grows large enough to pay an investigator on salary. The next young lawyer deciding where to work can see a career in asking difficult questions.
 
 Benjamin Schneider described how an organization comes to resemble the people attracted to it, admitted by it and willing to stay. His later work with Harold Goldstein and D. Brent Smith reviewed the evidence for that account. A courthouse presents a complication. Nobody hires the whole courthouse.[^8]
 
@@ -86,8 +86,6 @@ We have good reasons to leave the direction of that process open. In India, Rema
 I'd like to follow something else through the hiring process. **Which relationships get hired again?**
 
 A firm recruits a lawyer who can get a difficult matter heard. Clients follow. The firm assigns a junior lawyer to work with him. In time the junior lawyer becomes the familiar voice at the other end of the call. When the senior lawyer retires, a personal friendship may go with him. A referral channel that now runs through the firm can stay open.
-
-There's a peculiar asymmetry in what the client bought. **The lawyer may be able to pass the value of that relationship to his successor. The client who helped pay for it can't take it across the street to his new lawyer.**
 
 Paul Milgrom's work on influence inside organizations explains why access is worth investing in when people have a great deal riding on discretionary decisions and leaving is expensive.[^10] In a local bar, an especially valuable connection might be to a prosecutor willing to reconsider a charge. It might equally be to a first-rate investigator willing to contradict a police report. A client who hears that counsel has excellent connections ought to ask which of those two services the connections deliver.
 
@@ -107,6 +105,8 @@ Both lawyers can give the same advice. Ask the second one to finish his sentence
 
 In *Wiggins v. Smith*, a capital sentencing case, the Supreme Court went back a step before deferring to strategy. Applying *Strickland*, it asked whether reasonable professional judgment supported the limits counsel placed on the investigation. A lawyer can have excellent reasons to stop. The thinness of the file he brings back doesn't tell us what they were.[^12]
 
+Suppose the witness was already beyond reach, or the client asked counsel to leave his family out of it. A limited budget might buy one interview, and the alibi witness might have first claim on it. I'd want the lawyer's reasons while there was still a choice. A shortage of money, a client's decision and a lawyer's fear for his own practice call for three quite different remedies.
+
 **Assessing the insufficiency of the evidence is a professional service. Producing the insufficiency is quite another.**
 
 The replacement lawyer sensibly starts with the most promising leads in the file. Which ones look promising? The ones somebody spent money developing.
@@ -119,13 +119,17 @@ Even unlimited money has a closing date. Once memories fade and records disappea
 
 ## What did changing lawyers change?
 
-When I went from appointed to retained counsel, I changed who selected my lawyer. How much of the professional market that selected my alternatives did I change? I reported the [Hartmann death threat](https://gtcode.com/hawaii-courts/the-threat-report/) to both my assigned public defender and my privately retained trial lawyer. Audrey Stanley dismissed it. Retained counsel advised me to leave it out of my testimony. I did. [Kevin's separate threat to destroy my career](https://gtcode.com/record/#entry-3) was also affecting my willingness to speak.
+I reported the [Hartmann death threat](https://gtcode.com/hawaii-courts/the-threat-report/) to both my assigned public defender and my privately retained trial lawyer. Audrey Stanley dismissed it. Retained counsel advised me to leave it out of my testimony. I did.
 
-Which witness, message or contemporaneous note did the second representation reach that the first hadn't? Put the dates of the two lawyers' investigative requests side by side. Leaving the threat out of my testimony could have been sound tactics. I want to know what I learned for my money that neither lawyer could have learned simply by asking me again.
+I changed who selected my lawyer. What did I buy the second time that I hadn't been able to get the first?
 
-Now vary the threat. A danger to my life and a danger to my livelihood impose different constraints on testimony. Physical protection could leave the professional sanction entirely intact. A man who can get safely to the witness stand may still be unable to afford what happens when he comes down. Was I asked privately what it would cost me to speak? What did each lawyer know, and when? I won't assign either lawyer knowledge of Kevin's warning on the strength of what I've since published.
+Which witness, message or contemporaneous note did the second representation reach that the first hadn't? I want both lawyers' dated intake notes, requests for investigative help, replies and records of any effort to preserve the evidence. When did each decide how far to pursue Hartmann, and on what grounds? Leaving the threat out of my testimony could have been sound tactics. I want to know what I learned for my money that neither lawyer could have learned simply by asking me again.
 
-This is where a defense lawyer's local standing could be most valuable. He could get an independent investigator heard, find a safe route to a witness or insist that a threat be examined separately from the prosecution. Evidence of those efforts would weigh heavily against the theory that professional dependency constrained investigation, even if the jury never heard a word about the threats.
+[Kevin's separate threat to destroy my career](https://gtcode.com/record/#entry-3) also affected my willingness to speak. I told neither lawyer about it. Neither knew. I know what it cost me to contemplate testifying. They knew only part of the price.
+
+A lawyer who learns of both threats has two problems even if he can arrange perfect physical protection. A man who can get safely to the witness stand may still be unable to afford what happens when he comes down. That's a good reason for asking a client privately what it would cost him to speak.
+
+This is where a defense lawyer's local standing could be most valuable. He could get an independent investigator heard, find a safe route to a witness or insist that a threat be examined separately from the prosecution. Evidence of those efforts would weigh heavily against the theory that professional dependency constrained investigation, even if the jury never heard a word about Hartmann's threat.
 
 ## The cost of making it official
 
@@ -143,9 +147,11 @@ Hawaiʻi's *Harter* decision illustrates the importance of a serious judicial in
 
 The man in *Neveaux* did something more valuable than assuring his client he could be objective. He told the court exactly which question might cost him too much to ask.
 
-Now take his name out of the directory. How many lawyers left on the page can afford to ask it, put an investigator on it and get an answer in time? That's how many independent choices the client has.
+I can buy a second opinion about the file almost anywhere. Independence is worth paying for when the second lawyer can afford to find out what's missing, preserve it and get somebody to act on it while it can still do me some good. If a lawyer has to step aside, the bar ought to be able to tell me where I can get that work done.
 
-[Part II follows the lawyer who becomes part of the answer.](https://gtcode.com/hawaii-courts/the-favors-nobody-has-to-ask-for/)
+Back to the directory. Cross off the lawyer who had to withdraw. How many lawyers left on the page can put an investigator on that question in time, at a price the client can pay, and still have a practice next year?
+
+[Part II asks what happens when a lawyer becomes a witness to the conduct of a judge.](https://gtcode.com/hawaii-courts/the-favors-nobody-has-to-ask-for/)
 
 [Part III puts a price on the discretion the state brings to the negotiation.](https://gtcode.com/hawaii-courts/three-favors-and-a-government/)
 
