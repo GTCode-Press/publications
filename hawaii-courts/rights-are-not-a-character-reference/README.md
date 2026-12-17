@@ -2,7 +2,7 @@
 
 ## Criminal-association stigma, official misconduct, and the law that binds the officials
 
-Published December 14, 2026 · Updated December 15, 2026
+Published December 14, 2026 · Updated December 16, 2026
 
 *An investigation and public accountability letter by Ekewaka Lono.*
 
@@ -98,7 +98,7 @@ I paid Retained Trial Counsel $2,000 above his $6,000 plea-representation fee to
 
 After the gun argument and chambers conference, while the jury was still deciding my case, counsel pressed a petty-misdemeanor plea. I kept refusing. The jury was out. I wanted to see what it would do. The lawyer already knew what I wanted; I had paid extra for it.
 
-A petty misdemeanor might have been an excellent bargain. Advising me to accept it was within counsel's professional role. The question is what he knew after chambers that I did not, what remedies he considered and whether he explained them before he started selling me the plea. A mistrial might have served my interest; a curative instruction might have served it better. He did not make a mistrial motion in my presence. What did he ask the court to do? If he decided against a motion, what was his advice to me about the consequences?
+How was I supposed to put a price on that plea without knowing what happened in chambers? What did my lawyer learn in there that I didn’t know? Did he ask for a curative instruction? He made no mistrial motion in my presence. What did he ask the court to do, and what did he tell me about the consequences of each choice before he started selling me the plea?
 
 The client decides whether to plead. Rule 1.2(a) says so. Rule 1.4 requires consultation and information sufficient for informed decisions. Rules 1.1 and 1.3 address competence and diligence; Rule 1.7 bars representation subject to specified conflicts unless the rule's conditions for proceeding are met. The Sixth Amendment also secures effective assistance of counsel in a criminal prosecution. *Strickland v. Washington* requires deficient performance and prejudice for the ordinary constitutional claim.[^22][^23]
 

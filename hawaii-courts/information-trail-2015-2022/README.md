@@ -2,7 +2,7 @@
 
 ## An Open Investigation into the 2015–2022 Sequence
 
-Published October 3, 2026 · Updated December 15, 2026
+Published October 3, 2026 · Updated December 16, 2026
 
 > **Open Investigation / Working Theories**  
 > This investigation brings together my account of the 2015–2022 events and the available records. It asks what each person knew, where they learned it, and which records could distinguish the possible explanations.
@@ -256,7 +256,17 @@ This hypothesis would require evidence that a particular later actor knew of ear
 
 **Evidence that would weigh against or defeat it for a particular decision:** records establishing a routine backlog, an applicable jurisdictional boundary, or an ordinary procedural disposition as the reason, without use of the earlier history. Records showing substantive examination or preservation of the disputed material would contradict an allegation that the actor prevented that review or preservation. An administrative label alone does not settle the issue; its documented application must account for the decision.
 
-Different episodes may fit different explanations, including causes outside these alternatives. Each event and each proposed connection must be examined on its own evidence.
+### A separate test for strategic non-inquiry {#strategic-non-inquiry}
+
+H0–H4 ask what connects 2017 to 2022. Take away every connection. A reviewer who had never heard of my prosecution could still have a very good reason to avoid learning what happened in Loo’s courtroom. An answer might oblige that reviewer to explain an earlier decision to close my complaint.
+
+**Who knew enough to ask, and what did that person do next?** Under H4 I would have to show knowledge of earlier irregularities. Here I would look for knowledge of a specific lead and a decision to keep its answer out of the file because of what the answer might cost.
+
+Take the interruption. Compare the first mention of the audio with the assignment, any request for access and the review notes. A direction to avoid the recording because it might contradict a decision already defended would support deliberate avoidance. A documented access refusal followed by efforts to obtain authorization would weigh against it. Notes testing the interruption against the complete recording would defeat that claim for that reviewer and that question.
+
+A backlog can delay a request. An [intake system](https://gtcode.com/hawaii-courts/mechanisms-of-review-failure/#strategic-ignorance) can lose the lead altogether. Silence in the correspondence I received tells me where to start asking. It cannot tell me which happened.
+
+**Each decision stands on its own evidence.** Disproving a connection between two officials does not establish that either acted properly.
 
 ---
 

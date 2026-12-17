@@ -2,7 +2,7 @@
 
 ## The Hartmann death threat, Audrey Stanley’s response, and the proposal that I leave Hawaiʻi
 
-Published October 1, 2026 · Updated November 21, 2026
+Published October 1, 2026 · Updated December 16, 2026
 
 *A public accountability letter by Ekewaka Lono.*
 
@@ -70,11 +70,11 @@ That warning pressured me to stop disclosing what had happened before trial. I d
 
 Hawaiʻi’s professional-conduct rules require competent representation under Rule 1.1, diligence under Rule 1.3, and communication sufficient for informed client decisions under Rule 1.4.[^2] They required her to assess information bearing on my defense, investigate where appropriate, and give me enough explanation to make informed decisions.
 
-*State v. Aplaca* explains why a decision about defense witnesses cannot be called tactical without adequate inquiry. In *State v. Tetu*, the Hawaiʻi Supreme Court drew on ABA Defense Function Standard 4-4.1 to describe reasonable defense investigation.[^5] Whether testimony about the Hartmann threat belonged at trial is separate from what Stanley did to assess its relevance to my defense. What did she investigate, what did she decide, and what did she explain to me? Her file and account could answer those questions. Her dismissive response in my presence does not tell me what she may have done afterward.
+*State v. Aplaca* explains why a decision about defense witnesses cannot be called tactical without adequate inquiry. In *State v. Tetu*, the Hawaiʻi Supreme Court drew on ABA Defense Function Standard 4-4.1 to describe reasonable defense investigation.[^5] Whether testimony about the Hartmann threat belonged at trial is separate from what Stanley did to assess its relevance to my defense. What did she investigate, what did she decide, and what did she explain to me? I heard her dismiss my report. What does her file show she did afterward?
 
-HRS §802-7 provides for investigatory and other services necessary for an adequate defense, including payment or authorization by the Public Defender under the statute’s conditions.[^6] Was the threat evaluated for defense relevance, and was any investigative assistance considered or used?
+HRS §802-7 provides for investigatory and other services necessary for an adequate defense, including payment or authorization by the Public Defender under the statute’s conditions.[^6] **Stanley, you were my defense lawyer. What did you do to determine whether the threat was interfering with my defense, and what did you do to protect it?**
 
-I do not claim she had an automatic duty to report the speakers to police. No adjudicated violation is reported here.
+Did you ask an investigator to follow up on the threat I reported to you? If so, what came back? If you decided against it, what did you rely on?
 
 A conflict claim would require evidence of an interest that limited her representation and how it affected her work. Her employment, later judicial service, or social connections do not establish that by themselves.
 
