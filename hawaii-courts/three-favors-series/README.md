@@ -2,11 +2,11 @@
 
 ## An investigation into the political economy of patronage, institutional corruption, and judicial power.
 
-Published December 15, 2026 · Updated December 15, 2026
+Published December 15, 2026 · Updated December 16, 2026
 
 > “You could go on and on.”
 
-That's how I remember Judge Wilson Loo putting it when he cut me off. So I will.
+That's how I remember Judge [Wilson M N Loo](https://www.avvo.com/attorneys/wilson-loo-4246144.html) putting it when he cut me off. So I will.
 
 The [courtroom account](https://gtcode.com/hawaii-courts/the-nod-visual-allegation/) gives the words I tried to get onto the recording and the interruption I reported. What follows is a longer answer to a different question. How much of a government would somebody have to influence to put its power at the disposal of a private interest?
 
